@@ -1,0 +1,4 @@
+export const DAYS=[['mon','Monday'],['tue','Tuesday'],['wed','Wednesday'],['thu','Thursday'],['fri','Friday'],['sat','Saturday'],['sun','Sunday']];
+export function defaultHours(){return Object.fromEntries(DAYS.map(([key])=>[key,{closed:key==='sun',opens:key==='sun'?null:'09:00',closes:key==='sun'?null:'18:00'}]));}
+export function branchForm(branch={},timezone='Asia/Colombo'){return {name:branch.name||'',code:branch.code||'',status:branch.status||'active',address:branch.address||'',phone:branch.phone||'',email:branch.email||'',timezone:branch.timezone||timezone,opening_hours:structuredClone(branch.opening_hours||defaultHours())};}
+export function branchPayload(form,canManage,version){const body=structuredClone(form);if(!canManage){delete body.name;delete body.code;delete body.status;}if(version!==undefined)body.version=version;for(const [key] of DAYS)if(body.opening_hours[key].closed)body.opening_hours[key]={closed:true,opens:null,closes:null};return body;}

@@ -1,0 +1,19 @@
+============ User - 01 ============
+Business Name : DarlzzMart
+User Name: Mohamed Ijas
+Email : ijasijas690@gmail.com
+Password : 123456789Ijas*
+
+
+
+============ User - 02 ============
+Business Name : Test Shop
+User Name: Fathima Farzeen
+Email : farzeenfahir1432@gmail.com
+Password : farzeenfahir1432
+
+
+============ User - 02 ============
+User Name: Fathima Ifasha
+Email : ifasha123@gmail.com
+Password : 123456789Ifasha*

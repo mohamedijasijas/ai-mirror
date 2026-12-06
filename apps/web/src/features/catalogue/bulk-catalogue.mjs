@@ -1,0 +1,4 @@
+export const summaryLabels={new_categories:'New categories',updated_categories:'Updated categories',unchanged_categories:'Unchanged categories',new_products:'New products',updated_products:'Updated products',unchanged_products:'Unchanged products',new_variants:'New variants',updated_variants:'Updated variants',unchanged_variants:'Unchanged variants'};
+export function fileProblem(file){if(!file)return 'Choose a CSV file.';if(!/\.csv$/i.test(file.name))return 'Choose a UTF-8 CSV file, not an Excel workbook.';if(file.size>1048576)return 'The CSV must be 1 MB or smaller.';if(file.size===0)return 'The CSV file is empty.';return '';}
+export function canApply(preview,now=Date.now()){return preview?.status==='preview'&&Date.parse(preview.expires_at)>now;}
+export function transferQuery(kind,{q='',status='all',category_id=''}={}){return new URLSearchParams({kind,q,status,...(kind==='products'&&category_id?{category_id}:{})}).toString();}

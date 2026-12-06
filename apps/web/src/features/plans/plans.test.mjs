@@ -1,0 +1,7 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {usagePercent,usageLabel,periodLabel,stateLabels} from './plans.mjs';
+test('usage bars clamp over-limit counts without hiding actual totals',()=>{assert.equal(usagePercent(2,1),100);assert.equal(usagePercent(1,4),25);assert.equal(usagePercent(-1,10),0);assert.equal(usagePercent(0,10),0);});
+test('zero or malformed limits never yield NaN or Infinity',()=>{for(const [used,limit] of [[0,0],[1,0],[1,-1],[NaN,10],[1,Infinity]])assert.ok(Number.isFinite(usagePercent(used,limit)));assert.equal(usagePercent(0,0),0);assert.equal(usagePercent(1,0),100);});
+test('capacity labels distinguish full from already above a downgraded cap',()=>{assert.equal(usageLabel({used:1,limit:3}),'Available capacity');assert.equal(usageLabel({used:3,limit:3}),'At limit');assert.equal(usageLabel({used:4,limit:3}),'Over limit');});
+test('period labels distinguish development from a misconfigured paid period',()=>{assert.equal(periodLabel({plan_code:'growth',ends_at:'2026-12-02T00:00:00Z'}),'Period ends');assert.equal(periodLabel({plan_code:'development',ends_at:null}),'No expiry in development');assert.equal(periodLabel({plan_code:'growth',ends_at:null}),'Period not configured');assert.equal(periodLabel(null),'Period not configured');});
+test('all effective states have an explicit display label',()=>{for(const key of ['active','trialing','paused','cancelled','expired','scheduled','setup_required'])assert.ok(stateLabels[key]);});

@@ -1,0 +1,5432 @@
+{
+  "Language": {
+    "en": "Language",
+    "ta": "மொழி",
+    "si": "භාෂාව"
+  },
+  "Dashboard language": {
+    "en": "Dashboard language",
+    "ta": "Dashboard மொழி",
+    "si": "පාලක පුවරුවේ භාෂාව"
+  },
+  "Language preference saved in this browser.": {
+    "en": "Language preference saved in this browser.",
+    "ta": "இந்த browser-ல் மொழித் தேர்வு சேமிக்கப்பட்டது.",
+    "si": "මෙම බ්‍රවුසරයේ භාෂා තේරීම සුරකින ලදී."
+  },
+  "Language changed for this tab. Browser storage is unavailable.": {
+    "en": "Language changed for this tab. Browser storage is unavailable.",
+    "ta": "இந்த tab-ல் மொழி மாற்றப்பட்டது. Browser storage கிடைக்கவில்லை.",
+    "si": "මෙම ටැබයේ භාෂාව වෙනස් විය. බ්‍රවුසර ආචයනය නොමැත."
+  },
+  "My workspace": {
+    "en": "My workspace",
+    "ta": "எனது பணியிடம்",
+    "si": "මගේ වැඩ අවකාශය"
+  },
+  "Overview": {
+    "en": "Overview",
+    "ta": "கண்ணோட்டம்",
+    "si": "දළ විශ්ලේෂණය"
+  },
+  "Build roadmap": {
+    "en": "Build roadmap",
+    "ta": "உருவாக்கத் திட்டம்",
+    "si": "සංවර්ධන සැලැස්ම"
+  },
+  "AI validation": {
+    "en": "AI validation",
+    "ta": "AI சரிபார்ப்பு",
+    "si": "AI ඇගයීම"
+  },
+  "Setup guide": {
+    "en": "Setup guide",
+    "ta": "அமைப்பு வழிகாட்டி",
+    "si": "සැකසුම් මාර්ගෝපදේශය"
+  },
+  "Workspace": {
+    "en": "Workspace",
+    "ta": "பணியிடம்",
+    "si": "වැඩ අවකාශය"
+  },
+  "Development": {
+    "en": "Development",
+    "ta": "உருவாக்க நிலையில்",
+    "si": "සංවර්ධන අදියර"
+  },
+  "Development workspace": {
+    "en": "Development workspace",
+    "ta": "உருவாக்கப் பணியிடம்",
+    "si": "සංවර්ධන වැඩ අවකාශය"
+  },
+  "PROJECT": {
+    "en": "PROJECT",
+    "ta": "திட்டம்",
+    "si": "ව්‍යාපෘතිය"
+  },
+  "Project navigation": {
+    "en": "Project navigation",
+    "ta": "திட்ட வழிசெலுத்தல்",
+    "si": "ව්‍යාපෘති සංචාලනය"
+  },
+  "Foundation / v0.1": {
+    "en": "Foundation / v0.1",
+    "ta": "அடித்தளம் / v0.1",
+    "si": "පදනම / v0.1"
+  },
+  "Multi-tenant clothing SaaS": {
+    "en": "Multi-tenant clothing SaaS",
+    "ta": "பல வணிகங்களுக்கான ஆடை SaaS",
+    "si": "බහු ව්‍යාපාර ඇඟලුම් SaaS"
+  },
+  "Your business, in one place.": {
+    "en": "Your business, in one place.",
+    "ta": "உங்கள் வணிகம், ஒரே இடத்தில்.",
+    "si": "ඔබේ ව්‍යාපාරය, එකම තැනක."
+  },
+  "Manage your workspaces, switch businesses and update your profile.": {
+    "en": "Manage your workspaces, switch businesses and update your profile.",
+    "ta": "பணியிடங்களை நிர்வகிக்கவும், வணிகத்தை மாற்றவும், சுயவிவரத்தை புதுப்பிக்கவும்.",
+    "si": "වැඩ අවකාශ කළමනාකරණය, ව්‍යාපාර මාරු කිරීම සහ පැතිකඩ යාවත්කාලීන කිරීම."
+  },
+  "Your business workspaces": {
+    "en": "Your business workspaces",
+    "ta": "உங்கள் வணிகப் பணியிடங்கள்",
+    "si": "ඔබේ ව්‍යාපාර වැඩ අවකාශ"
+  },
+  "Each workspace has its own membership and settings.": {
+    "en": "Each workspace has its own membership and settings.",
+    "ta": "ஒவ்வொரு பணியிடத்திற்கும் தனியான உறுப்பினர்கள் மற்றும் அமைப்புகள் உள்ளன.",
+    "si": "සෑම වැඩ අවකාශයකටම වෙනම සාමාජිකත්වය සහ සැකසුම් ඇත."
+  },
+  "+ New workspace": {
+    "en": "+ New workspace",
+    "ta": "+ புதிய பணியிடம்",
+    "si": "+ නව වැඩ අවකාශයක්"
+  },
+  "Loading workspaces…": {
+    "en": "Loading workspaces…",
+    "ta": "பணியிடங்கள் ஏற்றப்படுகின்றன…",
+    "si": "වැඩ අවකාශ පූරණය වෙමින්…"
+  },
+  "Active workspace": {
+    "en": "Active workspace",
+    "ta": "செயலில் உள்ள பணியிடம்",
+    "si": "සක්‍රිය වැඩ අවකාශය"
+  },
+  "Business setup complete ✓": {
+    "en": "Business setup complete ✓",
+    "ta": "வணிக அமைப்பு முடிந்தது ✓",
+    "si": "ව්‍යාපාර සැකසුම සම්පූර්ණයි ✓"
+  },
+  "Business setup pending": {
+    "en": "Business setup pending",
+    "ta": "வணிக அமைப்பு நிலுவையில் உள்ளது",
+    "si": "ව්‍යාපාර සැකසුම ඉතිරිව ඇත"
+  },
+  "Selected": {
+    "en": "Selected",
+    "ta": "தேர்ந்தெடுக்கப்பட்டது",
+    "si": "තෝරා ඇත"
+  },
+  "selected": {
+    "en": "selected",
+    "ta": "தேர்வு",
+    "si": "තෝරා ඇත"
+  },
+  "Selected:": {
+    "en": "Selected:",
+    "ta": "தேர்வு:",
+    "si": "තේරීම:"
+  },
+  "Open workspace →": {
+    "en": "Open workspace →",
+    "ta": "பணியிடத்தைத் திறக்கவும் →",
+    "si": "වැඩ අවකාශය විවෘත කරන්න →"
+  },
+  "Edit settings": {
+    "en": "Edit settings",
+    "ta": "அமைப்புகளைத் திருத்தவும்",
+    "si": "සැකසුම් සංස්කරණය"
+  },
+  "Shop setup & branding": {
+    "en": "Shop setup & branding",
+    "ta": "கடை அமைப்பு மற்றும் பிராண்டிங்",
+    "si": "වෙළඳසැල් සැකසුම සහ සන්නාමය"
+  },
+  "View shop details": {
+    "en": "View shop details",
+    "ta": "கடை விவரங்களைப் பார்க்கவும்",
+    "si": "වෙළඳසැල් විස්තර බලන්න"
+  },
+  "Branches": {
+    "en": "Branches",
+    "ta": "கிளைகள்",
+    "si": "ශාඛා"
+  },
+  "Invite staff": {
+    "en": "Invite staff",
+    "ta": "பணியாளரை அழைக்கவும்",
+    "si": "සේවකයන්ට ආරාධනා කරන්න"
+  },
+  "Roles & access": {
+    "en": "Roles & access",
+    "ta": "பதவிகள் மற்றும் அணுகல்",
+    "si": "භූමිකා සහ ප්‍රවේශය"
+  },
+  "No active memberships. Create a workspace or ask your business owner for access.": {
+    "en": "No active memberships. Create a workspace or ask your business owner for access.",
+    "ta": "செயலில் உள்ள உறுப்பினர் அணுகல் இல்லை. பணியிடத்தை உருவாக்கவும் அல்லது உரிமையாளரிடம் அணுகல் கேட்கவும்.",
+    "si": "සක්‍රිය සාමාජිකත්ව නොමැත. වැඩ අවකාශයක් සාදන්න හෝ හිමිකරුගෙන් ප්‍රවේශය ඉල්ලන්න."
+  },
+  "Reload workspaces": {
+    "en": "Reload workspaces",
+    "ta": "பணியிடங்களை மீண்டும் ஏற்றவும்",
+    "si": "වැඩ අවකාශ නැවත පූරණය"
+  },
+  "Edit workspace": {
+    "en": "Edit workspace",
+    "ta": "பணியிடத்தைத் திருத்தவும்",
+    "si": "වැඩ අවකාශය සංස්කරණය"
+  },
+  "Create a workspace": {
+    "en": "Create a workspace",
+    "ta": "பணியிடத்தை உருவாக்கவும்",
+    "si": "වැඩ අවකාශයක් සාදන්න"
+  },
+  "Cancel": {
+    "en": "Cancel",
+    "ta": "ரத்து செய்",
+    "si": "අවලංගු කරන්න"
+  },
+  "Business name": {
+    "en": "Business name",
+    "ta": "வணிகப் பெயர்",
+    "si": "ව්‍යාපාර නම"
+  },
+  "Timezone": {
+    "en": "Timezone",
+    "ta": "நேர வலயம்",
+    "si": "වේලා කලාපය"
+  },
+  "Currency": {
+    "en": "Currency",
+    "ta": "நாணயம்",
+    "si": "මුදල් ඒකකය"
+  },
+  "Currency is a workspace setting. It does not convert prices or configure subscription billing.": {
+    "en": "Currency is a workspace setting. It does not convert prices or configure subscription billing.",
+    "ta": "நாணயம் ஒரு பணியிட அமைப்பு. இது விலையை மாற்றவோ சந்தா கட்டணத்தை அமைக்கவோ செய்யாது.",
+    "si": "මුදල් ඒකකය වැඩ අවකාශ සැකසුමකි. එයින් මිල පරිවර්තනය හෝ දායකත්ව ගෙවීම් සැකසීම සිදු නොවේ."
+  },
+  "Saving…": {
+    "en": "Saving…",
+    "ta": "சேமிக்கப்படுகிறது…",
+    "si": "සුරකිමින්…"
+  },
+  "Save workspace": {
+    "en": "Save workspace",
+    "ta": "பணியிடத்தைச் சேமிக்கவும்",
+    "si": "වැඩ අවකාශය සුරකින්න"
+  },
+  "Account profile": {
+    "en": "Account profile",
+    "ta": "கணக்குச் சுயவிவரம்",
+    "si": "ගිණුම් පැතිකඩ"
+  },
+  "Your name": {
+    "en": "Your name",
+    "ta": "உங்கள் பெயர்",
+    "si": "ඔබේ නම"
+  },
+  "Verified email": {
+    "en": "Verified email",
+    "ta": "சரிபார்க்கப்பட்ட மின்னஞ்சல்",
+    "si": "තහවුරු කළ විද්‍යුත් තැපෑල"
+  },
+  "Save name": {
+    "en": "Save name",
+    "ta": "பெயரைச் சேமிக்கவும்",
+    "si": "නම සුරකින්න"
+  },
+  "Sign out": {
+    "en": "Sign out",
+    "ta": "வெளியேறு",
+    "si": "වරන්න"
+  },
+  "Sign in →": {
+    "en": "Sign in →",
+    "ta": "உள்நுழை →",
+    "si": "පිවිසෙන්න →"
+  },
+  "Password": {
+    "en": "Password",
+    "ta": "கடவுச்சொல்",
+    "si": "මුරපදය"
+  },
+  "Email": {
+    "en": "Email",
+    "ta": "மின்னஞ்சல்",
+    "si": "විද්‍යුත් තැපෑල"
+  },
+  "Email address": {
+    "en": "Email address",
+    "ta": "மின்னஞ்சல் முகவரி",
+    "si": "විද්‍යුත් තැපැල් ලිපිනය"
+  },
+  "Confirm password": {
+    "en": "Confirm password",
+    "ta": "கடவுச்சொல்லை உறுதிப்படுத்தவும்",
+    "si": "මුරපදය තහවුරු කරන්න"
+  },
+  "At least 12 characters, including letters and numbers.": {
+    "en": "At least 12 characters, including letters and numbers.",
+    "ta": "எழுத்துகள் மற்றும் எண்களுடன் குறைந்தது 12 எழுத்துருக்கள் தேவை.",
+    "si": "අකුරු සහ ඉලක්කම් ඇතුළුව අවම අක්ෂර 12 ක් අවශ්‍යයි."
+  },
+  "Forgot password?": {
+    "en": "Forgot password?",
+    "ta": "கடவுச்சொல் மறந்துவிட்டதா?",
+    "si": "මුරපදය අමතකද?"
+  },
+  "Forgot your password?": {
+    "en": "Forgot your password?",
+    "ta": "உங்கள் கடவுச்சொல் மறந்துவிட்டதா?",
+    "si": "ඔබේ මුරපදය අමතකද?"
+  },
+  "Welcome back.": {
+    "en": "Welcome back.",
+    "ta": "மீண்டும் வருக.",
+    "si": "නැවත සාදරයෙන් පිළිගනිමු."
+  },
+  "Create your shop owner account.": {
+    "en": "Create your shop owner account.",
+    "ta": "உங்கள் கடை உரிமையாளர் கணக்கை உருவாக்கவும்.",
+    "si": "ඔබේ වෙළඳසැල් හිමිකරු ගිණුම සාදන්න."
+  },
+  "Create account →": {
+    "en": "Create account →",
+    "ta": "கணக்கை உருவாக்கவும் →",
+    "si": "ගිණුම සාදන්න →"
+  },
+  "Create an account": {
+    "en": "Create an account",
+    "ta": "கணக்கை உருவாக்கவும்",
+    "si": "ගිණුමක් සාදන්න"
+  },
+  "New to AI Mirror?": {
+    "en": "New to AI Mirror?",
+    "ta": "AI Mirror-க்கு புதியவரா?",
+    "si": "AI Mirror වෙත අලුත්ද?"
+  },
+  "← Back to sign in": {
+    "en": "← Back to sign in",
+    "ta": "← உள்நுழைவுக்குத் திரும்பு",
+    "si": "← පිවිසුමට ආපසු"
+  },
+  "EMAIL VERIFICATION": {
+    "en": "EMAIL VERIFICATION",
+    "ta": "மின்னஞ்சல் சரிபார்ப்பு",
+    "si": "විද්‍යුත් තැපෑල තහවුරු කිරීම"
+  },
+  "AI MIRROR / SHOP ACCESS": {
+    "en": "AI MIRROR / SHOP ACCESS",
+    "ta": "AI MIRROR / கடை அணுகல்",
+    "si": "AI MIRROR / වෙළඳසැල් ප්‍රවේශය"
+  },
+  "Check your inbox.": {
+    "en": "Check your inbox.",
+    "ta": "உங்கள் மின்னஞ்சலைப் பார்க்கவும்.",
+    "si": "ඔබේ ලැබුණු ලිපි බලන්න."
+  },
+  "I have verified my email": {
+    "en": "I have verified my email",
+    "ta": "மின்னஞ்சலை சரிபார்த்துவிட்டேன்",
+    "si": "මගේ විද්‍යුත් තැපෑල තහවුරු කළා"
+  },
+  "Resend verification email": {
+    "en": "Resend verification email",
+    "ta": "சரிபார்ப்பு மின்னஞ்சலை மீண்டும் அனுப்பு",
+    "si": "තහවුරු කිරීමේ ලිපිය නැවත යවන්න"
+  },
+  "Send reset instructions": {
+    "en": "Send reset instructions",
+    "ta": "மீட்டமைப்பு வழிமுறைகளை அனுப்பு",
+    "si": "යළි සැකසීමේ උපදෙස් යවන්න"
+  },
+  "Choose a new password.": {
+    "en": "Choose a new password.",
+    "ta": "புதிய கடவுச்சொல்லைத் தேர்ந்தெடுக்கவும்.",
+    "si": "නව මුරපදයක් තෝරන්න."
+  },
+  "Update password": {
+    "en": "Update password",
+    "ta": "கடவுச்சொல்லை மாற்றவும்",
+    "si": "මුරපදය යාවත්කාලීන කරන්න"
+  },
+  "Please wait…": {
+    "en": "Please wait…",
+    "ta": "காத்திருக்கவும்…",
+    "si": "කරුණාකර රැඳී සිටින්න…"
+  },
+  "Connecting to your workspace…": {
+    "en": "Connecting to your workspace…",
+    "ta": "பணியிடத்துடன் இணைக்கப்படுகிறது…",
+    "si": "ඔබේ වැඩ අවකාශයට සම්බන්ධ වෙමින්…"
+  },
+  "Retry API connection": {
+    "en": "Retry API connection",
+    "ta": "API இணைப்பை மீண்டும் முயற்சி செய்",
+    "si": "API සම්බන්ධතාව නැවත උත්සාහ කරන්න"
+  },
+  "Sign in to your business or staff workspace.": {
+    "en": "Sign in to your business or staff workspace.",
+    "ta": "உங்கள் வணிக அல்லது பணியாளர் பணியிடத்தில் உள்நுழையவும்.",
+    "si": "ඔබේ ව්‍යාපාර හෝ සේවක වැඩ අවකාශයට පිවිසෙන්න."
+  },
+  "Start with an owner account and your first business workspace.": {
+    "en": "Start with an owner account and your first business workspace.",
+    "ta": "உரிமையாளர் கணக்கு மற்றும் முதல் வணிகப் பணியிடத்துடன் தொடங்கவும்.",
+    "si": "හිමිකරු ගිණුමක් සහ පළමු ව්‍යාපාර වැඩ අවකාශයෙන් අරඹන්න."
+  },
+  "Enter your email and we will send instructions if an account exists.": {
+    "en": "Enter your email and we will send instructions if an account exists.",
+    "ta": "மின்னஞ்சலை உள்ளிடவும். கணக்கு இருந்தால் வழிமுறைகள் அனுப்பப்படும்.",
+    "si": "විද්‍යුත් තැපෑල ඇතුළත් කරන්න. ගිණුමක් තිබේ නම් උපදෙස් යවනු ලැබේ."
+  },
+  "Use at least 12 characters, including letters and numbers.": {
+    "en": "Use at least 12 characters, including letters and numbers.",
+    "ta": "எழுத்துகள், எண்களுடன் குறைந்தது 12 எழுத்துருக்களை பயன்படுத்தவும்.",
+    "si": "අකුරු සහ ඉලක්කම් ඇතුළුව අවම අක්ෂර 12 ක් භාවිත කරන්න."
+  },
+  "If the link has expired, request a new email. Use the same browser where you registered.": {
+    "en": "If the link has expired, request a new email. Use the same browser where you registered.",
+    "ta": "இணைப்பு காலாவதியானால் புதிய மின்னஞ்சல் கேட்கவும். பதிவு செய்த அதே browser-ஐ பயன்படுத்தவும்.",
+    "si": "සබැඳිය කල් ඉකුත් නම් නව ලිපියක් ඉල්ලන්න. ලියාපදිංචි වූ බ්‍රවුසරයම භාවිත කරන්න."
+  },
+  "We sent a verification link to {0}. Open it in this browser to activate workspace access.": {
+    "en": "We sent a verification link to {0}. Open it in this browser to activate workspace access.",
+    "ta": "{0} முகவரிக்கு சரிபார்ப்பு இணைப்பு அனுப்பப்பட்டது. பணியிட அணுகலுக்கு அதை இந்த browser-ல் திறக்கவும்.",
+    "si": "තහවුරු කිරීමේ සබැඳියක් {0} වෙත යවන ලදී. ප්‍රවේශය සක්‍රිය කිරීමට එය මෙම බ්‍රවුසරයෙන් විවෘත කරන්න."
+  },
+  "Your shop.": {
+    "en": "Your shop.",
+    "ta": "உங்கள் கடை.",
+    "si": "ඔබේ වෙළඳසැල."
+  },
+  "Their next": {
+    "en": "Their next",
+    "ta": "அவர்களின் அடுத்த",
+    "si": "ඔවුන්ගේ මීළඟ"
+  },
+  "favourite look.": {
+    "en": "favourite look.",
+    "ta": "பிடித்த தோற்றம்.",
+    "si": "ප්‍රියතම පෙනුම."
+  },
+  "THE FITTING ROOM, REIMAGINED": {
+    "en": "THE FITTING ROOM, REIMAGINED",
+    "ta": "புதிய வடிவில் ஆடை அணியும் அறை",
+    "si": "ඇඳුම් අත්හදා බැලීමට නව අරුතක්"
+  },
+  "A workspace for your clothing business, your team and the customer experiences you create.": {
+    "en": "A workspace for your clothing business, your team and the customer experiences you create.",
+    "ta": "உங்கள் ஆடை வணிகம், குழு மற்றும் வாடிக்கையாளர் அனுபவங்களுக்கான பணியிடம்.",
+    "si": "ඔබේ ඇඟලුම් ව්‍යාපාරය, කණ්ඩායම සහ පාරිභෝගික අත්දැකීම් සඳහා වැඩ අවකාශයක්."
+  },
+  "Independent shops. Private sessions.": {
+    "en": "Independent shops. Private sessions.",
+    "ta": "சுயாதீன கடைகள். தனிப்பட்ட அமர்வுகள்.",
+    "si": "ස්වාධීන වෙළඳසැල්. පෞද්ගලික සැසි."
+  },
+  "One thoughtfully built platform.": {
+    "en": "One thoughtfully built platform.",
+    "ta": "கவனமாக உருவாக்கப்பட்ட ஒரே தளம்.",
+    "si": "සැලකිල්ලෙන් ගොඩනැගූ එකම වේදිකාවක්."
+  },
+  "WORKSPACE ACCESS": {
+    "en": "WORKSPACE ACCESS",
+    "ta": "பணியிட அணுகல்",
+    "si": "වැඩ අවකාශ ප්‍රවේශය"
+  },
+  "Roles & permissions": {
+    "en": "Roles & permissions",
+    "ta": "பதவிகள் மற்றும் அனுமதிகள்",
+    "si": "භූමිකා සහ අවසර"
+  },
+  "Your role:": {
+    "en": "Your role:",
+    "ta": "உங்கள் பதவி:",
+    "si": "ඔබේ භූමිකාව:"
+  },
+  "Role permissions": {
+    "en": "Role permissions",
+    "ta": "பதவி அனுமதிகள்",
+    "si": "භූමිකා අවසර"
+  },
+  "Role permissions table": {
+    "en": "Role permissions table",
+    "ta": "பதவி அனுமதிகள் அட்டவணை",
+    "si": "භූමිකා අවසර වගුව"
+  },
+  "PERMISSION": {
+    "en": "PERMISSION",
+    "ta": "அனுமதி",
+    "si": "අවසරය"
+  },
+  "Owner": {
+    "en": "Owner",
+    "ta": "உரிமையாளர்",
+    "si": "හිමිකරු"
+  },
+  "Admin": {
+    "en": "Admin",
+    "ta": "நிர்வாகி",
+    "si": "පරිපාලක"
+  },
+  "Branch Manager": {
+    "en": "Branch Manager",
+    "ta": "கிளை மேலாளர்",
+    "si": "ශාඛා කළමනාකරු"
+  },
+  "Sales Staff": {
+    "en": "Sales Staff",
+    "ta": "விற்பனைப் பணியாளர்",
+    "si": "විකුණුම් සේවක"
+  },
+  "owner": {
+    "en": "owner",
+    "ta": "உரிமையாளர்",
+    "si": "හිමිකරු"
+  },
+  "admin": {
+    "en": "admin",
+    "ta": "நிர்வாகி",
+    "si": "පරිපාලක"
+  },
+  "branch_manager": {
+    "en": "branch_manager",
+    "ta": "கிளை மேலாளர்",
+    "si": "ශාඛා කළමනාකරු"
+  },
+  "sales_staff": {
+    "en": "sales_staff",
+    "ta": "விற்பனைப் பணியாளர்",
+    "si": "විකුණුම් සේවක"
+  },
+  "Allowed": {
+    "en": "Allowed",
+    "ta": "அனுமதி உண்டு",
+    "si": "අවසර ඇත"
+  },
+  "Members": {
+    "en": "Members",
+    "ta": "உறுப்பினர்கள்",
+    "si": "සාමාජිකයන්"
+  },
+  "Member": {
+    "en": "Member",
+    "ta": "உறுப்பினர்",
+    "si": "සාමාජිකයා"
+  },
+  "MEMBER": {
+    "en": "MEMBER",
+    "ta": "உறுப்பினர்",
+    "si": "සාමාජිකයා"
+  },
+  "ROLE": {
+    "en": "ROLE",
+    "ta": "பதவி",
+    "si": "භූමිකාව"
+  },
+  "Role": {
+    "en": "Role",
+    "ta": "பதவி",
+    "si": "භූමිකාව"
+  },
+  "ACCESS": {
+    "en": "ACCESS",
+    "ta": "அணுகல்",
+    "si": "ප්‍රවේශය"
+  },
+  "ACTION": {
+    "en": "ACTION",
+    "ta": "செயல்",
+    "si": "ක්‍රියාව"
+  },
+  "ACTIONS": {
+    "en": "ACTIONS",
+    "ta": "செயல்கள்",
+    "si": "ක්‍රියා"
+  },
+  "Active": {
+    "en": "Active",
+    "ta": "செயலில்",
+    "si": "සක්‍රිය"
+  },
+  "active": {
+    "en": "active",
+    "ta": "செயலில்",
+    "si": "සක්‍රිය"
+  },
+  "Inactive": {
+    "en": "Inactive",
+    "ta": "செயலில் இல்லை",
+    "si": "අක්‍රිය"
+  },
+  "inactive": {
+    "en": "inactive",
+    "ta": "செயலில் இல்லை",
+    "si": "අක්‍රිය"
+  },
+  "Revoked": {
+    "en": "Revoked",
+    "ta": "அணுகல் நீக்கப்பட்டது",
+    "si": "ප්‍රවේශය අවලංගුයි"
+  },
+  "revoked": {
+    "en": "revoked",
+    "ta": "ரத்து செய்யப்பட்டது",
+    "si": "අවලංගුයි"
+  },
+  "pending": {
+    "en": "pending",
+    "ta": "நிலுவையில்",
+    "si": "පොරොත්තුවෙන්"
+  },
+  "accepted": {
+    "en": "accepted",
+    "ta": "ஏற்கப்பட்டது",
+    "si": "පිළිගෙන ඇත"
+  },
+  "expired": {
+    "en": "expired",
+    "ta": "காலாவதியானது",
+    "si": "කල් ඉකුත් වී ඇත"
+  },
+  "Owner protected": {
+    "en": "Owner protected",
+    "ta": "உரிமையாளர் பாதுகாக்கப்பட்டுள்ளார்",
+    "si": "හිමිකරු ආරක්ෂිතයි"
+  },
+  "Edit access": {
+    "en": "Edit access",
+    "ta": "அணுகலைத் திருத்தவும்",
+    "si": "ප්‍රවේශය සංස්කරණය"
+  },
+  "Edit access · {0}": {
+    "en": "Edit access · {0}",
+    "ta": "அணுகலைத் திருத்தவும் · {0}",
+    "si": "ප්‍රවේශය සංස්කරණය · {0}"
+  },
+  "Reload list": {
+    "en": "Reload list",
+    "ta": "பட்டியலை மீண்டும் ஏற்று",
+    "si": "ලැයිස්තුව නැවත පූරණය"
+  },
+  "Grant access to an existing account": {
+    "en": "Grant access to an existing account",
+    "ta": "ஏற்கனவே உள்ள கணக்கிற்கு அணுகல் வழங்கவும்",
+    "si": "පවතින ගිණුමකට ප්‍රවේශය දෙන්න"
+  },
+  "Verified account email": {
+    "en": "Verified account email",
+    "ta": "சரிபார்க்கப்பட்ட கணக்கின் மின்னஞ்சல்",
+    "si": "තහවුරු කළ ගිණුමේ විද්‍යුත් තැපෑල"
+  },
+  "Workspace access": {
+    "en": "Workspace access",
+    "ta": "பணியிட அணுகல்",
+    "si": "වැඩ අවකාශ ප්‍රවේශය"
+  },
+  "Save access changes": {
+    "en": "Save access changes",
+    "ta": "அணுகல் மாற்றங்களைச் சேமி",
+    "si": "ප්‍රවේශ වෙනස්කම් සුරකින්න"
+  },
+  "Grant workspace access": {
+    "en": "Grant workspace access",
+    "ta": "பணியிட அணுகல் வழங்கவும்",
+    "si": "වැඩ අවකාශ ප්‍රවේශය දෙන්න"
+  },
+  "Cancel edit": {
+    "en": "Cancel edit",
+    "ta": "திருத்தத்தை ரத்து செய்",
+    "si": "සංස්කරණය අවලංගු කරන්න"
+  },
+  "Access change history": {
+    "en": "Access change history",
+    "ta": "அணுகல் மாற்ற வரலாறு",
+    "si": "ප්‍රවේශ වෙනස්කම් ඉතිහාසය"
+  },
+  "Access granted": {
+    "en": "Access granted",
+    "ta": "அணுகல் வழங்கப்பட்டது",
+    "si": "ප්‍රවේශය ලබා දී ඇත"
+  },
+  "Access updated": {
+    "en": "Access updated",
+    "ta": "அணுகல் புதுப்பிக்கப்பட்டது",
+    "si": "ප්‍රවේශය යාවත්කාලීනයි"
+  },
+  "Invitation accepted": {
+    "en": "Invitation accepted",
+    "ta": "அழைப்பு ஏற்கப்பட்டது",
+    "si": "ආරාධනාව පිළිගන්නා ලදී"
+  },
+  "Deleted account": {
+    "en": "Deleted account",
+    "ta": "நீக்கப்பட்ட கணக்கு",
+    "si": "මකා දැමූ ගිණුම"
+  },
+  "By": {
+    "en": "By",
+    "ta": "மாற்றியவர்",
+    "si": "සිදු කළේ"
+  },
+  "No access changes have been recorded yet.": {
+    "en": "No access changes have been recorded yet.",
+    "ta": "அணுகல் மாற்றங்கள் இன்னும் பதிவாகவில்லை.",
+    "si": "තවම ප්‍රවේශ වෙනස්කම් වාර්තා වී නැත."
+  },
+  "Retry loading permissions": {
+    "en": "Retry loading permissions",
+    "ta": "அனுமதிகளை மீண்டும் ஏற்று",
+    "si": "අවසර නැවත පූරණය කරන්න"
+  },
+  "Loading workspace permissions…": {
+    "en": "Loading workspace permissions…",
+    "ta": "பணியிட அனுமதிகள் ஏற்றப்படுகின்றன…",
+    "si": "වැඩ අවකාශ අවසර පූරණය වෙමින්…"
+  },
+  "Close roles and permissions": {
+    "en": "Close roles and permissions",
+    "ta": "பதவி அனுமதிகளை மூடு",
+    "si": "භූමිකා සහ අවසර වසන්න"
+  },
+  "Close ×": {
+    "en": "Close ×",
+    "ta": "மூடு ×",
+    "si": "වසන්න ×"
+  },
+  "Page": {
+    "en": "Page",
+    "ta": "பக்கம்",
+    "si": "පිටුව"
+  },
+  "of": {
+    "en": "of",
+    "ta": "மொத்தம்",
+    "si": "න්"
+  },
+  "← Previous": {
+    "en": "← Previous",
+    "ta": "← முந்தையது",
+    "si": "← පෙර"
+  },
+  "Next →": {
+    "en": "Next →",
+    "ta": "அடுத்தது →",
+    "si": "ඊළඟ →"
+  },
+  "Permissions apply to this business only. An account may have a different role in another workspace.": {
+    "en": "Permissions apply to this business only. An account may have a different role in another workspace.",
+    "ta": "அனுமதிகள் இந்த வணிகத்திற்கு மட்டும் பொருந்தும். வேறு பணியிடத்தில் இதே கணக்கிற்கு வேறு பதவி இருக்கலாம்.",
+    "si": "අවසර මෙම ව්‍යාපාරයට පමණි. වෙනත් වැඩ අවකාශයක මෙම ගිණුමට වෙනත් භූමිකාවක් තිබිය හැක."
+  },
+  "Your role can view its own permissions. Viewing or managing other members requires additional access.": {
+    "en": "Your role can view its own permissions. Viewing or managing other members requires additional access.",
+    "ta": "உங்கள் பதவிக்கான அனுமதிகளைப் பார்க்கலாம். மற்ற உறுப்பினர்களைப் பார்க்க அல்லது நிர்வகிக்க கூடுதல் அணுகல் தேவை.",
+    "si": "ඔබේ භූමිකාවේ අවසර බැලිය හැක. වෙනත් සාමාජිකයන් බැලීමට හෝ කළමනාකරණයට අමතර ප්‍රවේශය අවශ්‍යයි."
+  },
+  "Branch Managers and Sales Staff see only their assigned active branches. Platform administrator roles are managed separately.": {
+    "en": "Branch Managers and Sales Staff see only their assigned active branches. Platform administrator roles are managed separately.",
+    "ta": "கிளை மேலாளர்கள் மற்றும் விற்பனைப் பணியாளர்கள் ஒதுக்கப்பட்ட செயலில் உள்ள கிளைகளை மட்டும் பார்ப்பார்கள். தள நிர்வாகப் பதவிகள் தனியாக நிர்வகிக்கப்படுகின்றன.",
+    "si": "ශාඛා කළමනාකරුවන්ට සහ විකුණුම් සේවකයන්ට පවරා ඇති සක්‍රිය ශාඛා පමණක් පෙනේ. වේදිකා පරිපාලක භූමිකා වෙනම කළමනාකරණය කෙරේ."
+  },
+  "Enter the exact email of a registered, verified account. This grants access immediately. To invite a new staff account, use Invite staff on the business card.": {
+    "en": "Enter the exact email of a registered, verified account. This grants access immediately. To invite a new staff account, use Invite staff on the business card.",
+    "ta": "பதிவுசெய்து சரிபார்க்கப்பட்ட கணக்கின் சரியான மின்னஞ்சலை உள்ளிடவும். உடனடியாக அணுகல் கிடைக்கும். புதிய பணியாளருக்கு வணிக அட்டையிலுள்ள பணியாளர் அழைப்பை பயன்படுத்தவும்.",
+    "si": "ලියාපදිංචි වී තහවුරු කළ ගිණුමේ නිවැරදි ලිපිනය ඇතුළත් කරන්න. මෙය වහාම ප්‍රවේශය ලබා දෙයි. නව සේවකයකු සඳහා ව්‍යාපාර කාඩ්පතේ ආරාධනා ක්‍රියාව භාවිත කරන්න."
+  },
+  "Revoking access removes this business from their workspaces. Their account and other businesses remain available. Changing a role or revoking access also clears branch assignments.": {
+    "en": "Revoking access removes this business from their workspaces. Their account and other businesses remain available. Changing a role or revoking access also clears branch assignments.",
+    "ta": "அணுகலை நீக்கினால் இந்த வணிகம் அவர்களின் பணியிடங்களில் இருந்து நீங்கும். கணக்கும் மற்ற வணிகங்களும் தொடரும். பதவி மாற்றம் அல்லது அணுகல் நீக்கம் கிளை ஒதுக்கீடுகளையும் நீக்கும்.",
+    "si": "ප්‍රවේශය අවලංගු කළ විට මෙම ව්‍යාපාරය ඔවුන්ගේ වැඩ අවකාශයෙන් ඉවත් වේ. ගිණුම සහ අනෙක් ව්‍යාපාර පවතී. භූමිකා වෙනස් කිරීම හෝ ප්‍රවේශය අවලංගු කිරීම ශාඛා පැවරුම්ද ඉවත් කරයි."
+  },
+  "BUSINESS LOCATIONS": {
+    "en": "BUSINESS LOCATIONS",
+    "ta": "வணிக இடங்கள்",
+    "si": "ව්‍යාපාර ස්ථාන"
+  },
+  "Your assigned branches": {
+    "en": "Your assigned branches",
+    "ta": "உங்களுக்கு ஒதுக்கப்பட்ட கிளைகள்",
+    "si": "ඔබට පවරා ඇති ශාඛා"
+  },
+  "Manage your shop locations": {
+    "en": "Manage your shop locations",
+    "ta": "உங்கள் கடை இடங்களை நிர்வகிக்கவும்",
+    "si": "වෙළඳසැල් ස්ථාන කළමනාකරණය"
+  },
+  "Branches belong to this business. A separate workspace is a separate business.": {
+    "en": "Branches belong to this business. A separate workspace is a separate business.",
+    "ta": "கிளைகள் இந்த வணிகத்தைச் சேர்ந்தவை. தனியான பணியிடம் என்பது தனியான வணிகம்.",
+    "si": "ශාඛා මෙම ව්‍යාපාරයට අයත්ය. වෙනම වැඩ අවකාශයක් යනු වෙනම ව්‍යාපාරයකි."
+  },
+  "+ New branch": {
+    "en": "+ New branch",
+    "ta": "+ புதிய கிளை",
+    "si": "+ නව ශාඛාවක්"
+  },
+  "Search branches": {
+    "en": "Search branches",
+    "ta": "கிளைகளைத் தேடவும்",
+    "si": "ශාඛා සොයන්න"
+  },
+  "Branch name or code…": {
+    "en": "Branch name or code…",
+    "ta": "கிளைப் பெயர் அல்லது குறியீடு…",
+    "si": "ශාඛා නම හෝ කේතය…"
+  },
+  "Search branch name or code…": {
+    "en": "Search branch name or code…",
+    "ta": "கிளைப் பெயர் அல்லது குறியீட்டைத் தேடவும்…",
+    "si": "ශාඛා නම හෝ කේතය සොයන්න…"
+  },
+  "Status": {
+    "en": "Status",
+    "ta": "நிலை",
+    "si": "තත්ත්වය"
+  },
+  "STATUS": {
+    "en": "STATUS",
+    "ta": "நிலை",
+    "si": "තත්ත්වය"
+  },
+  "All branches": {
+    "en": "All branches",
+    "ta": "அனைத்து கிளைகளும்",
+    "si": "සියලු ශාඛා"
+  },
+  "accessible": {
+    "en": "accessible",
+    "ta": "அணுகக்கூடிய",
+    "si": "ප්‍රවේශ විය හැකි"
+  },
+  "branch": {
+    "en": "branch",
+    "ta": "கிளை",
+    "si": "ශාඛාවක්"
+  },
+  "branches": {
+    "en": "branches",
+    "ta": "கிளைகள்",
+    "si": "ශාඛා"
+  },
+  "Branch": {
+    "en": "Branch",
+    "ta": "கிளை",
+    "si": "ශාඛාව"
+  },
+  "Managers": {
+    "en": "Managers",
+    "ta": "மேலாளர்கள்",
+    "si": "කළමනාකරුවන්"
+  },
+  "Not assigned": {
+    "en": "Not assigned",
+    "ta": "ஒதுக்கப்படவில்லை",
+    "si": "පවරා නැත"
+  },
+  "Assigned team": {
+    "en": "Assigned team",
+    "ta": "ஒதுக்கப்பட்ட குழு",
+    "si": "පවරා ඇති කණ්ඩායම"
+  },
+  "Assigned team:": {
+    "en": "Assigned team:",
+    "ta": "ஒதுக்கப்பட்ட குழு:",
+    "si": "පවරා ඇති කණ්ඩායම:"
+  },
+  "Edit details & hours": {
+    "en": "Edit details & hours",
+    "ta": "விவரங்கள் மற்றும் நேரத்தைத் திருத்து",
+    "si": "විස්තර සහ වේලාවන් සංස්කරණය"
+  },
+  "View details & hours": {
+    "en": "View details & hours",
+    "ta": "விவரங்கள் மற்றும் நேரத்தைப் பார்",
+    "si": "විස්තර සහ වේලාවන් බලන්න"
+  },
+  "Manage team": {
+    "en": "Manage team",
+    "ta": "குழுவை நிர்வகி",
+    "si": "කණ්ඩායම කළමනාකරණය"
+  },
+  "Loading branches…": {
+    "en": "Loading branches…",
+    "ta": "கிளைகள் ஏற்றப்படுகின்றன…",
+    "si": "ශාඛා පූරණය වෙමින්…"
+  },
+  "Branches are loading or unavailable.": {
+    "en": "Branches are loading or unavailable.",
+    "ta": "கிளைகள் ஏற்றப்படுகின்றன அல்லது கிடைக்கவில்லை.",
+    "si": "ශාඛා පූරණය වෙමින් පවතී හෝ ලබාගත නොහැක."
+  },
+  "Reload branches": {
+    "en": "Reload branches",
+    "ta": "கிளைகளை மீண்டும் ஏற்று",
+    "si": "ශාඛා නැවත පූරණය"
+  },
+  "Retry loading branches": {
+    "en": "Retry loading branches",
+    "ta": "கிளைகளை மீண்டும் ஏற்ற முயற்சி செய்",
+    "si": "ශාඛා පූරණය නැවත උත්සාහ කරන්න"
+  },
+  "No branches match this search.": {
+    "en": "No branches match this search.",
+    "ta": "இந்தத் தேடலுக்கு கிளைகள் இல்லை.",
+    "si": "මෙම සෙවුමට ශාඛා නොමැත."
+  },
+  "No branches yet. Add your first shop location.": {
+    "en": "No branches yet. Add your first shop location.",
+    "ta": "கிளைகள் இல்லை. முதல் கடை இடத்தைச் சேர்க்கவும்.",
+    "si": "තවම ශාඛා නොමැත. පළමු වෙළඳසැල් ස්ථානය එක් කරන්න."
+  },
+  "No active branches are assigned to you. Ask your Owner or Admin to assign a branch.": {
+    "en": "No active branches are assigned to you. Ask your Owner or Admin to assign a branch.",
+    "ta": "உங்களுக்கு செயலில் உள்ள கிளைகள் ஒதுக்கப்படவில்லை. உரிமையாளர் அல்லது நிர்வாகியிடம் கேட்கவும்.",
+    "si": "ඔබට සක්‍රිය ශාඛා පවරා නැත. හිමිකරු හෝ පරිපාලකගෙන් ශාඛාවක් පවරන ලෙස ඉල්ලන්න."
+  },
+  "BRANCH DETAILS": {
+    "en": "BRANCH DETAILS",
+    "ta": "கிளை விவரங்கள்",
+    "si": "ශාඛා විස්තර"
+  },
+  "Create a branch": {
+    "en": "Create a branch",
+    "ta": "கிளையை உருவாக்கவும்",
+    "si": "ශාඛාවක් සාදන්න"
+  },
+  "Branch name": {
+    "en": "Branch name",
+    "ta": "கிளைப் பெயர்",
+    "si": "ශාඛා නම"
+  },
+  "Branch code": {
+    "en": "Branch code",
+    "ta": "கிளைக் குறியீடு",
+    "si": "ශාඛා කේතය"
+  },
+  "Branch address": {
+    "en": "Branch address",
+    "ta": "கிளை முகவரி",
+    "si": "ශාඛා ලිපිනය"
+  },
+  "Branch timezone": {
+    "en": "Branch timezone",
+    "ta": "கிளை நேர வலயம்",
+    "si": "ශාඛා වේලා කලාපය"
+  },
+  "Contact email — optional": {
+    "en": "Contact email — optional",
+    "ta": "தொடர்பு மின்னஞ்சல் — விருப்பம்",
+    "si": "සම්බන්ධතා විද්‍යුත් තැපෑල — විකල්ප"
+  },
+  "Contact phone — optional": {
+    "en": "Contact phone — optional",
+    "ta": "தொடர்பு எண் — விருப்பம்",
+    "si": "සම්බන්ධතා දුරකථනය — විකල්ප"
+  },
+  "Inactive branches are hidden from assigned managers and sales staff.": {
+    "en": "Inactive branches are hidden from assigned managers and sales staff.",
+    "ta": "செயலில் இல்லாத கிளைகள் ஒதுக்கப்பட்ட மேலாளர்கள் மற்றும் பணியாளர்களுக்கு தெரியாது.",
+    "si": "අක්‍රිය ශාඛා පවරා ඇති කළමනාකරුවන්ට සහ සේවකයන්ට නොපෙන්වයි."
+  },
+  "Weekly opening hours": {
+    "en": "Weekly opening hours",
+    "ta": "வாராந்திர திறப்பு நேரங்கள்",
+    "si": "සතිපතා විවෘත වේලාවන්"
+  },
+  "Times use this branch’s timezone. One daytime interval per day; overnight opening and holiday exceptions will come later.": {
+    "en": "Times use this branch’s timezone. One daytime interval per day; overnight opening and holiday exceptions will come later.",
+    "ta": "நேரங்கள் இந்த கிளையின் நேர வலயத்தில் உள்ளன. நாளொன்றுக்கு ஒரு பகல் நேர இடைவெளி; இரவு நேரம் மற்றும் விடுமுறை விதிவிலக்குகள் பின்னர் சேர்க்கப்படும்.",
+    "si": "වේලාවන් මෙම ශාඛාවේ වේලා කලාපය භාවිත කරයි. දිනකට එක් දිවා කාල පරාසයකි; රාත්‍රී විවෘත කිරීම සහ නිවාඩු ව්‍යතිරේක පසුව එක් කෙරේ."
+  },
+  "Monday": {
+    "en": "Monday",
+    "ta": "திங்கள்",
+    "si": "සඳුදා"
+  },
+  "Tuesday": {
+    "en": "Tuesday",
+    "ta": "செவ்வாய்",
+    "si": "අඟහරුවාදා"
+  },
+  "Wednesday": {
+    "en": "Wednesday",
+    "ta": "புதன்",
+    "si": "බදාදා"
+  },
+  "Thursday": {
+    "en": "Thursday",
+    "ta": "வியாழன்",
+    "si": "බ්‍රහස්පතින්දා"
+  },
+  "Friday": {
+    "en": "Friday",
+    "ta": "வெள்ளி",
+    "si": "සිකුරාදා"
+  },
+  "Saturday": {
+    "en": "Saturday",
+    "ta": "சனி",
+    "si": "සෙනසුරාදා"
+  },
+  "Sunday": {
+    "en": "Sunday",
+    "ta": "ஞாயிறு",
+    "si": "ඉරිදා"
+  },
+  "Closed": {
+    "en": "Closed",
+    "ta": "மூடப்பட்டது",
+    "si": "වසා ඇත"
+  },
+  "Opens": {
+    "en": "Opens",
+    "ta": "திறப்பு",
+    "si": "විවෘත වේ"
+  },
+  "Closes": {
+    "en": "Closes",
+    "ta": "மூடுதல்",
+    "si": "වසයි"
+  },
+  "Create branch": {
+    "en": "Create branch",
+    "ta": "கிளையை உருவாக்கு",
+    "si": "ශාඛාව සාදන්න"
+  },
+  "Save branch changes": {
+    "en": "Save branch changes",
+    "ta": "கிளை மாற்றங்களைச் சேமி",
+    "si": "ශාඛා වෙනස්කම් සුරකින්න"
+  },
+  "You have read-only access to this branch.": {
+    "en": "You have read-only access to this branch.",
+    "ta": "இந்த கிளையைப் பார்ப்பதற்கான அணுகல் மட்டுமே உண்டு.",
+    "si": "ඔබට මෙම ශාඛාව බැලීමට පමණක් අවසර ඇත."
+  },
+  "Close editor": {
+    "en": "Close editor",
+    "ta": "திருத்தியை மூடு",
+    "si": "සංස්කාරකය වසන්න"
+  },
+  "Reload saved": {
+    "en": "Reload saved",
+    "ta": "சேமித்ததை மீண்டும் ஏற்று",
+    "si": "සුරැකි දත්ත නැවත පූරණය"
+  },
+  "BRANCH ASSIGNMENTS": {
+    "en": "BRANCH ASSIGNMENTS",
+    "ta": "கிளை ஒதுக்கீடுகள்",
+    "si": "ශාඛා පැවරුම්"
+  },
+  "Team · {0}": {
+    "en": "Team · {0}",
+    "ta": "குழு · {0}",
+    "si": "කණ්ඩායම · {0}"
+  },
+  "Find team members": {
+    "en": "Find team members",
+    "ta": "குழு உறுப்பினர்களைக் கண்டறி",
+    "si": "කණ්ඩායම් සාමාජිකයන් සොයන්න"
+  },
+  "Search name or email…": {
+    "en": "Search name or email…",
+    "ta": "பெயர் அல்லது மின்னஞ்சலைத் தேடு…",
+    "si": "නම හෝ විද්‍යුත් තැපෑල සොයන්න…"
+  },
+  "Loading eligible members…": {
+    "en": "Loading eligible members…",
+    "ta": "தகுதியான உறுப்பினர்கள் ஏற்றப்படுகின்றனர்…",
+    "si": "සුදුසු සාමාජිකයන් පූරණය වෙමින්…"
+  },
+  "Save branch assignments": {
+    "en": "Save branch assignments",
+    "ta": "கிளை ஒதுக்கீடுகளைச் சேமி",
+    "si": "ශාඛා පැවරුම් සුරකින්න"
+  },
+  "Changing a business role or revoking business access clears existing branch assignments.": {
+    "en": "Changing a business role or revoking business access clears existing branch assignments.",
+    "ta": "வணிகப் பதவியை மாற்றுதல் அல்லது அணுகலை நீக்குதல் தற்போதைய கிளை ஒதுக்கீடுகளை நீக்கும்.",
+    "si": "ව්‍යාපාර භූමිකාව වෙනස් කිරීම හෝ ප්‍රවේශය අවලංගු කිරීම පවතින ශාඛා පැවරුම් ඉවත් කරයි."
+  },
+  "No eligible members match. Grant business access under Roles & access first.": {
+    "en": "No eligible members match. Grant business access under Roles & access first.",
+    "ta": "தகுதியான உறுப்பினர்கள் இல்லை. முதலில் பதவிகள் மற்றும் அணுகல் பகுதியில் வணிக அணுகலை வழங்கவும்.",
+    "si": "සුදුසු සාමාජිකයන් නොමැත. මුලින් භූමිකා සහ ප්‍රවේශය යටතේ ව්‍යාපාර ප්‍රවේශය දෙන්න."
+  },
+  "Retry loading team options": {
+    "en": "Retry loading team options",
+    "ta": "குழு தேர்வுகளை மீண்டும் ஏற்று",
+    "si": "කණ්ඩායම් විකල්ප නැවත පූරණය"
+  },
+  "Select active, verified Branch Managers and Sales Staff from this business. Owners and Admins already have access to every branch. Save applies the complete selection.": {
+    "en": "Select active, verified Branch Managers and Sales Staff from this business. Owners and Admins already have access to every branch. Save applies the complete selection.",
+    "ta": "இந்த வணிகத்தில் செயலில் உள்ள, சரிபார்க்கப்பட்ட கிளை மேலாளர்கள் மற்றும் பணியாளர்களைத் தேர்ந்தெடுக்கவும். உரிமையாளர்கள், நிர்வாகிகளுக்கு அனைத்து கிளைகளிலும் அணுகல் உண்டு. சேமித்தல் முழுத் தேர்வையும் பயன்படுத்தும்.",
+    "si": "මෙම ව්‍යාපාරයේ සක්‍රිය, තහවුරු කළ ශාඛා කළමනාකරුවන් සහ විකුණුම් සේවකයන් තෝරන්න. හිමිකරුවන් සහ පරිපාලකයන්ට දැනටමත් සියලු ශාඛා සඳහා ප්‍රවේශය ඇත. සුරැකීමෙන් සම්පූර්ණ තේරීම යෙදේ."
+  },
+  "BUSINESS SETUP": {
+    "en": "BUSINESS SETUP",
+    "ta": "வணிக அமைப்பு",
+    "si": "ව්‍යාපාර සැකසුම"
+  },
+  "Shop details & branding": {
+    "en": "Shop details & branding",
+    "ta": "கடை விவரங்கள் மற்றும் பிராண்டிங்",
+    "si": "වෙළඳසැල් විස්තර සහ සන්නාමය"
+  },
+  "Loading business setup…": {
+    "en": "Loading business setup…",
+    "ta": "வணிக அமைப்பு ஏற்றப்படுகிறது…",
+    "si": "ව්‍යාපාර සැකසුම පූරණය වෙමින්…"
+  },
+  "Business setup complete": {
+    "en": "Business setup complete",
+    "ta": "வணிக அமைப்பு முடிந்தது",
+    "si": "ව්‍යාපාර සැකසුම සම්පූර්ණයි"
+  },
+  "Finish your business setup": {
+    "en": "Finish your business setup",
+    "ta": "வணிக அமைப்பை முடிக்கவும்",
+    "si": "ව්‍යාපාර සැකසුම සම්පූර්ණ කරන්න"
+  },
+  "Business setup progress": {
+    "en": "Business setup progress",
+    "ta": "வணிக அமைப்பு முன்னேற்றம்",
+    "si": "ව්‍යාපාර සැකසුම් ප්‍රගතිය"
+  },
+  "Business contact details": {
+    "en": "Business contact details",
+    "ta": "வணிகத் தொடர்பு விவரங்கள்",
+    "si": "ව්‍යාපාර සම්බන්ධතා විස්තර"
+  },
+  "Brand preferences reviewed": {
+    "en": "Brand preferences reviewed",
+    "ta": "பிராண்ட் விருப்பங்கள் பரிசீலிக்கப்பட்டன",
+    "si": "සන්නාම මනාප සමාලෝචනය කළා"
+  },
+  "Setup confirmed": {
+    "en": "Setup confirmed",
+    "ta": "அமைப்பு உறுதிப்படுத்தப்பட்டது",
+    "si": "සැකසුම තහවුරුයි"
+  },
+  "Branches, products, staff invitations, payments and AI activation are separate setup stages in upcoming modules.": {
+    "en": "Branches, products, staff invitations, payments and AI activation are separate setup stages in upcoming modules.",
+    "ta": "கிளைகள், பொருட்கள், பணியாளர் அழைப்புகள், கட்டணம் மற்றும் AI செயல்படுத்தல் தனித்தனி அமைப்பு நிலைகள்.",
+    "si": "ශාඛා, නිෂ්පාදන, සේවක ආරාධනා, ගෙවීම් සහ AI සක්‍රිය කිරීම වෙනම සැකසුම් අදියර වේ."
+  },
+  "01 / BUSINESS DETAILS": {
+    "en": "01 / BUSINESS DETAILS",
+    "ta": "01 / வணிக விவரங்கள்",
+    "si": "01 / ව්‍යාපාර විස්තර"
+  },
+  "How customers can reach you": {
+    "en": "How customers can reach you",
+    "ta": "வாடிக்கையாளர்கள் உங்களைத் தொடர்புகொள்ள",
+    "si": "පාරිභෝගිකයන්ට ඔබ සම්බන්ධ කරගැනීමට"
+  },
+  "Country": {
+    "en": "Country",
+    "ta": "நாடு",
+    "si": "රට"
+  },
+  "Business contact email": {
+    "en": "Business contact email",
+    "ta": "வணிகத் தொடர்பு மின்னஞ்சல்",
+    "si": "ව්‍යාපාර සම්බන්ධතා විද්‍යුත් තැපෑල"
+  },
+  "Business contact phone": {
+    "en": "Business contact phone",
+    "ta": "வணிகத் தொடர்பு எண்",
+    "si": "ව්‍යාපාර සම්බන්ධතා දුරකථනය"
+  },
+  "Business address": {
+    "en": "Business address",
+    "ta": "வணிக முகவரி",
+    "si": "ව්‍යාපාර ලිපිනය"
+  },
+  "Website — optional": {
+    "en": "Website — optional",
+    "ta": "இணையதளம் — விருப்பம்",
+    "si": "වෙබ් අඩවිය — විකල්ප"
+  },
+  "02 / BRAND PREFERENCES": {
+    "en": "02 / BRAND PREFERENCES",
+    "ta": "02 / பிராண்ட் விருப்பங்கள்",
+    "si": "02 / සන්නාම මනාප"
+  },
+  "Make the experience yours": {
+    "en": "Make the experience yours",
+    "ta": "அனுபவத்தை உங்களுடையதாக்குங்கள்",
+    "si": "අත්දැකීම ඔබේ කරගන්න"
+  },
+  "Primary colour": {
+    "en": "Primary colour",
+    "ta": "முதன்மை நிறம்",
+    "si": "ප්‍රධාන වර්ණය"
+  },
+  "Accent colour": {
+    "en": "Accent colour",
+    "ta": "சிறப்பு நிறம்",
+    "si": "උද්දීපන වර්ණය"
+  },
+  "Preferred customer language": {
+    "en": "Preferred customer language",
+    "ta": "வாடிக்கையாளருக்கான விருப்ப மொழி",
+    "si": "කැමති පාරිභෝගික භාෂාව"
+  },
+  "Customer language is saved for future customer screens. Dashboard language is selected separately.": {
+    "en": "Customer language is saved for future customer screens. Dashboard language is selected separately.",
+    "ta": "வாடிக்கையாளர் மொழி எதிர்கால வாடிக்கையாளர் திரைகளுக்காக சேமிக்கப்படுகிறது. Dashboard மொழியை தனியாக தேர்ந்தெடுக்கவும்.",
+    "si": "පාරිභෝගික භාෂාව ඉදිරි පාරිභෝගික තිර සඳහා සුරකී. පාලක පුවරුවේ භාෂාව වෙනම තෝරන්න."
+  },
+  "Save details & preferences": {
+    "en": "Save details & preferences",
+    "ta": "விவரங்கள் மற்றும் விருப்பங்களைச் சேமி",
+    "si": "විස්තර සහ මනාප සුරකින්න"
+  },
+  "Your business logo": {
+    "en": "Your business logo",
+    "ta": "உங்கள் வணிக இலச்சினை",
+    "si": "ඔබේ ව්‍යාපාර ලාංඡනය"
+  },
+  "Choose logo": {
+    "en": "Choose logo",
+    "ta": "இலச்சினையைத் தேர்ந்தெடு",
+    "si": "ලාංඡනය තෝරන්න"
+  },
+  "PNG, JPG or WebP · up to 2 MB.": {
+    "en": "PNG, JPG or WebP · up to 2 MB.",
+    "ta": "PNG, JPG அல்லது WebP · அதிகபட்சம் 2 MB.",
+    "si": "PNG, JPG හෝ WebP · උපරිම 2 MB."
+  },
+  "32–4096 pixels on each side. Optional; initials are used when no logo is uploaded.": {
+    "en": "32–4096 pixels on each side. Optional; initials are used when no logo is uploaded.",
+    "ta": "ஒவ்வொரு பக்கமும் 32–4096 pixels. விருப்பமானது; இலச்சினை இல்லாவிட்டால் பெயரின் முதல் எழுத்து காட்டப்படும்.",
+    "si": "සෑම පැත්තකම පික්සල 32–4096. විකල්පයි; ලාංඡනයක් නැති විට මුල් අකුර පෙන්වයි."
+  },
+  "Unsaved changes": {
+    "en": "Unsaved changes",
+    "ta": "சேமிக்கப்படாத மாற்றங்கள்",
+    "si": "සුරැකී නැති වෙනස්කම්"
+  },
+  ". Upload to save this logo.": {
+    "en": ". Upload to save this logo.",
+    "ta": ". இலச்சினையைச் சேமிக்க பதிவேற்றவும்.",
+    "si": ". ලාංඡනය සුරැකීමට උඩුගත කරන්න."
+  },
+  "Upload logo": {
+    "en": "Upload logo",
+    "ta": "இலச்சினையைப் பதிவேற்று",
+    "si": "ලාංඡනය උඩුගත කරන්න"
+  },
+  "Remove logo": {
+    "en": "Remove logo",
+    "ta": "இலச்சினையை நீக்கு",
+    "si": "ලාංඡනය ඉවත් කරන්න"
+  },
+  "Review and confirm": {
+    "en": "Review and confirm",
+    "ta": "பரிசீலித்து உறுதிப்படுத்து",
+    "si": "සමාලෝචනය කර තහවුරු කරන්න"
+  },
+  "Save your contact details and review brand preferences, then confirm this business setup.": {
+    "en": "Save your contact details and review brand preferences, then confirm this business setup.",
+    "ta": "தொடர்பு விவரங்களைச் சேமித்து பிராண்ட் விருப்பங்களைப் பரிசீலித்தபின் வணிக அமைப்பை உறுதிப்படுத்தவும்.",
+    "si": "සම්බන්ධතා විස්තර සුරැක, සන්නාම මනාප සමාලෝචනය කර ව්‍යාපාර සැකසුම තහවුරු කරන්න."
+  },
+  "Confirmed ✓": {
+    "en": "Confirmed ✓",
+    "ta": "உறுதிப்படுத்தப்பட்டது ✓",
+    "si": "තහවුරුයි ✓"
+  },
+  "Confirm business setup": {
+    "en": "Confirm business setup",
+    "ta": "வணிக அமைப்பை உறுதிப்படுத்து",
+    "si": "ව්‍යාපාර සැකසුම තහවුරු කරන්න"
+  },
+  "Changes to these settings will require confirmation again.": {
+    "en": "Changes to these settings will require confirmation again.",
+    "ta": "இந்த அமைப்புகளை மாற்றினால் மீண்டும் உறுதிப்படுத்த வேண்டும்.",
+    "si": "මෙම සැකසුම් වෙනස් කළහොත් නැවත තහවුරු කළ යුතුය."
+  },
+  "BRAND PREVIEW": {
+    "en": "BRAND PREVIEW",
+    "ta": "பிராண்ட் முன்னோட்டம்",
+    "si": "සන්නාම පෙරදසුන"
+  },
+  "Business logo preview": {
+    "en": "Business logo preview",
+    "ta": "வணிக இலச்சினை முன்னோட்டம்",
+    "si": "ව්‍යාපාර ලාංඡන පෙරදසුන"
+  },
+  "Your business": {
+    "en": "Your business",
+    "ta": "உங்கள் வணிகம்",
+    "si": "ඔබේ ව්‍යාපාරය"
+  },
+  "Find your next favourite look.": {
+    "en": "Find your next favourite look.",
+    "ta": "உங்கள் அடுத்த பிடித்த தோற்றத்தைக் கண்டறியுங்கள்.",
+    "si": "ඔබේ මීළඟ ප්‍රියතම පෙනුම සොයාගන්න."
+  },
+  "Try a new look →": {
+    "en": "Try a new look →",
+    "ta": "புதிய தோற்றத்தை முயற்சிக்கவும் →",
+    "si": "නව පෙනුමක් අත්හදා බලන්න →"
+  },
+  "Visual preview · AI generation is not active": {
+    "en": "Visual preview · AI generation is not active",
+    "ta": "காட்சி முன்னோட்டம் · AI உருவாக்கம் செயலில் இல்லை",
+    "si": "දෘශ්‍ය පෙරදසුන · AI ජනනය සක්‍රිය නැත"
+  },
+  "You can view this business setup. Only an Owner or Admin can change it.": {
+    "en": "You can view this business setup. Only an Owner or Admin can change it.",
+    "ta": "இந்த வணிக அமைப்பைப் பார்க்கலாம். உரிமையாளர் அல்லது நிர்வாகி மட்டுமே மாற்றலாம்.",
+    "si": "මෙම ව්‍යාපාර සැකසුම බැලිය හැක. හිමිකරු හෝ පරිපාලක පමණක් වෙනස් කළ හැක."
+  },
+  "Reload saved settings": {
+    "en": "Reload saved settings",
+    "ta": "சேமித்த அமைப்புகளை மீண்டும் ஏற்று",
+    "si": "සුරැකි සැකසුම් නැවත පූරණය"
+  },
+  "Retry loading setup": {
+    "en": "Retry loading setup",
+    "ta": "அமைப்பை மீண்டும் ஏற்று",
+    "si": "සැකසුම නැවත පූරණය කරන්න"
+  },
+  "GROW YOUR TEAM": {
+    "en": "GROW YOUR TEAM",
+    "ta": "உங்கள் குழுவை வளர்த்திடுங்கள்",
+    "si": "ඔබේ කණ්ඩායම වර්ධනය කරන්න"
+  },
+  "Staff invitations": {
+    "en": "Staff invitations",
+    "ta": "பணியாளர் அழைப்புகள்",
+    "si": "සේවක ආරාධනා"
+  },
+  "Private invitation link": {
+    "en": "Private invitation link",
+    "ta": "தனிப்பட்ட அழைப்பு இணைப்பு",
+    "si": "පෞද්ගලික ආරාධනා සබැඳිය"
+  },
+  "Copy link": {
+    "en": "Copy link",
+    "ta": "இணைப்பை நகலெடு",
+    "si": "සබැඳිය පිටපත් කරන්න"
+  },
+  "The link is shown after create/resend only. Closing this dialog clears it; resend to generate a new one. It expires in seven days.": {
+    "en": "The link is shown after create/resend only. Closing this dialog clears it; resend to generate a new one. It expires in seven days.",
+    "ta": "உருவாக்கம் அல்லது மீண்டும் அனுப்பியவுடன் மட்டும் இணைப்பு காட்டப்படும். இந்தச் சாளரத்தை மூடினால் அது மறையும். புதிய இணைப்பிற்கு மீண்டும் அனுப்பவும். ஏழு நாட்களில் காலாவதியாகும்.",
+    "si": "සබැඳිය සෑදීමෙන් හෝ නැවත යැවීමෙන් පසුව පමණක් පෙන්වයි. මෙම කවුළුව වැසූ විට එය ඉවත් වේ. අලුත් එකක් සඳහා නැවත යවන්න. දින හතකින් කල් ඉකුත් වේ."
+  },
+  "Invite someone to your shop": {
+    "en": "Invite someone to your shop",
+    "ta": "உங்கள் கடைக்கு பணியாளரை அழைக்கவும்",
+    "si": "ඔබේ වෙළඳසැලට අයෙකුට ආරාධනා කරන්න"
+  },
+  "New staff can create an account without setting up a business. Existing account holders sign in and accept. The owner chooses their role and branches.": {
+    "en": "New staff can create an account without setting up a business. Existing account holders sign in and accept. The owner chooses their role and branches.",
+    "ta": "புதிய பணியாளர்கள் வணிகம் உருவாக்காமல் கணக்கை உருவாக்கலாம். ஏற்கனவே உள்ளவர்கள் உள்நுழைந்து ஏற்கலாம். உரிமையாளர் பதவி மற்றும் கிளைகளைத் தேர்வு செய்வார்.",
+    "si": "නව සේවකයන්ට ව්‍යාපාරයක් නොසාදා ගිණුමක් සෑදිය හැක. පවතින ගිණුම් හිමියන් පිවිස පිළිගනී. භූමිකාව සහ ශාඛා හිමිකරු තෝරයි."
+  },
+  "Staff email": {
+    "en": "Staff email",
+    "ta": "பணியாளர் மின்னஞ்சல்",
+    "si": "සේවක විද්‍යුත් තැපෑල"
+  },
+  "Workspace role": {
+    "en": "Workspace role",
+    "ta": "பணியிடப் பதவி",
+    "si": "වැඩ අවකාශ භූමිකාව"
+  },
+  "Admins can access all business branches. They cannot invite staff or change member access.": {
+    "en": "Admins can access all business branches. They cannot invite staff or change member access.",
+    "ta": "நிர்வாகிகளுக்கு அனைத்து கிளைகளிலும் அணுகல் உண்டு. பணியாளர்களை அழைக்கவோ உறுப்பினர் அணுகலை மாற்றவோ முடியாது.",
+    "si": "පරිපාලකයන්ට සියලු ශාඛා සඳහා ප්‍රවේශය ඇත. සේවක ආරාධනා හෝ සාමාජික ප්‍රවේශ වෙනස්කම් කළ නොහැක."
+  },
+  "Assign branches": {
+    "en": "Assign branches",
+    "ta": "கிளைகளை ஒதுக்கவும்",
+    "si": "ශාඛා පවරන්න"
+  },
+  "Optional": {
+    "en": "Optional",
+    "ta": "விருப்பம்",
+    "si": "විකල්ප"
+  },
+  "Find active branches": {
+    "en": "Find active branches",
+    "ta": "செயலில் உள்ள கிளைகளைத் தேடு",
+    "si": "සක්‍රිය ශාඛා සොයන්න"
+  },
+  "No active branches match. You can assign branches after the staff member joins.": {
+    "en": "No active branches match. You can assign branches after the staff member joins.",
+    "ta": "பொருத்தமான செயலில் உள்ள கிளைகள் இல்லை. பணியாளர் இணைந்தபின் கிளைகளை ஒதுக்கலாம்.",
+    "si": "ගැළපෙන සක්‍රිය ශාඛා නොමැත. සේවකයා එක් වූ පසු ශාඛා පවරන්න."
+  },
+  "Create & email invitation →": {
+    "en": "Create & email invitation →",
+    "ta": "அழைப்பை உருவாக்கி அனுப்பு →",
+    "si": "ආරාධනාව සාදා යවන්න →"
+  },
+  "No membership is granted until the recipient accepts. Review existing members under Roles & access; use Branches to change assignments later.": {
+    "en": "No membership is granted until the recipient accepts. Review existing members under Roles & access; use Branches to change assignments later.",
+    "ta": "பெறுபவர் ஏற்கும்வரை உறுப்பினர் அணுகல் வழங்கப்படாது. தற்போதைய உறுப்பினர்களை பதவிகள் மற்றும் அணுகல் பகுதியில் பார்க்கவும்; கிளை ஒதுக்கீடுகளை கிளைகள் பகுதியில் மாற்றவும்.",
+    "si": "ලබන්නා පිළිගන්නා තෙක් සාමාජිකත්වය ලබා නොදේ. පවතින සාමාජිකයන් භූමිකා සහ ප්‍රවේශය යටතේ බලන්න; පැවරුම් වෙනස් කිරීමට ශාඛා භාවිත කරන්න."
+  },
+  "Invitation history": {
+    "en": "Invitation history",
+    "ta": "அழைப்பு வரலாறு",
+    "si": "ආරාධනා ඉතිහාසය"
+  },
+  "Staff invitation history": {
+    "en": "Staff invitation history",
+    "ta": "பணியாளர் அழைப்பு வரலாறு",
+    "si": "සේවක ආරාධනා ඉතිහාසය"
+  },
+  "Search invited email": {
+    "en": "Search invited email",
+    "ta": "அழைக்கப்பட்ட மின்னஞ்சலைத் தேடு",
+    "si": "ආරාධිත විද්‍යුත් තැපෑල සොයන්න"
+  },
+  "Email address…": {
+    "en": "Email address…",
+    "ta": "மின்னஞ்சல் முகவரி…",
+    "si": "විද්‍යුත් තැපැල් ලිපිනය…"
+  },
+  "Loading invitations…": {
+    "en": "Loading invitations…",
+    "ta": "அழைப்புகள் ஏற்றப்படுகின்றன…",
+    "si": "ආරාධනා පූරණය වෙමින්…"
+  },
+  "EMAIL / ROLE": {
+    "en": "EMAIL / ROLE",
+    "ta": "மின்னஞ்சல் / பதவி",
+    "si": "විද්‍යුත් තැපෑල / භූමිකාව"
+  },
+  "EXPIRY": {
+    "en": "EXPIRY",
+    "ta": "காலாவதி",
+    "si": "කල් ඉකුත්වීම"
+  },
+  "Email submission failed": {
+    "en": "Email submission failed",
+    "ta": "மின்னஞ்சல் அனுப்பல் தோல்வியடைந்தது",
+    "si": "විද්‍යුත් තැපෑල යැවීම අසාර්ථකයි"
+  },
+  "Email requested": {
+    "en": "Email requested",
+    "ta": "மின்னஞ்சல் அனுப்பக் கோரப்பட்டது",
+    "si": "විද්‍යුත් තැපෑල යැවීමට ඉල්ලීය"
+  },
+  "Email pending": {
+    "en": "Email pending",
+    "ta": "மின்னஞ்சல் நிலுவையில் உள்ளது",
+    "si": "විද්‍යුත් තැපෑල පොරොත්තුවෙන්"
+  },
+  "Resend": {
+    "en": "Resend",
+    "ta": "மீண்டும் அனுப்பு",
+    "si": "නැවත යවන්න"
+  },
+  "Revoke invite": {
+    "en": "Revoke invite",
+    "ta": "அழைப்பை ரத்து செய்",
+    "si": "ආරාධනාව අවලංගු කරන්න"
+  },
+  "Manage under Roles & access": {
+    "en": "Manage under Roles & access",
+    "ta": "பதவிகள் மற்றும் அணுகலில் நிர்வகிக்கவும்",
+    "si": "භූමිකා සහ ප්‍රවේශය යටතේ කළමනාකරණය කරන්න"
+  },
+  "No invitations yet.": {
+    "en": "No invitations yet.",
+    "ta": "அழைப்புகள் இன்னும் இல்லை.",
+    "si": "තවම ආරාධනා නොමැත."
+  },
+  "Retry loading invitations": {
+    "en": "Retry loading invitations",
+    "ta": "அழைப்புகளை மீண்டும் ஏற்று",
+    "si": "ආරාධනා නැවත පූරණය කරන්න"
+  },
+  "YOU’RE INVITED": {
+    "en": "YOU’RE INVITED",
+    "ta": "உங்களுக்கு அழைப்பு வந்துள்ளது",
+    "si": "ඔබට ආරාධනා කර ඇත"
+  },
+  "A place on": {
+    "en": "A place on",
+    "ta": "உங்களுக்கான இடம்",
+    "si": "ඔබට තැනක්"
+  },
+  " the team.": {
+    "en": " the team.",
+    "ta": "குழுவில்.",
+    "si": "කණ්ඩායමේ."
+  },
+  "the team.": {
+    "en": "the team.",
+    "ta": "குழுவில்.",
+    "si": "කණ්ඩායමේ."
+  },
+  "Join your shop’s workspace with the role and branch access your owner has chosen for you.": {
+    "en": "Join your shop’s workspace with the role and branch access your owner has chosen for you.",
+    "ta": "உரிமையாளர் தேர்ந்தெடுத்த பதவி மற்றும் கிளை அணுகலுடன் கடையின் பணியிடத்தில் இணையுங்கள்.",
+    "si": "හිමිකරු තෝරා ඇති භූමිකාව සහ ශාඛා ප්‍රවේශය සමඟ වෙළඳසැලේ වැඩ අවකාශයට එක් වන්න."
+  },
+  "One account. Your assigned shops.": {
+    "en": "One account. Your assigned shops.",
+    "ta": "ஒரே கணக்கு. ஒதுக்கப்பட்ட கடைகள்.",
+    "si": "එක ගිණුමක්. ඔබට පවරා ඇති වෙළඳසැල්."
+  },
+  "No business setup needed to join.": {
+    "en": "No business setup needed to join.",
+    "ta": "இணைய வணிக அமைப்பு தேவையில்லை.",
+    "si": "එක් වීමට ව්‍යාපාර සැකසුමක් අවශ්‍ය නැත."
+  },
+  "STAFF INVITATION": {
+    "en": "STAFF INVITATION",
+    "ta": "பணியாளர் அழைப்பு",
+    "si": "සේවක ආරාධනාව"
+  },
+  "Opening your invitation…": {
+    "en": "Opening your invitation…",
+    "ta": "உங்கள் அழைப்பு திறக்கப்படுகிறது…",
+    "si": "ඔබේ ආරාධනාව විවෘත වෙමින්…"
+  },
+  "Join {0}": {
+    "en": "Join {0}",
+    "ta": "{0} உடன் இணையவும்",
+    "si": "{0} වෙත එක් වන්න"
+  },
+  "Invitation unavailable": {
+    "en": "Invitation unavailable",
+    "ta": "அழைப்பு கிடைக்கவில்லை",
+    "si": "ආරාධනාව ලබාගත නොහැක"
+  },
+  "Checking invitation…": {
+    "en": "Checking invitation…",
+    "ta": "அழைப்பு சரிபார்க்கப்படுகிறது…",
+    "si": "ආරාධනාව පරීක්ෂා කරමින්…"
+  },
+  "Invited email": {
+    "en": "Invited email",
+    "ta": "அழைக்கப்பட்ட மின்னஞ்சல்",
+    "si": "ආරාධිත විද්‍යුත් තැපෑල"
+  },
+  "Your role": {
+    "en": "Your role",
+    "ta": "உங்கள் பதவி",
+    "si": "ඔබේ භූමිකාව"
+  },
+  "All business branches": {
+    "en": "All business branches",
+    "ta": "வணிகத்தின் அனைத்து கிளைகளும்",
+    "si": "ව්‍යාපාරයේ සියලු ශාඛා"
+  },
+  "The owner will assign branches later": {
+    "en": "The owner will assign branches later",
+    "ta": "உரிமையாளர் பின்னர் கிளைகளை ஒதுக்குவார்",
+    "si": "හිමිකරු පසුව ශාඛා පවරනු ඇත"
+  },
+  "Expires": {
+    "en": "Expires",
+    "ta": "காலாவதி",
+    "si": "කල් ඉකුත් වීම"
+  },
+  "An invited branch is no longer active. Ask the owner for an updated invitation.": {
+    "en": "An invited branch is no longer active. Ask the owner for an updated invitation.",
+    "ta": "அழைப்பிலுள்ள கிளை செயலில் இல்லை. புதிய அழைப்பிற்கு உரிமையாளரைக் கேட்கவும்.",
+    "si": "ආරාධිත ශාඛාවක් දැන් සක්‍රිය නැත. යාවත්කාලීන ආරාධනාවක් හිමිකරුගෙන් ඉල්ලන්න."
+  },
+  "You are signed in as": {
+    "en": "You are signed in as",
+    "ta": "உள்நுழைந்துள்ள கணக்கு",
+    "si": "ඔබ පිවිස ඇත්තේ"
+  },
+  ". This invitation is for a different email address.": {
+    "en": ". This invitation is for a different email address.",
+    "ta": ". இந்த அழைப்பு வேறு மின்னஞ்சலுக்கானது.",
+    "si": ". මෙම ආරාධනාව වෙනත් විද්‍යුත් තැපෑලක් සඳහාය."
+  },
+  "Sign out and use invited account": {
+    "en": "Sign out and use invited account",
+    "ta": "வெளியேறி அழைக்கப்பட்ட கணக்கைப் பயன்படுத்து",
+    "si": "වර වී ආරාධිත ගිණුම භාවිත කරන්න"
+  },
+  ". Accept to join this business with the access shown above.": {
+    "en": ". Accept to join this business with the access shown above.",
+    "ta": ". மேலே காட்டிய அணுகலுடன் இந்த வணிகத்தில் இணைய ஏற்கவும்.",
+    "si": ". ඉහත පෙන්වා ඇති ප්‍රවේශය සමඟ එක් වීමට පිළිගන්න."
+  },
+  "Joining…": {
+    "en": "Joining…",
+    "ta": "இணைக்கப்படுகிறது…",
+    "si": "එක් වෙමින්…"
+  },
+  "Accept invitation & join →": {
+    "en": "Accept invitation & join →",
+    "ta": "அழைப்பை ஏற்று இணையவும் →",
+    "si": "ආරාධනාව පිළිගෙන එක් වන්න →"
+  },
+  "Use a different account": {
+    "en": "Use a different account",
+    "ta": "வேறு கணக்கைப் பயன்படுத்து",
+    "si": "වෙනත් ගිණුමක් භාවිත කරන්න"
+  },
+  "Choose account access": {
+    "en": "Choose account access",
+    "ta": "கணக்கு அணுகலைத் தேர்ந்தெடு",
+    "si": "ගිණුම් ප්‍රවේශය තෝරන්න"
+  },
+  "New staff account": {
+    "en": "New staff account",
+    "ta": "புதிய பணியாளர் கணக்கு",
+    "si": "නව සේවක ගිණුම"
+  },
+  "I have an account": {
+    "en": "I have an account",
+    "ta": "எனக்கு கணக்கு உள்ளது",
+    "si": "මට ගිණුමක් ඇත"
+  },
+  "Create your personal staff account and join. Your invitation confirms the email above; no business will be created.": {
+    "en": "Create your personal staff account and join. Your invitation confirms the email above; no business will be created.",
+    "ta": "தனிப்பட்ட பணியாளர் கணக்கை உருவாக்கி இணையவும். அழைப்பு மேலுள்ள மின்னஞ்சலை உறுதிசெய்கிறது; வணிகம் உருவாக்கப்படாது.",
+    "si": "පෞද්ගලික සේවක ගිණුම සාදා එක් වන්න. ආරාධනාව ඉහත විද්‍යුත් තැපෑල තහවුරු කරයි; ව්‍යාපාරයක් සාදන්නේ නැත."
+  },
+  "Sign in with the invited email, then review and accept this invitation.": {
+    "en": "Sign in with the invited email, then review and accept this invitation.",
+    "ta": "அழைக்கப்பட்ட மின்னஞ்சலுடன் உள்நுழைந்து, அழைப்பைப் பரிசீலித்து ஏற்கவும்.",
+    "si": "ආරාධිත විද්‍යුත් තැපෑලෙන් පිවිස, ආරාධනාව සමාලෝචනය කර පිළිගන්න."
+  },
+  "Create staff account & join →": {
+    "en": "Create staff account & join →",
+    "ta": "பணியாளர் கணக்கை உருவாக்கி இணையவும் →",
+    "si": "සේවක ගිණුම සාදා එක් වන්න →"
+  },
+  "Sign in to review invitation →": {
+    "en": "Sign in to review invitation →",
+    "ta": "அழைப்பைப் பார்க்க உள்நுழையவும் →",
+    "si": "ආරාධනාව බැලීමට පිවිසෙන්න →"
+  },
+  "Reset password in another tab": {
+    "en": "Reset password in another tab",
+    "ta": "வேறு tab-ல் கடவுச்சொல்லை மீட்டமைக்கவும்",
+    "si": "වෙනත් ටැබයක මුරපදය යළි සකසන්න"
+  },
+  ", then return to this invitation.": {
+    "en": ", then return to this invitation.",
+    "ta": ", பின்னர் இந்த அழைப்பிற்குத் திரும்பவும்.",
+    "si": ", ඉන්පසු මෙම ආරාධනාවට ආපසු එන්න."
+  },
+  "Only accept if you recognize this shop and expected the invitation. Keep this private link to yourself.": {
+    "en": "Only accept if you recognize this shop and expected the invitation. Keep this private link to yourself.",
+    "ta": "இந்த கடையை அறிந்திருந்து அழைப்பை எதிர்பார்த்திருந்தால் மட்டும் ஏற்கவும். இந்த தனிப்பட்ட இணைப்பைப் பாதுகாக்கவும்.",
+    "si": "වෙළඳසැල හඳුනන්නේ නම් සහ ආරාධනාව අපේක්ෂා කළේ නම් පමණක් පිළිගන්න. මෙම පෞද්ගලික සබැඳිය සුරකින්න."
+  },
+  "Check link again": {
+    "en": "Check link again",
+    "ta": "இணைப்பை மீண்டும் சரிபார்",
+    "si": "සබැඳිය නැවත පරීක්ෂා කරන්න"
+  },
+  "← Back to AI Mirror": {
+    "en": "← Back to AI Mirror",
+    "ta": "← AI Mirror-க்குத் திரும்பு",
+    "si": "← AI Mirror වෙත ආපසු"
+  },
+  "This invitation link is incomplete. Ask your shop owner for the full link.": {
+    "en": "This invitation link is incomplete. Ask your shop owner for the full link.",
+    "ta": "அழைப்பு இணைப்பு முழுமையாக இல்லை. முழு இணைப்பை உரிமையாளரிடம் கேட்கவும்.",
+    "si": "මෙම ආරාධනා සබැඳිය අසම්පූර්ණයි. සම්පූර්ණ සබැඳිය හිමිකරුගෙන් ඉල්ලන්න."
+  },
+  "Workspace updated.": {
+    "en": "Workspace updated.",
+    "ta": "பணியிடம் புதுப்பிக்கப்பட்டது.",
+    "si": "වැඩ අවකාශය යාවත්කාලීනයි."
+  },
+  "Workspace created. Select it to make it active.": {
+    "en": "Workspace created. Select it to make it active.",
+    "ta": "பணியிடம் உருவாக்கப்பட்டது. செயலில் வைக்க அதைத் தேர்ந்தெடுக்கவும்.",
+    "si": "වැඩ අවකාශය සාදන ලදී. සක්‍රිය කිරීමට එය තෝරන්න."
+  },
+  "Switched to {0}.": {
+    "en": "Switched to {0}.",
+    "ta": "{0} பணியிடத்திற்கு மாற்றப்பட்டது.",
+    "si": "{0} වෙත මාරු විය."
+  },
+  "Your name was updated.": {
+    "en": "Your name was updated.",
+    "ta": "உங்கள் பெயர் புதுப்பிக்கப்பட்டது.",
+    "si": "ඔබේ නම යාවත්කාලීනයි."
+  },
+  "You have signed out.": {
+    "en": "You have signed out.",
+    "ta": "நீங்கள் வெளியேறிவிட்டீர்கள்.",
+    "si": "ඔබ වර වී ඇත."
+  },
+  "Branch details saved.": {
+    "en": "Branch details saved.",
+    "ta": "கிளை விவரங்கள் சேமிக்கப்பட்டன.",
+    "si": "ශාඛා විස්තර සුරකින ලදී."
+  },
+  "Branch assignments saved.": {
+    "en": "Branch assignments saved.",
+    "ta": "கிளை ஒதுக்கீடுகள் சேமிக்கப்பட்டன.",
+    "si": "ශාඛා පැවරුම් සුරකින ලදී."
+  },
+  "Branch created. Use Manage team to assign managers and staff.": {
+    "en": "Branch created. Use Manage team to assign managers and staff.",
+    "ta": "கிளை உருவாக்கப்பட்டது. மேலாளர்கள் மற்றும் பணியாளர்களை ஒதுக்க குழு நிர்வாகத்தை பயன்படுத்தவும்.",
+    "si": "ශාඛාව සාදන ලදී. කළමනාකරුවන් සහ සේවකයන් පවරන්න කණ්ඩායම් කළමනාකරණය භාවිත කරන්න."
+  },
+  "Business details and brand preferences saved.": {
+    "en": "Business details and brand preferences saved.",
+    "ta": "வணிக விவரங்கள் மற்றும் பிராண்ட் விருப்பங்கள் சேமிக்கப்பட்டன.",
+    "si": "ව්‍යාපාර විස්තර සහ සන්නාම මනාප සුරකින ලදී."
+  },
+  "Business setup confirmed.": {
+    "en": "Business setup confirmed.",
+    "ta": "வணிக அமைப்பு உறுதிப்படுத்தப்பட்டது.",
+    "si": "ව්‍යාපාර සැකසුම තහවුරු කරන ලදී."
+  },
+  "Logo updated.": {
+    "en": "Logo updated.",
+    "ta": "இலச்சினை புதுப்பிக்கப்பட்டது.",
+    "si": "ලාංඡනය යාවත්කාලීනයි."
+  },
+  "Invitation revoked. It cannot be used to join.": {
+    "en": "Invitation revoked. It cannot be used to join.",
+    "ta": "அழைப்பு ரத்து செய்யப்பட்டது. இதைப் பயன்படுத்தி இணைய முடியாது.",
+    "si": "ආරාධනාව අවලංගුයි. එය එක් වීමට භාවිත කළ නොහැක."
+  },
+  "New invitation link created. The old link no longer works.": {
+    "en": "New invitation link created. The old link no longer works.",
+    "ta": "புதிய அழைப்பு இணைப்பு உருவானது. பழைய இணைப்பு இனி செயல்படாது.",
+    "si": "නව ආරාධනා සබැඳියක් සාදන ලදී. පැරණි සබැඳිය දැන් ක්‍රියා නොකරයි."
+  },
+  "New link created, but email submission failed.": {
+    "en": "New link created, but email submission failed.",
+    "ta": "புதிய இணைப்பு உருவானது; மின்னஞ்சல் அனுப்பல் தோல்வியடைந்தது.",
+    "si": "නව සබැඳිය සාදන ලදී, නමුත් විද්‍යුත් තැපෑල යැවීම අසාර්ථකයි."
+  },
+  "Invitation created. Email was submitted to your configured mail service.": {
+    "en": "Invitation created. Email was submitted to your configured mail service.",
+    "ta": "அழைப்பு உருவானது. அமைக்கப்பட்ட மின்னஞ்சல் சேவைக்கு அனுப்பப்பட்டது.",
+    "si": "ආරාධනාව සාදන ලදී. සකසා ඇති තැපැල් සේවාවට ඉදිරිපත් කළා."
+  },
+  "Invitation created, but email submission failed. Check mail settings, then resend or share the private link.": {
+    "en": "Invitation created, but email submission failed. Check mail settings, then resend or share the private link.",
+    "ta": "அழைப்பு உருவானது; மின்னஞ்சல் அனுப்பல் தோல்வியடைந்தது. அமைப்புகளைச் சரிபார்த்து மீண்டும் அனுப்பவும் அல்லது தனிப்பட்ட இணைப்பைப் பகிரவும்.",
+    "si": "ආරාධනාව සාදන ලදී, නමුත් ලිපිය යැවීම අසාර්ථකයි. තැපැල් සැකසුම් පරීක්ෂා කර නැවත යවන්න හෝ පෞද්ගලික සබැඳිය බෙදාගන්න."
+  },
+  "Private invitation link copied. Share it only with the invited person.": {
+    "en": "Private invitation link copied. Share it only with the invited person.",
+    "ta": "தனிப்பட்ட அழைப்பு இணைப்பு நகலெடுக்கப்பட்டது. அழைக்கப்பட்டவருடன் மட்டும் பகிரவும்.",
+    "si": "පෞද්ගලික ආරාධනා සබැඳිය පිටපත් කළා. ආරාධිත පුද්ගලයා සමඟ පමණක් බෙදාගන්න."
+  },
+  "Copy is unavailable. Select the link below and copy it manually.": {
+    "en": "Copy is unavailable. Select the link below and copy it manually.",
+    "ta": "நகலெடுக்க முடியவில்லை. கீழுள்ள இணைப்பைத் தேர்ந்தெடுத்து கையால் நகலெடுக்கவும்.",
+    "si": "පිටපත් කිරීම ලබාගත නොහැක. පහත සබැඳිය තෝරා අතින් පිටපත් කරන්න."
+  },
+  "AI": {
+    "en": "AI",
+    "ta": "AI",
+    "si": "AI"
+  },
+  "AI Mirror": {
+    "en": "AI Mirror",
+    "ta": "AI Mirror",
+    "si": "AI Mirror"
+  },
+  "AI Mirror SaaS": {
+    "en": "AI Mirror SaaS",
+    "ta": "AI Mirror SaaS",
+    "si": "AI Mirror SaaS"
+  },
+  "AI VIRTUAL TRY-ON / PROJECT 001": {
+    "en": "AI VIRTUAL TRY-ON / PROJECT 001",
+    "ta": "AI VIRTUAL TRY-ON / PROJECT 001",
+    "si": "AI VIRTUAL TRY-ON / PROJECT 001"
+  },
+  "Asia/Colombo": {
+    "en": "Asia/Colombo",
+    "ta": "Asia/Colombo",
+    "si": "Asia/Colombo"
+  },
+  "Laravel API + React": {
+    "en": "Laravel API + React",
+    "ta": "Laravel API + React",
+    "si": "Laravel API + React"
+  },
+  "PHP 8.3+, Composer 2, Node.js 22.12+ and MySQL 8. Check SETUP-WINDOWS.md for exact commands.": {
+    "en": "PHP 8.3+, Composer 2, Node.js 22.12+ and MySQL 8. Check SETUP-WINDOWS.md for exact commands.",
+    "ta": "PHP 8.3+, Composer 2, Node.js 22.12+ and MySQL 8. Check SETUP-WINDOWS.md for exact commands.",
+    "si": "PHP 8.3+, Composer 2, Node.js 22.12+ and MySQL 8. Check SETUP-WINDOWS.md for exact commands."
+  },
+  "cd apps/api": {
+    "en": "cd apps/api",
+    "ta": "cd apps/api",
+    "si": "cd apps/api"
+  },
+  "cd apps/web": {
+    "en": "cd apps/web",
+    "ta": "cd apps/web",
+    "si": "cd apps/web"
+  },
+  "npm ci": {
+    "en": "npm ci",
+    "ta": "npm ci",
+    "si": "npm ci"
+  },
+  "npm run dev": {
+    "en": "npm run dev",
+    "ta": "npm run dev",
+    "si": "npm run dev"
+  },
+  "npm run setup:api": {
+    "en": "npm run setup:api",
+    "ta": "npm run setup:api",
+    "si": "npm run setup:api"
+  },
+  "php artisan serve": {
+    "en": "php artisan serve",
+    "ta": "php artisan serve",
+    "si": "php artisan serve"
+  },
+  "m": {
+    "en": "m",
+    "ta": "m",
+    "si": "m"
+  },
+  "mirror": {
+    "en": "mirror",
+    "ta": "mirror",
+    "si": "mirror"
+  },
+  "s": {
+    "en": "s",
+    "ta": "s",
+    "si": "s"
+  },
+  "{0} / {1} → ": {
+    "en": "{0} / {1} → ",
+    "ta": "{0} / {1} → ",
+    "si": "{0} / {1} → "
+  },
+  "/5 · Garment": {
+    "en": "/5 · Garment",
+    "ta": "/5 · ஆடை",
+    "si": "/5 · ඇඳුම"
+  },
+  "45 modules, ordered around dependencies and release checks.": {
+    "en": "45 modules, ordered around dependencies and release checks.",
+    "ta": "சார்புகள் மற்றும் வெளியீட்டுச் சோதனைகளின் வரிசையில் 45 தொகுதிகள்.",
+    "si": "පරායත්තතා සහ නිකුතු පරීක්ෂාවන් අනුව සැකසූ මොඩියුල 45 ක්."
+  },
+  "A new way to try on.": {
+    "en": "A new way to try on.",
+    "ta": "ஆடை அணிந்து பார்க்க புதிய வழி.",
+    "si": "ඇඳුම් අත්හදා බැලීමට නව ක්‍රමයක්."
+  },
+  "A subscription platform for clothing shops, with private customer sessions, AI-generated looks and photos customers can take home.": {
+    "en": "A subscription platform for clothing shops, with private customer sessions, AI-generated looks and photos customers can take home.",
+    "ta": "தனிப்பட்ட வாடிக்கையாளர் அமர்வுகள், AI தோற்றங்கள் மற்றும் எடுத்துச் செல்லக்கூடிய புகைப்படங்களுடன் ஆடைக் கடைகளுக்கான சந்தா தளம்.",
+    "si": "පෞද්ගලික පාරිභෝගික සැසි, AI පෙනුම් සහ රැගෙන යා හැකි ඡායාරූප සහිත ඇඟලුම් වෙළඳසැල් සඳහා දායකත්ව වේදිකාවක්."
+  },
+  "ACCEPTED OUTPUTS": {
+    "en": "ACCEPTED OUTPUTS",
+    "ta": "ஏற்கப்பட்ட முடிவுகள்",
+    "si": "පිළිගත් ප්‍රතිඵල"
+  },
+  "AVERAGE COST": {
+    "en": "AVERAGE COST",
+    "ta": "சராசரி செலவு",
+    "si": "සාමාන්‍ය පිරිවැය"
+  },
+  "AVERAGE LATENCY": {
+    "en": "AVERAGE LATENCY",
+    "ta": "சராசரி நேரம்",
+    "si": "සාමාන්‍ය ප්‍රමාදය"
+  },
+  "Accepted": {
+    "en": "Accepted",
+    "ta": "ஏற்கப்பட்டது",
+    "si": "පිළිගෙන ඇත"
+  },
+  "BUILD SCOPE": {
+    "en": "BUILD SCOPE",
+    "ta": "உருவாக்க வரம்பு",
+    "si": "සංවර්ධන විෂය පථය"
+  },
+  "Before the next module": {
+    "en": "Before the next module",
+    "ta": "அடுத்த தொகுதிக்கு முன்",
+    "si": "ඊළඟ මොඩියුලයට පෙර"
+  },
+  "Built for every shop.": {
+    "en": "Built for every shop.",
+    "ta": "ஒவ்வொரு கடைக்காகவும் உருவாக்கப்பட்டது.",
+    "si": "සෑම වෙළඳසැලක් සඳහාම."
+  },
+  "CATEGORY": {
+    "en": "CATEGORY",
+    "ta": "வகை",
+    "si": "කාණ්ඩය"
+  },
+  "CONNECTION CHECK": {
+    "en": "CONNECTION CHECK",
+    "ta": "இணைப்புச் சோதனை",
+    "si": "සම්බන්ධතා පරීක්ෂාව"
+  },
+  "COST": {
+    "en": "COST",
+    "ta": "செலவு",
+    "si": "පිරිවැය"
+  },
+  "CURRENT MILESTONE": {
+    "en": "CURRENT MILESTONE",
+    "ta": "தற்போதைய கட்டம்",
+    "si": "වත්මන් අදියර"
+  },
+  "Check API connection": {
+    "en": "Check API connection",
+    "ta": "API இணைப்பைச் சரிபார்",
+    "si": "API සම්බන්ධතාව පරීක්ෂා කරන්න"
+  },
+  "Checking…": {
+    "en": "Checking…",
+    "ta": "சரிபார்க்கப்படுகிறது…",
+    "si": "පරීක්ෂා කරමින්…"
+  },
+  "Collect consented garment validation samples": {
+    "en": "Collect consented garment validation samples",
+    "ta": "ஒப்புதலுடன் ஆடை சரிபார்ப்பு மாதிரிகளைச் சேகரிக்கவும்",
+    "si": "කැමැත්ත ලබාගත් ඇඟලුම් ඇගයීම් සාම්පල එකතු කරන්න"
+  },
+  "Concept illustration · no AI generation": {
+    "en": "Concept illustration · no AI generation",
+    "ta": "கருத்து விளக்கப்படம் · AI உருவாக்கம் இல்லை",
+    "si": "සංකල්ප රූපය · AI ජනනයක් නොවේ"
+  },
+  "Confirm PHP and database connectivity": {
+    "en": "Confirm PHP and database connectivity",
+    "ta": "PHP மற்றும் தரவுத்தள இணைப்பை உறுதிசெய்",
+    "si": "PHP සහ දත්ත සමුදා සම්බන්ධතාව තහවුරු කරන්න"
+  },
+  "Consent, expiring results and photo deletion": {
+    "en": "Consent, expiring results and photo deletion",
+    "ta": "ஒப்புதல், காலாவதியாகும் முடிவுகள் மற்றும் புகைப்பட நீக்கம்",
+    "si": "කැමැත්ත, කල් ඉකුත් වන ප්‍රතිඵල සහ ඡායාරූප මකා දැමීම"
+  },
+  "Create the Laravel API": {
+    "en": "Create the Laravel API",
+    "ta": "Laravel API-ஐ உருவாக்கு",
+    "si": "Laravel API සාදන්න"
+  },
+  "Credits reserved before generation": {
+    "en": "Credits reserved before generation",
+    "ta": "உருவாக்கத்திற்கு முன் credits ஒதுக்கப்படும்",
+    "si": "ජනනයට පෙර බැර වෙන් කෙරේ"
+  },
+  "Current milestone": {
+    "en": "Current milestone",
+    "ta": "தற்போதைய கட்டம்",
+    "si": "වත්මන් අදියර"
+  },
+  "Data table, scroll horizontally to see all columns": {
+    "en": "Data table, scroll horizontally to see all columns",
+    "ta": "அனைத்து நெடுவரிசைகளுக்கும் அட்டவணையை கிடைமட்டமாக நகர்த்தவும்",
+    "si": "සියලු තීරු බැලීමට වගුව තිරස්ව අනුචලනය කරන්න"
+  },
+  "Delete": {
+    "en": "Delete",
+    "ta": "நீக்கு",
+    "si": "මකන්න"
+  },
+  "Development release · Live AI and billing are upcoming modules.": {
+    "en": "Development release · Live AI and billing are upcoming modules.",
+    "ta": "உருவாக்க வெளியீடு · நேரடி AI மற்றும் கட்டணம் எதிர்வரும் தொகுதிகளில்.",
+    "si": "සංවර්ධන නිකුතුව · සජීවී AI සහ බිල්පත් ඉදිරි මොඩියුලවල."
+  },
+  "Explore the build plan": {
+    "en": "Explore the build plan",
+    "ta": "உருவாக்கத் திட்டத்தைப் பார்",
+    "si": "සංවර්ධන සැලැස්ම බලන්න"
+  },
+  "Export JSON ↓": {
+    "en": "Export JSON ↓",
+    "ta": "JSON ஏற்றுமதி ↓",
+    "si": "JSON අපනයනය ↓"
+  },
+  "External website and POS integrations are deferred.": {
+    "en": "External website and POS integrations are deferred.",
+    "ta": "வெளி இணையதளம் மற்றும் POS இணைப்புகள் பின்னர் சேர்க்கப்படும்.",
+    "si": "බාහිර වෙබ් අඩවි සහ POS ඒකාබද්ධ කිරීම් පසුවට කල් දමා ඇත."
+  },
+  "Filter phase": {
+    "en": "Filter phase",
+    "ta": "கட்டத்தை வடிகட்டு",
+    "si": "අදියර පෙරන්න"
+  },
+  "For a fresh installation only. Existing projects must not rerun setup:api.": {
+    "en": "For a fresh installation only. Existing projects must not rerun setup:api.",
+    "ta": "புதிய நிறுவலுக்கு மட்டும். ஏற்கனவே உள்ள திட்டங்களில் setup:api மீண்டும் இயக்க வேண்டாம்.",
+    "si": "නව ස්ථාපනයකට පමණි. පවතින ව්‍යාපෘතිවල setup:api නැවත ධාවනය නොකරන්න."
+  },
+  "From foundation to launch.": {
+    "en": "From foundation to launch.",
+    "ta": "அடித்தளத்திலிருந்து வெளியீடுவரை.",
+    "si": "පදනමේ සිට දියත් කිරීම දක්වා."
+  },
+  "Garment accuracy": {
+    "en": "Garment accuracy",
+    "ta": "ஆடைத் துல்லியம்",
+    "si": "ඇඳුමේ නිරවද්‍යතාව"
+  },
+  "Garment category": {
+    "en": "Garment category",
+    "ta": "ஆடை வகை",
+    "si": "ඇඳුම් කාණ්ඩය"
+  },
+  "Identity": {
+    "en": "Identity",
+    "ta": "அடையாளம்",
+    "si": "අනන්‍යතාව"
+  },
+  "Identity preservation": {
+    "en": "Identity preservation",
+    "ta": "அடையாளப் பாதுகாப்பு",
+    "si": "අනන්‍යතාව රැකීම"
+  },
+  "In local development, Vite forwards /api requests to Laravel on port 8000.": {
+    "en": "In local development, Vite forwards /api requests to Laravel on port 8000.",
+    "ta": "Local development-ல் Vite /api கோரிக்கைகளை port 8000-ல் உள்ள Laravel-க்கு அனுப்பும்.",
+    "si": "දේශීය සංවර්ධනයේදී Vite විසින් /api ඉල්ලීම් port 8000 හි Laravel වෙත යොමු කරයි."
+  },
+  "Install prerequisites": {
+    "en": "Install prerequisites",
+    "ta": "தேவையான மென்பொருளை நிறுவு",
+    "si": "අවශ්‍ය මෘදුකාංග ස්ථාපනය"
+  },
+  "Is the API running?": {
+    "en": "Is the API running?",
+    "ta": "API இயங்குகிறதா?",
+    "si": "API ක්‍රියාත්මකද?"
+  },
+  "Isolated businesses, branches and staff": {
+    "en": "Isolated businesses, branches and staff",
+    "ta": "தனித்தனியான வணிகங்கள், கிளைகள் மற்றும் பணியாளர்கள்",
+    "si": "වෙන්වූ ව්‍යාපාර, ශාඛා සහ සේවකයන්"
+  },
+  "Local to this workspace / browser": {
+    "en": "Local to this workspace / browser",
+    "ta": "இந்த பணியிடம் / browser-ல் மட்டும்",
+    "si": "මෙම වැඩ අවකාශයට / බ්‍රවුසරයට සීමිතයි"
+  },
+  "MODULE": {
+    "en": "MODULE",
+    "ta": "தொகுதி",
+    "si": "මොඩියුලය"
+  },
+  "Manual validation log": {
+    "en": "Manual validation log",
+    "ta": "கைமுறை சரிபார்ப்புப் பதிவு",
+    "si": "අතින් කරන ඇගයීම් සටහන"
+  },
+  "Manually recorded results": {
+    "en": "Manually recorded results",
+    "ta": "கைமுறையாகப் பதிவான முடிவுகள்",
+    "si": "අතින් සටහන් කළ ප්‍රතිඵල"
+  },
+  "Measure before you scale.": {
+    "en": "Measure before you scale.",
+    "ta": "விரிவாக்கத்திற்கு முன் அளவிடுங்கள்.",
+    "si": "පුළුල් කිරීමට පෙර මැන බලන්න."
+  },
+  "Measured processing time": {
+    "en": "Measured processing time",
+    "ta": "அளவிடப்பட்ட செயலாக்க நேரம்",
+    "si": "මැනූ සැකසුම් කාලය"
+  },
+  "Modules planned": {
+    "en": "Modules planned",
+    "ta": "திட்டமிட்ட தொகுதிகள்",
+    "si": "සැලසුම් කළ මොඩියුල"
+  },
+  "Needs work": {
+    "en": "Needs work",
+    "ta": "மேம்பாடு தேவை",
+    "si": "වැඩිදියුණු කිරීම අවශ්‍යයි"
+  },
+  "No customer photos stored": {
+    "en": "No customer photos stored",
+    "ta": "வாடிக்கையாளர் புகைப்படங்கள் சேமிக்கப்படவில்லை",
+    "si": "පාරිභෝගික ඡායාරූප ගබඩා කර නැත"
+  },
+  "No matching modules.": {
+    "en": "No matching modules.",
+    "ta": "பொருத்தமான தொகுதிகள் இல்லை.",
+    "si": "ගැළපෙන මොඩියුල නොමැත."
+  },
+  "No measurements yet. Start with one garment and a consented sample.": {
+    "en": "No measurements yet. Start with one garment and a consented sample.",
+    "ta": "அளவீடுகள் இல்லை. ஒரு ஆடை மற்றும் ஒப்புதல் பெற்ற மாதிரியுடன் தொடங்கவும்.",
+    "si": "තවම මිනුම් නොමැත. එක් ඇඳුමකින් සහ කැමැත්ත ලබාගත් සාම්පලයකින් අරඹන්න."
+  },
+  "Not yet connected": {
+    "en": "Not yet connected",
+    "ta": "இன்னும் இணைக்கப்படவில்லை",
+    "si": "තවම සම්බන්ධ වී නැත"
+  },
+  "Not checked": {
+    "en": "Not checked",
+    "ta": "சரிபார்க்கப்படவில்லை",
+    "si": "පරීක්ෂා කර නැත"
+  },
+  "ORDER": {
+    "en": "ORDER",
+    "ta": "வரிசை",
+    "si": "අනුපිළිවෙළ"
+  },
+  "OUR PRODUCT PRINCIPLES": {
+    "en": "OUR PRODUCT PRINCIPLES",
+    "ta": "எங்கள் தயாரிப்புக் கொள்கைகள்",
+    "si": "අපගේ නිෂ්පාදන මූලධර්ම"
+  },
+  "One platform. Independent shops. A more confident customer experience.": {
+    "en": "One platform. Independent shops. A more confident customer experience.",
+    "ta": "ஒரே தளம். சுயாதீன கடைகள். நம்பிக்கையான வாடிக்கையாளர் அனுபவம்.",
+    "si": "එක වේදිකාවක්. ස්වාධීන වෙළඳසැල්. වඩා විශ්වාසදායක පාරිභෝගික අත්දැකීමක්."
+  },
+  "Open validation lab": {
+    "en": "Open validation lab",
+    "ta": "சரிபார்ப்பு ஆய்வகத்தைத் திற",
+    "si": "ඇගයීම් පරීක්ෂණාගාරය විවෘත කරන්න"
+  },
+  "PHASE": {
+    "en": "PHASE",
+    "ta": "கட்டம்",
+    "si": "අදියර"
+  },
+  "PROVIDER STATUS": {
+    "en": "PROVIDER STATUS",
+    "ta": "சேவை வழங்குநர் நிலை",
+    "si": "සේවා සපයන්නාගේ තත්ත්වය"
+  },
+  "Pattern, colour, garment drape, face quality…": {
+    "en": "Pattern, colour, garment drape, face quality…",
+    "ta": "வடிவம், நிறம், ஆடை அமைவு, முகத் தரம்…",
+    "si": "රටාව, වර්ණය, ඇඳුම වැටෙන ආකාරය, මුහුණේ තත්ත්වය…"
+  },
+  "Private for every customer.": {
+    "en": "Private for every customer.",
+    "ta": "ஒவ்வொரு வாடிக்கையாளருக்கும் தனியுரிமை.",
+    "si": "සෑම පාරිභෝගිකයකුටම පෞද්ගලිකත්වය."
+  },
+  "Project foundation": {
+    "en": "Project foundation",
+    "ta": "திட்ட அடித்தளம்",
+    "si": "ව්‍යාපෘති පදනම"
+  },
+  "REAL AI TRIALS": {
+    "en": "REAL AI TRIALS",
+    "ta": "உண்மையான AI சோதனைகள்",
+    "si": "සැබෑ AI පරීක්ෂණ"
+  },
+  "REVIEW": {
+    "en": "REVIEW",
+    "ta": "மதிப்பாய்வு",
+    "si": "සමාලෝචනය"
+  },
+  "Read the scope and architecture documents": {
+    "en": "Read the scope and architecture documents",
+    "ta": "வரம்பு மற்றும் கட்டமைப்பு ஆவணங்களைப் படிக்கவும்",
+    "si": "විෂය පථය සහ ව්‍යුහ ලේඛන කියවන්න"
+  },
+  "Record a real trial": {
+    "en": "Record a real trial",
+    "ta": "உண்மையான சோதனையைப் பதிவு செய்",
+    "si": "සැබෑ පරීක්ෂණයක් සටහන් කරන්න"
+  },
+  "Record real provider results to decide which garments are ready for a pilot.": {
+    "en": "Record real provider results to decide which garments are ready for a pilot.",
+    "ta": "முன்னோட்டத்திற்கு ஏற்ற ஆடைகளைத் தீர்மானிக்க சேவை வழங்குநரின் உண்மையான முடிவுகளைப் பதிவு செய்.",
+    "si": "නියමු පරීක්ෂණයට සුදුසු ඇඳුම් තීරණය කිරීමට සැබෑ සේවා සපයන්නන්ගේ ප්‍රතිඵල සටහන් කරන්න."
+  },
+  "Record results for each candidate provider": {
+    "en": "Record results for each candidate provider",
+    "ta": "ஒவ்வொரு சேவை வழங்குநரின் முடிவையும் பதிவு செய்",
+    "si": "සෑම අපේක්ෂිත සේවා සපයන්නකුගේ ප්‍රතිඵල සටහන් කරන්න"
+  },
+  "Review notes": {
+    "en": "Review notes",
+    "ta": "மதிப்பாய்வுக் குறிப்புகள்",
+    "si": "සමාලෝචන සටහන්"
+  },
+  "Reviewer acceptance": {
+    "en": "Reviewer acceptance",
+    "ta": "மதிப்பாய்வாளர் ஏற்பு",
+    "si": "සමාලෝචක පිළිගැනීම"
+  },
+  "Reviewer accepts this result": {
+    "en": "Reviewer accepts this result",
+    "ta": "மதிப்பாய்வாளர் இந்த முடிவை ஏற்கிறார்",
+    "si": "සමාලෝචක මෙම ප්‍රතිඵලය පිළිගනී"
+  },
+  "Run trials with an external provider, then enter measurements here. This workspace does not generate images. Use anonymous sample codes; keep customer photos out of this log.": {
+    "en": "Run trials with an external provider, then enter measurements here. This workspace does not generate images. Use anonymous sample codes; keep customer photos out of this log.",
+    "ta": "வெளி சேவை வழங்குநருடன் சோதித்து அளவீடுகளை இங்கே உள்ளிடவும். இந்த பணியிடம் படங்களை உருவாக்காது. அடையாளமற்ற மாதிரிக் குறியீடுகளைப் பயன்படுத்தவும்; வாடிக்கையாளர் புகைப்படங்களை இங்கு சேமிக்க வேண்டாம்.",
+    "si": "බාහිර සේවා සපයන්නකු සමඟ පරීක්ෂණ කර මෙහි මිනුම් ඇතුළත් කරන්න. මෙම වැඩ අවකාශය රූප ජනනය නොකරයි. නිර්නාමික සාම්පල කේත භාවිත කරන්න; පාරිභෝගික ඡායාරූප මෙහි නොතබන්න."
+  },
+  "SAMPLE / PROVIDER": {
+    "en": "SAMPLE / PROVIDER",
+    "ta": "மாதிரி / வழங்குநர்",
+    "si": "සාම්පලය / සපයන්නා"
+  },
+  "Save measurement +": {
+    "en": "Save measurement +",
+    "ta": "அளவீட்டைச் சேமி +",
+    "si": "මිනුම සුරකින්න +"
+  },
+  "Search modules": {
+    "en": "Search modules",
+    "ta": "தொகுதிகளைத் தேடு",
+    "si": "මොඩියුල සොයන්න"
+  },
+  "Search modules…": {
+    "en": "Search modules…",
+    "ta": "தொகுதிகளைத் தேடு…",
+    "si": "මොඩියුල සොයන්න…"
+  },
+  "Select a score": {
+    "en": "Select a score",
+    "ta": "மதிப்பெண்ணைத் தேர்ந்தெடு",
+    "si": "ලකුණු තෝරන්න"
+  },
+  "Select an active workspace in My workspace before opening its local validation log.": {
+    "en": "Select an active workspace in My workspace before opening its local validation log.",
+    "ta": "Local சரிபார்ப்புப் பதிவைத் திறக்க முன் எனது பணியிடத்தில் செயலில் உள்ள பணியிடத்தைத் தேர்வு செய்.",
+    "si": "දේශීය ඇගයීම් සටහන විවෘත කිරීමට පෙර මගේ වැඩ අවකාශය තුළ සක්‍රිය වැඩ අවකාශයක් තෝරන්න."
+  },
+  "Set up the API and web app on your Windows development machine.": {
+    "en": "Set up the API and web app on your Windows development machine.",
+    "ta": "Windows கணினியில் API மற்றும் web app-ஐ அமைக்கவும்.",
+    "si": "ඔබේ Windows සංවර්ධන පරිගණකයේ API සහ වෙබ් යෙදුම සකසන්න."
+  },
+  "Staff accounts & invitations": {
+    "en": "Staff accounts & invitations",
+    "ta": "பணியாளர் கணக்குகள் மற்றும் அழைப்புகள்",
+    "si": "සේවක ගිණුම් සහ ආරාධනා"
+  },
+  "Start React in another terminal": {
+    "en": "Start React in another terminal",
+    "ta": "மற்றொரு terminal-ல் React-ஐ தொடங்கு",
+    "si": "වෙනත් terminal එකක React අරඹන්න"
+  },
+  "Start the API": {
+    "en": "Start the API",
+    "ta": "API-ஐ தொடங்கு",
+    "si": "API අරඹන්න"
+  },
+  "Start with what matters": {
+    "en": "Start with what matters",
+    "ta": "முக்கியமானவற்றுடன் தொடங்குங்கள்",
+    "si": "වැදගත් දේවලින් අරඹන්න"
+  },
+  "Statuses describe the source package. Draft and in-progress items still need acceptance checks; no production modules are marked complete.": {
+    "en": "Statuses describe the source package. Draft and in-progress items still need acceptance checks; no production modules are marked complete.",
+    "ta": "நிலைகள் source package-ஐக் குறிக்கின்றன. வரைவு மற்றும் உருவாக்க நிலைகளுக்கு ஏற்புச் சோதனைகள் தேவை; production தொகுதிகள் முடிந்ததாகக் குறிக்கப்படவில்லை.",
+    "si": "තත්ත්වයන් source package එක විස්තර කරයි. කෙටුම්පත් සහ සිදු වෙමින් පවතින දෑ සඳහා පිළිගැනීමේ පරීක්ෂා තවම අවශ්‍යයි; production මොඩියුල සම්පූර්ණ ලෙස සලකුණු කර නැත."
+  },
+  "TIME": {
+    "en": "TIME",
+    "ta": "நேரம்",
+    "si": "කාලය"
+  },
+  "TRIALS RECORDED": {
+    "en": "TRIALS RECORDED",
+    "ta": "பதிவான சோதனைகள்",
+    "si": "සටහන් කළ පරීක්ෂණ"
+  },
+  "Tamil, Sinhala and English in product scope": {
+    "en": "Tamil, Sinhala and English in product scope",
+    "ta": "தயாரிப்பில் தமிழ், சிங்களம் மற்றும் ஆங்கிலம்",
+    "si": "නිෂ්පාදනය තුළ දෙමළ, සිංහල සහ ඉංග්‍රීසි"
+  },
+  "The fitting room,": {
+    "en": "The fitting room,",
+    "ta": "ஆடை அணியும் அறை,",
+    "si": "ඇඳුම් අත්හදා බලන කාමරය,"
+  },
+  "This is a source development package. Authentication and workspace membership checks are implemented. Billing and live try-on are upcoming modules.": {
+    "en": "This is a source development package. Authentication and workspace membership checks are implemented. Billing and live try-on are upcoming modules.",
+    "ta": "இது உருவாக்க source package. உள்நுழைவு மற்றும் பணியிட உறுப்பினர் சோதனைகள் உள்ளன. கட்டணம் மற்றும் நேரடி try-on பின்னர் வரும்.",
+    "si": "මෙය සංවර්ධන source package එකකි. පිවිසුම් සහ වැඩ අවකාශ සාමාජිකත්ව පරීක්ෂා ක්‍රියාත්මකයි. ගෙවීම් සහ සජීවී try-on ඉදිරි මොඩියුලවල."
+  },
+  "Trial history": {
+    "en": "Trial history",
+    "ta": "சோதனை வரலாறு",
+    "si": "පරීක්ෂණ ඉතිහාසය"
+  },
+  "USD per recorded attempt": {
+    "en": "USD per recorded attempt",
+    "ta": "பதிவான முயற்சிக்கு USD",
+    "si": "සටහන් කළ උත්සාහයකට USD"
+  },
+  "WE’RE BUILDING THE FOUNDATION": {
+    "en": "WE’RE BUILDING THE FOUNDATION",
+    "ta": "அடித்தளத்தை உருவாக்குகிறோம்",
+    "si": "අපි පදනම ගොඩනගමින් සිටිමු"
+  },
+  "Windows quick start": {
+    "en": "Windows quick start",
+    "ta": "Windows விரைவுத் தொடக்கம்",
+    "si": "Windows ඉක්මන් ආරම්භය"
+  },
+  "Workspace members table": {
+    "en": "Workspace members table",
+    "ta": "பணியிட உறுப்பினர்கள் அட்டவணை",
+    "si": "වැඩ අවකාශ සාමාජික වගුව"
+  },
+  "Your first local run.": {
+    "en": "Your first local run.",
+    "ta": "உங்கள் முதல் local இயக்கம்.",
+    "si": "ඔබේ පළමු දේශීය ධාවනය."
+  },
+  "customer experience": {
+    "en": "customer experience",
+    "ta": "வாடிக்கையாளர் அனுபவம்",
+    "si": "පාරිභෝගික අත්දැකීම"
+  },
+  "reimagined.": {
+    "en": "reimagined.",
+    "ta": "புதிய வடிவில்.",
+    "si": "නව අරුතකින්."
+  },
+  "v0.1 / Development only": {
+    "en": "v0.1 / Development only",
+    "ta": "v0.1 / உருவாக்கத்திற்கு மட்டும்",
+    "si": "v0.1 / සංවර්ධනයට පමණි"
+  },
+  "✧ YOUR NEXT LOOK": {
+    "en": "✧ YOUR NEXT LOOK",
+    "ta": "✧ உங்கள் அடுத்த தோற்றம்",
+    "si": "✧ ඔබේ මීළඟ පෙනුම"
+  },
+  "All phases": {
+    "en": "All phases",
+    "ta": "அனைத்து கட்டங்களும்",
+    "si": "සියලු අදියර"
+  },
+  "Foundation": {
+    "en": "Foundation",
+    "ta": "அடித்தளம்",
+    "si": "පදනම"
+  },
+  "Catalogue & AI": {
+    "en": "Catalogue & AI",
+    "ta": "பொருட்பட்டியல் மற்றும் AI",
+    "si": "නිෂ්පාදන නාමාවලිය සහ AI"
+  },
+  "Customer experience": {
+    "en": "Customer experience",
+    "ta": "வாடிக்கையாளர் அனுபவம்",
+    "si": "පාරිභෝගික අත්දැකීම"
+  },
+  "Commercial & launch": {
+    "en": "Commercial & launch",
+    "ta": "வணிகம் மற்றும் வெளியீடு",
+    "si": "වාණිජ සහ දියත් කිරීම"
+  },
+  "Draft ready": {
+    "en": "Draft ready",
+    "ta": "வரைவு தயார்",
+    "si": "කෙටුම්පත සූදානම්"
+  },
+  "In progress": {
+    "en": "In progress",
+    "ta": "செயல்பாட்டில்",
+    "si": "සිදු වෙමින් පවතී"
+  },
+  "Implemented": {
+    "en": "Implemented",
+    "ta": "செயல்படுத்தப்பட்டது",
+    "si": "ක්‍රියාත්මකයි"
+  },
+  "Planned": {
+    "en": "Planned",
+    "ta": "திட்டமிடப்பட்டது",
+    "si": "සැලසුම් කර ඇත"
+  },
+  "Pending": {
+    "en": "Pending",
+    "ta": "நிலுவையில்",
+    "si": "පොරොත්තුවෙන්"
+  },
+  "Dashboard languages": {
+    "en": "Dashboard languages",
+    "ta": "Dashboard மொழிகள்",
+    "si": "පාලක පුවරු භාෂා"
+  },
+  "Requirements & scope": {
+    "en": "Requirements & scope",
+    "ta": "தேவைகள் மற்றும் வரம்பு",
+    "si": "අවශ්‍යතා සහ විෂය පථය"
+  },
+  "AI try-on validation": {
+    "en": "AI try-on validation",
+    "ta": "AI ஆடை முயற்சி சரிபார்ப்பு",
+    "si": "AI ඇඳුම් අත්හදා බැලීමේ ඇගයීම"
+  },
+  "Project setup": {
+    "en": "Project setup",
+    "ta": "திட்ட அமைப்பு",
+    "si": "ව්‍යාපෘති සැකසුම"
+  },
+  "UI design system": {
+    "en": "UI design system",
+    "ta": "UI வடிவமைப்பு முறை",
+    "si": "UI සැලසුම් පද්ධතිය"
+  },
+  "Authentication & account": {
+    "en": "Authentication & account",
+    "ta": "உள்நுழைவு மற்றும் கணக்கு",
+    "si": "සත්‍යාපනය සහ ගිණුම"
+  },
+  "Business workspaces & tenant isolation": {
+    "en": "Business workspaces & tenant isolation",
+    "ta": "வணிகப் பணியிடங்கள் மற்றும் தனிமைப்படுத்தல்",
+    "si": "ව්‍යාපාර වැඩ අවකාශ සහ වෙන් කිරීම"
+  },
+  "Shop onboarding & branding": {
+    "en": "Shop onboarding & branding",
+    "ta": "கடை தொடக்க அமைப்பு மற்றும் பிராண்டிங்",
+    "si": "වෙළඳසැල් ආරම්භක සැකසුම සහ සන්නාමය"
+  },
+  "Branches management": {
+    "en": "Branches management",
+    "ta": "கிளை நிர்வாகம்",
+    "si": "ශාඛා කළමනාකරණය"
+  },
+  "Staff management": {
+    "en": "Staff management",
+    "ta": "பணியாளர் நிர்வாகம்",
+    "si": "සේවක කළමනාකරණය"
+  },
+  "Tamil / Sinhala / English": {
+    "en": "Tamil / Sinhala / English",
+    "ta": "தமிழ் / சிங்களம் / ஆங்கிலம்",
+    "si": "දෙමළ / සිංහල / ඉංග්‍රීසි"
+  },
+  "Categories & product catalogue": {
+    "en": "Categories & product catalogue",
+    "ta": "வகைகள் மற்றும் பொருட்பட்டியல்",
+    "si": "කාණ්ඩ සහ නිෂ්පාදන නාමාවලිය"
+  },
+  "Product images & AI references": {
+    "en": "Product images & AI references",
+    "ta": "பொருள் படங்கள் மற்றும் AI மாதிரிகள்",
+    "si": "නිෂ්පාදන රූප සහ AI යොමු"
+  },
+  "Bulk import & export": {
+    "en": "Bulk import & export",
+    "ta": "மொத்த இறக்குமதி மற்றும் ஏற்றுமதி",
+    "si": "තොග ආනයනය සහ අපනයනය"
+  },
+  "Branch inventory": {
+    "en": "Branch inventory",
+    "ta": "கிளை இருப்பு",
+    "si": "ශාඛා තොග"
+  },
+  "Plans & entitlements": {
+    "en": "Plans & entitlements",
+    "ta": "சந்தாத் திட்டங்கள் மற்றும் உரிமைகள்",
+    "si": "සැලසුම් සහ හිමිකම්"
+  },
+  "Credit wallet & ledger": {
+    "en": "Credit wallet & ledger",
+    "ta": "Credit பணப்பை மற்றும் கணக்குப் பதிவு",
+    "si": "බැර පසුම්බිය සහ ලෙජරය"
+  },
+  "Private media & consent": {
+    "en": "Private media & consent",
+    "ta": "தனிப்பட்ட ஊடகம் & ஒப்புதல்",
+    "si": "පෞද්ගලික මාධ්‍ය සහ කැමැත්ත"
+  },
+  "AI processing engine": {
+    "en": "AI processing engine",
+    "ta": "AI செயலாக்க இயந்திரம்",
+    "si": "AI සැකසුම් එන්ජිම"
+  },
+  "Customer sessions": {
+    "en": "Customer sessions",
+    "ta": "வாடிக்கையாளர் அமர்வுகள்",
+    "si": "පාරිභෝගික සැසි"
+  },
+  "Camera & photo upload": {
+    "en": "Camera & photo upload",
+    "ta": "கேமரா மற்றும் புகைப்படப் பதிவேற்றம்",
+    "si": "කැමරාව සහ ඡායාරූප උඩුගත කිරීම"
+  },
+  "Product selection & barcode scan": {
+    "en": "Product selection & barcode scan",
+    "ta": "பொருள் தேர்வு மற்றும் barcode வாசிப்பு",
+    "si": "නිෂ්පාදන තේරීම සහ බාර්කෝඩ් ස්කෑන්"
+  },
+  "Try-on generation UI": {
+    "en": "Try-on generation UI",
+    "ta": "ஆடை முயற்சி உருவாக்க UI",
+    "si": "ඇඳුම් අත්හදා බැලීමේ ජනන UI"
+  },
+  "Comparison & favourites": {
+    "en": "Comparison & favourites",
+    "ta": "ஒப்பீடு மற்றும் பிடித்தவை",
+    "si": "සංසන්දනය සහ ප්‍රියතමයන්"
+  },
+  "Recommendations": {
+    "en": "Recommendations",
+    "ta": "பரிந்துரைகள்",
+    "si": "නිර්දේශ"
+  },
+  "QR results & downloads": {
+    "en": "QR results & downloads",
+    "ta": "QR முடிவுகள் மற்றும் பதிவிறக்கங்கள்",
+    "si": "QR ප්‍රතිඵල සහ බාගැනීම්"
+  },
+  "Customer sharing & deletion": {
+    "en": "Customer sharing & deletion",
+    "ta": "வாடிக்கையாளர் பகிர்வு மற்றும் நீக்கம்",
+    "si": "පාරිභෝගික බෙදාගැනීම සහ මකා දැමීම"
+  },
+  "Staff workspace": {
+    "en": "Staff workspace",
+    "ta": "பணியாளர் பணியிடம்",
+    "si": "සේවක වැඩ අවකාශය"
+  },
+  "Device management": {
+    "en": "Device management",
+    "ta": "சாதன நிர்வாகம்",
+    "si": "උපාංග කළමනාකරණය"
+  },
+  "Mirror kiosk interface": {
+    "en": "Mirror kiosk interface",
+    "ta": "Mirror kiosk இடைமுகம்",
+    "si": "Mirror kiosk අතුරුමුහුණත"
+  },
+  "Customer mobile experience": {
+    "en": "Customer mobile experience",
+    "ta": "வாடிக்கையாளர் mobile அனுபவம்",
+    "si": "පාරිභෝගික ජංගම අත්දැකීම"
+  },
+  "Reservations & stock holds": {
+    "en": "Reservations & stock holds",
+    "ta": "முன்பதிவுகள் மற்றும் இருப்பு ஒதுக்கீடு",
+    "si": "වෙන්කිරීම් සහ තොග රඳවා තැබීම"
+  },
+  "Manual purchase confirmation": {
+    "en": "Manual purchase confirmation",
+    "ta": "கைமுறை கொள்முதல் உறுதிப்படுத்தல்",
+    "si": "අතින් මිලදී ගැනීම තහවුරු කිරීම"
+  },
+  "Payments & subscriptions": {
+    "en": "Payments & subscriptions",
+    "ta": "கட்டணங்கள் மற்றும் சந்தாக்கள்",
+    "si": "ගෙවීම් සහ දායකත්ව"
+  },
+  "Credit packs & invoices": {
+    "en": "Credit packs & invoices",
+    "ta": "Credit தொகுப்புகள் மற்றும் விலைப்பட்டியல்கள்",
+    "si": "බැර පැකේජ සහ ඉන්වොයිසි"
+  },
+  "Notifications": {
+    "en": "Notifications",
+    "ta": "அறிவிப்புகள்",
+    "si": "දැනුම්දීම්"
+  },
+  "Shop analytics": {
+    "en": "Shop analytics",
+    "ta": "கடை பகுப்பாய்வு",
+    "si": "වෙළඳසැල් විශ්ලේෂණ"
+  },
+  "Super Admin dashboard": {
+    "en": "Super Admin dashboard",
+    "ta": "தள நிர்வாகி Dashboard",
+    "si": "ප්‍රධාන පරිපාලක පාලක පුවරුව"
+  },
+  "Support & service requests": {
+    "en": "Support & service requests",
+    "ta": "உதவி மற்றும் சேவை கோரிக்கைகள்",
+    "si": "සහාය සහ සේවා ඉල්ලීම්"
+  },
+  "Platform website": {
+    "en": "Platform website",
+    "ta": "தள இணையதளம்",
+    "si": "වේදිකා වෙබ් අඩවිය"
+  },
+  "Security & operations": {
+    "en": "Security & operations",
+    "ta": "பாதுகாப்பு மற்றும் செயல்பாடுகள்",
+    "si": "ආරක්ෂාව සහ මෙහෙයුම්"
+  },
+  "End-to-end validation": {
+    "en": "End-to-end validation",
+    "ta": "முழுமையான சரிபார்ப்பு",
+    "si": "සම්පූර්ණ ක්‍රියාවලි ඇගයීම"
+  },
+  "Pilot shop deployment": {
+    "en": "Pilot shop deployment",
+    "ta": "முன்னோட்டக் கடை நிறுவல்",
+    "si": "නියමු වෙළඳසැල් යෙදවීම"
+  },
+  "Production launch": {
+    "en": "Production launch",
+    "ta": "Production வெளியீடு",
+    "si": "නිෂ්පාදන දියත් කිරීම"
+  },
+  "Launch follow-up & improvements": {
+    "en": "Launch follow-up & improvements",
+    "ta": "வெளியீட்டுப் பின்தொடர்வு மற்றும் மேம்பாடுகள்",
+    "si": "දියත් කිරීමෙන් පසු පසු විපරම් සහ වැඩිදියුණු කිරීම්"
+  },
+  "Provider": {
+    "en": "Provider",
+    "ta": "சேவை வழங்குநர்",
+    "si": "සේවා සපයන්නා"
+  },
+  "Model / version": {
+    "en": "Model / version",
+    "ta": "Model / பதிப்பு",
+    "si": "මාදිලිය / අනුවාදය"
+  },
+  "Anonymous sample code": {
+    "en": "Anonymous sample code",
+    "ta": "அடையாளமற்ற மாதிரிக் குறியீடு",
+    "si": "නිර්නාමික සාම්පල කේතය"
+  },
+  "Processing time (seconds)": {
+    "en": "Processing time (seconds)",
+    "ta": "செயலாக்க நேரம் (விநாடிகள்)",
+    "si": "සැකසුම් කාලය (තත්පර)"
+  },
+  "Provider cost (USD)": {
+    "en": "Provider cost (USD)",
+    "ta": "சேவை வழங்குநர் செலவு (USD)",
+    "si": "සේවා සපයන්නාගේ පිරිවැය (USD)"
+  },
+  "Tops": {
+    "en": "Tops",
+    "ta": "மேலாடைகள்",
+    "si": "උඩු ඇඳුම්"
+  },
+  "Dresses": {
+    "en": "Dresses",
+    "ta": "கவுன்கள்",
+    "si": "ගවුම්"
+  },
+  "Trousers": {
+    "en": "Trousers",
+    "ta": "காற்சட்டைகள்",
+    "si": "කලිසම්"
+  },
+  "Sarees": {
+    "en": "Sarees",
+    "ta": "சேலைகள்",
+    "si": "සාරි"
+  },
+  "Other": {
+    "en": "Other",
+    "ta": "மற்றவை",
+    "si": "වෙනත්"
+  },
+  "English": {
+    "en": "English",
+    "ta": "English",
+    "si": "English"
+  },
+  "Tamil": {
+    "en": "Tamil",
+    "ta": "தமிழ்",
+    "si": "தமிழ்"
+  },
+  "Sinhala": {
+    "en": "Sinhala",
+    "ta": "සිංහල",
+    "si": "සිංහල"
+  },
+  "View and select workspace": {
+    "en": "View and select workspace",
+    "ta": "பணியிடத்தைப் பார்த்துத் தேர்ந்தெடு",
+    "si": "වැඩ අවකාශය බලා තෝරන්න"
+  },
+  "Edit business settings": {
+    "en": "Edit business settings",
+    "ta": "வணிக அமைப்புகளைத் திருத்து",
+    "si": "ව්‍යාපාර සැකසුම් සංස්කරණය"
+  },
+  "View workspace members": {
+    "en": "View workspace members",
+    "ta": "பணியிட உறுப்பினர்களைப் பார்",
+    "si": "වැඩ අවකාශ සාමාජිකයන් බලන්න"
+  },
+  "Grant, change and revoke member access": {
+    "en": "Grant, change and revoke member access",
+    "ta": "உறுப்பினர் அணுகலை வழங்கு, மாற்று, நீக்கு",
+    "si": "සාමාජික ප්‍රවේශය දෙන්න, වෙනස් කරන්න සහ අවලංගු කරන්න"
+  },
+  "View access change history": {
+    "en": "View access change history",
+    "ta": "அணுகல் மாற்ற வரலாற்றைப் பார்",
+    "si": "ප්‍රවේශ වෙනස්කම් ඉතිහාසය බලන්න"
+  },
+  "View accessible branches": {
+    "en": "View accessible branches",
+    "ta": "அணுகக்கூடிய கிளைகளைப் பார்",
+    "si": "ප්‍රවේශ විය හැකි ශාඛා බලන්න"
+  },
+  "Create and manage business branches": {
+    "en": "Create and manage business branches",
+    "ta": "வணிகக் கிளைகளை உருவாக்கி நிர்வகி",
+    "si": "ව්‍යාපාර ශාඛා සාදා කළමනාකරණය"
+  },
+  "Manage branch team assignments": {
+    "en": "Manage branch team assignments",
+    "ta": "கிளைக் குழு ஒதுக்கீடுகளை நிர்வகி",
+    "si": "ශාඛා කණ්ඩායම් පැවරුම් කළමනාකරණය"
+  },
+  "Edit assigned branch contact details and hours": {
+    "en": "Edit assigned branch contact details and hours",
+    "ta": "ஒதுக்கப்பட்ட கிளையின் தொடர்பு விவரங்கள், நேரத்தைத் திருத்து",
+    "si": "පවරා ඇති ශාඛාවේ සම්බන්ධතා විස්තර සහ වේලාවන් සංස්කරණය"
+  },
+  "Create branches, manage status and assignments": {
+    "en": "Create branches, manage status and assignments",
+    "ta": "கிளைகளை உருவாக்கி நிலை மற்றும் ஒதுக்கீடுகளை நிர்வகி",
+    "si": "ශාඛා සාදා තත්ත්වය සහ පැවරුම් කළමනාකරණය"
+  },
+  "A pending invitation already exists. Resend or revoke it first.": {
+    "en": "A pending invitation already exists. Resend or revoke it first.",
+    "ta": "அழைப்பு ஏற்கனவே நிலுவையில் உள்ளது. முதலில் மீண்டும் அனுப்பவும் அல்லது ரத்து செய்யவும்.",
+    "si": "පොරොත්තු ආරාධනාවක් දැනටමත් ඇත. මුලින් නැවත යවන්න හෝ අවලංගු කරන්න."
+  },
+  "Accepted or revoked invitations cannot be resent.": {
+    "en": "Accepted or revoked invitations cannot be resent.",
+    "ta": "ஏற்கப்பட்ட அல்லது ரத்தான அழைப்புகளை மீண்டும் அனுப்ப முடியாது.",
+    "si": "පිළිගත් හෝ අවලංගු කළ ආරාධනා නැවත යැවිය නොහැක."
+  },
+  "Access changed since you opened this form. Reload the member list.": {
+    "en": "Access changed since you opened this form. Reload the member list.",
+    "ta": "இந்த form திறந்தபின் அணுகல் மாறியுள்ளது. உறுப்பினர் பட்டியலை மீண்டும் ஏற்றவும்.",
+    "si": "මෙම පෝරමය විවෘත කළ පසු ප්‍රවේශය වෙනස් වී ඇත. සාමාජික ලැයිස්තුව නැවත පූරණය කරන්න."
+  },
+  "Admins already access all branches. Remove individual branch selections.": {
+    "en": "Admins already access all branches. Remove individual branch selections.",
+    "ta": "நிர்வாகிகளுக்கு அனைத்து கிளைகளிலும் அணுகல் உண்டு. தனிப்பட்ட கிளைத் தேர்வுகளை நீக்கவும்.",
+    "si": "පරිපාලකයන්ට දැනටමත් සියලු ශාඛා සඳහා ප්‍රවේශය ඇත. තනි ශාඛා තේරීම් ඉවත් කරන්න."
+  },
+  "Assign only active, verified Branch Managers or Sales Staff from this business.": {
+    "en": "Assign only active, verified Branch Managers or Sales Staff from this business.",
+    "ta": "இந்த வணிகத்தில் செயலில் உள்ள, சரிபார்க்கப்பட்ட கிளை மேலாளர்கள் அல்லது பணியாளர்களை மட்டும் ஒதுக்கவும்.",
+    "si": "මෙම ව්‍යාපාරයේ සක්‍රිය, තහවුරු කළ ශාඛා කළමනාකරුවන් හෝ විකුණුම් සේවකයන් පමණක් පවරන්න."
+  },
+  "Branch assignments changed. Reload before saving.": {
+    "en": "Branch assignments changed. Reload before saving.",
+    "ta": "கிளை ஒதுக்கீடுகள் மாறியுள்ளன. சேமிக்க முன் மீண்டும் ஏற்றவும்.",
+    "si": "ශාඛා පැවරුම් වෙනස් වී ඇත. සුරැකීමට පෙර නැවත පූරණය කරන්න."
+  },
+  "Branch changed in another tab. Reload before saving.": {
+    "en": "Branch changed in another tab. Reload before saving.",
+    "ta": "வேறு tab-ல் கிளை மாற்றப்பட்டது. சேமிக்க முன் மீண்டும் ஏற்றவும்.",
+    "si": "වෙනත් ටැබයක ශාඛාව වෙනස් විය. සුරැකීමට පෙර නැවත පූරණය කරන්න."
+  },
+  "Branch code already exists.": {
+    "en": "Branch code already exists.",
+    "ta": "கிளைக் குறியீடு ஏற்கனவே உள்ளது.",
+    "si": "ශාඛා කේතය දැනටමත් පවතී."
+  },
+  "Business setup changed in another tab. Reload before saving.": {
+    "en": "Business setup changed in another tab. Reload before saving.",
+    "ta": "வேறு tab-ல் வணிக அமைப்பு மாறியது. சேமிக்க முன் மீண்டும் ஏற்றவும்.",
+    "si": "වෙනත් ටැබයක ව්‍යාපාර සැකසුම වෙනස් විය. සුරැකීමට පෙර නැවත පූරණය කරන්න."
+  },
+  "Choose only active branches from this business. An invited branch may have changed; ask the owner to issue a new invitation.": {
+    "en": "Choose only active branches from this business. An invited branch may have changed; ask the owner to issue a new invitation.",
+    "ta": "இந்த வணிகத்தின் செயலில் உள்ள கிளைகளை மட்டும் தேர்வு செய்யவும். அழைக்கப்பட்ட கிளை மாறியிருக்கலாம்; புதிய அழைப்பை உரிமையாளரிடம் கேட்கவும்.",
+    "si": "මෙම ව්‍යාපාරයේ සක්‍රිය ශාඛා පමණක් තෝරන්න. ආරාධිත ශාඛාව වෙනස් වී තිබිය හැක; නව ආරාධනාවක් හිමිකරුගෙන් ඉල්ලන්න."
+  },
+  "If that email is registered, a reset link will be sent.": {
+    "en": "If that email is registered, a reset link will be sent.",
+    "ta": "அந்த மின்னஞ்சல் பதிவாகியிருந்தால் மீட்டமைப்பு இணைப்பு அனுப்பப்படும்.",
+    "si": "එම විද්‍යුත් තැපෑල ලියාපදිංචි නම් යළි සැකසීමේ සබැඳියක් යවනු ලැබේ."
+  },
+  "Invitation accepted. You joined the business.": {
+    "en": "Invitation accepted. You joined the business.",
+    "ta": "அழைப்பு ஏற்கப்பட்டது. வணிகத்தில் இணைந்துவிட்டீர்கள்.",
+    "si": "ආරාධනාව පිළිගන්නා ලදී. ඔබ ව්‍යාපාරයට එක් විය."
+  },
+  "Invitation changed. Reload the list.": {
+    "en": "Invitation changed. Reload the list.",
+    "ta": "அழைப்பு மாறியுள்ளது. பட்டியலை மீண்டும் ஏற்றவும்.",
+    "si": "ආරාධනාව වෙනස් වී ඇත. ලැයිස්තුව නැවත පූරණය කරන්න."
+  },
+  "Logo could not be stored. Try again.": {
+    "en": "Logo could not be stored. Try again.",
+    "ta": "இலச்சினையைச் சேமிக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.",
+    "si": "ලාංඡනය සුරැකිය නොහැකි විය. නැවත උත්සාහ කරන්න."
+  },
+  "No access changes were needed.": {
+    "en": "No access changes were needed.",
+    "ta": "அணுகல் மாற்றங்கள் தேவையில்லை.",
+    "si": "ප්‍රවේශ වෙනස්කම් අවශ්‍ය නොවීය."
+  },
+  "Open days need a closing time later than the opening time. Overnight hours are not supported yet.": {
+    "en": "Open days need a closing time later than the opening time. Overnight hours are not supported yet.",
+    "ta": "திறந்திருக்கும் நாட்களில் மூடும் நேரம் திறக்கும் நேரத்திற்கு பிறகு இருக்க வேண்டும். இரவு நேரம் இன்னும் ஆதரிக்கப்படவில்லை.",
+    "si": "විවෘත දිනවල වැසීමේ වේලාව විවෘත වේලාවට පසුව විය යුතුය. රාත්‍රී වේලාවන් තවම සහය නොදක්වයි."
+  },
+  "Owner access is protected. Ownership transfer is not available in this module.": {
+    "en": "Owner access is protected. Ownership transfer is not available in this module.",
+    "ta": "உரிமையாளர் அணுகல் பாதுகாக்கப்பட்டுள்ளது. இந்த தொகுதியில் உரிமை மாற்றம் இல்லை.",
+    "si": "හිමිකරුගේ ප්‍රවේශය ආරක්ෂිතයි. මෙම මොඩියුලයේ හිමිකාරිත්වය පැවරීම නොමැත."
+  },
+  "Password updated. Sign in with your new password.": {
+    "en": "Password updated. Sign in with your new password.",
+    "ta": "கடவுச்சொல் மாற்றப்பட்டது. புதிய கடவுச்சொல்லுடன் உள்நுழையவும்.",
+    "si": "මුරපදය යාවත්කාලීනයි. නව මුරපදයෙන් පිවිසෙන්න."
+  },
+  "Save complete contact details and review brand preferences first.": {
+    "en": "Save complete contact details and review brand preferences first.",
+    "ta": "முதலில் முழு தொடர்பு விவரங்களைச் சேமித்து பிராண்ட் விருப்பங்களைப் பரிசீலிக்கவும்.",
+    "si": "මුලින් සම්පූර්ණ සම්බන්ධතා විස්තර සුරැක සන්නාම මනාප සමාලෝචනය කරන්න."
+  },
+  "Select a workspace first.": {
+    "en": "Select a workspace first.",
+    "ta": "முதலில் பணியிடத்தைத் தேர்ந்தெடுக்கவும்.",
+    "si": "මුලින් වැඩ අවකාශයක් තෝරන්න."
+  },
+  "Sign in with the email address named on this invitation.": {
+    "en": "Sign in with the email address named on this invitation.",
+    "ta": "இந்த அழைப்பிலுள்ள மின்னஞ்சல் முகவரியுடன் உள்நுழையவும்.",
+    "si": "මෙම ආරාධනාවේ සඳහන් විද්‍යුත් තැපෑලෙන් පිවිසෙන්න."
+  },
+  "The account must verify its email before access can be activated.": {
+    "en": "The account must verify its email before access can be activated.",
+    "ta": "அணுகலை செயற்படுத்த முன் கணக்கு மின்னஞ்சலை சரிபார்க்க வேண்டும்.",
+    "si": "ප්‍රවේශය සක්‍රිය කිරීමට පෙර ගිණුමේ විද්‍යුත් තැපෑල තහවුරු කළ යුතුය."
+  },
+  "The email or password is incorrect.": {
+    "en": "The email or password is incorrect.",
+    "ta": "மின்னஞ்சல் அல்லது கடவுச்சொல் தவறானது.",
+    "si": "විද්‍යුත් තැපෑල හෝ මුරපදය වැරදියි."
+  },
+  "This account already has a membership. Edit or reactivate that membership instead.": {
+    "en": "This account already has a membership. Edit or reactivate that membership instead.",
+    "ta": "இந்த கணக்கிற்கு ஏற்கனவே உறுப்பினர் அணுகல் உள்ளது. அதைத் திருத்தவும் அல்லது மீண்டும் செயல்படுத்தவும்.",
+    "si": "මෙම ගිණුමට දැනටමත් සාමාජිකත්වයක් ඇත. එය සංස්කරණය හෝ නැවත සක්‍රිය කරන්න."
+  },
+  "This account already has active access. Ask the owner to review the existing membership.": {
+    "en": "This account already has active access. Ask the owner to review the existing membership.",
+    "ta": "இந்த கணக்கிற்கு செயலில் உள்ள அணுகல் உள்ளது. தற்போதைய உறுப்பினர் அணுகலை உரிமையாளர் பரிசீலிக்க வேண்டும்.",
+    "si": "මෙම ගිණුමට දැනටමත් සක්‍රිය ප්‍රවේශය ඇත. පවතින සාමාජිකත්වය සමාලෝචනය කිරීමට හිමිකරුගෙන් ඉල්ලන්න."
+  },
+  "This account already has active access. Review membership instead of resending.": {
+    "en": "This account already has active access. Review membership instead of resending.",
+    "ta": "இந்த கணக்கிற்கு செயலில் உள்ள அணுகல் உள்ளது. மீண்டும் அனுப்புவதற்கு பதில் உறுப்பினர் அணுகலைப் பரிசீலிக்கவும்.",
+    "si": "මෙම ගිණුමට සක්‍රිය ප්‍රවේශය ඇත. නැවත යැවීම වෙනුවට සාමාජිකත්වය සමාලෝචනය කරන්න."
+  },
+  "This account already has active access. Use Roles & access to review it.": {
+    "en": "This account already has active access. Use Roles & access to review it.",
+    "ta": "இந்த கணக்கிற்கு செயலில் உள்ள அணுகல் உள்ளது. பதவிகள் மற்றும் அணுகல் பகுதியில் பரிசீலிக்கவும்.",
+    "si": "මෙම ගිණුමට සක්‍රිය ප්‍රවේශය ඇත. භූමිකා සහ ප්‍රවේශය යටතේ සමාලෝචනය කරන්න."
+  },
+  "This email already has an account. Sign in and accept the invitation.": {
+    "en": "This email already has an account. Sign in and accept the invitation.",
+    "ta": "இந்த மின்னஞ்சலுக்கு கணக்கு உள்ளது. உள்நுழைந்து அழைப்பை ஏற்கவும்.",
+    "si": "මෙම විද්‍යුත් තැපෑලට දැනටමත් ගිණුමක් ඇත. පිවිස ආරාධනාව පිළිගන්න."
+  },
+  "This invitation is no longer available. Contact your shop owner.": {
+    "en": "This invitation is no longer available. Contact your shop owner.",
+    "ta": "இந்த அழைப்பு இனி கிடைக்காது. கடை உரிமையாளரைத் தொடர்புகொள்ளவும்.",
+    "si": "මෙම ආරාධනාව දැන් ලබාගත නොහැක. වෙළඳසැල් හිමිකරු අමතන්න."
+  },
+  "This invitation is unavailable, expired or already used. Ask your shop owner for a new invitation.": {
+    "en": "This invitation is unavailable, expired or already used. Ask your shop owner for a new invitation.",
+    "ta": "அழைப்பு கிடைக்கவில்லை, காலாவதியானது அல்லது பயன்படுத்தப்பட்டது. புதிய அழைப்பை கடை உரிமையாளரிடம் கேட்கவும்.",
+    "si": "මෙම ආරාධනාව ලබාගත නොහැක, කල් ඉකුත් වී ඇත හෝ දැනටමත් භාවිත කර ඇත. නව ආරාධනාවක් හිමිකරුගෙන් ඉල්ලන්න."
+  },
+  "This invitation was accepted. Revoke membership under Roles & access instead.": {
+    "en": "This invitation was accepted. Revoke membership under Roles & access instead.",
+    "ta": "அழைப்பு ஏற்கப்பட்டது. பதவிகள் மற்றும் அணுகல் பகுதியில் உறுப்பினர் அணுகலை நீக்கவும்.",
+    "si": "මෙම ආරාධනාව පිළිගෙන ඇත. භූමිකා සහ ප්‍රවේශය යටතේ සාමාජිකත්වය අවලංගු කරන්න."
+  },
+  "Too many attempts. Try again shortly.": {
+    "en": "Too many attempts. Try again shortly.",
+    "ta": "அதிக முயற்சிகள். சிறிது நேரத்தில் மீண்டும் முயற்சிக்கவும்.",
+    "si": "උත්සාහ වැඩියි. මඳ වේලාවකින් නැවත උත්සාහ කරන්න."
+  },
+  "Unsupported image type.": {
+    "en": "Unsupported image type.",
+    "ta": "ஆதரிக்கப்படாத பட வகை.",
+    "si": "සහය නොදක්වන රූප වර්ගයකි."
+  },
+  "Use the exact email of an existing, verified account.": {
+    "en": "Use the exact email of an existing, verified account.",
+    "ta": "ஏற்கனவே உள்ள, சரிபார்க்கப்பட்ட கணக்கின் சரியான மின்னஞ்சலைப் பயன்படுத்தவும்.",
+    "si": "පවතින, තහවුරු කළ ගිණුමේ නිවැරදි විද්‍යුත් තැපෑල භාවිත කරන්න."
+  },
+  "Verification email requested. Check your inbox.": {
+    "en": "Verification email requested. Check your inbox.",
+    "ta": "சரிபார்ப்பு மின்னஞ்சல் கோரப்பட்டது. உங்கள் மின்னஞ்சலைப் பார்க்கவும்.",
+    "si": "තහවුරු කිරීමේ ලිපිය ඉල්ලන ලදී. ලැබුණු ලිපි බලන්න."
+  },
+  "Workspace access granted.": {
+    "en": "Workspace access granted.",
+    "ta": "பணியிட அணுகல் வழங்கப்பட்டது.",
+    "si": "වැඩ අවකාශ ප්‍රවේශය ලබා දී ඇත."
+  },
+  "Workspace access revoked.": {
+    "en": "Workspace access revoked.",
+    "ta": "பணியிட அணுகல் நீக்கப்பட்டது.",
+    "si": "වැඩ අවකාශ ප්‍රවේශය අවලංගුයි."
+  },
+  "Workspace access updated.": {
+    "en": "Workspace access updated.",
+    "ta": "பணியிட அணுகல் புதுப்பிக்கப்பட்டது.",
+    "si": "වැඩ අවකාශ ප්‍රවේශය යාවත්කාලීනයි."
+  },
+  "You are already signed in. Refresh or sign out before continuing.": {
+    "en": "You are already signed in. Refresh or sign out before continuing.",
+    "ta": "ஏற்கனவே உள்நுழைந்துள்ளீர்கள். தொடரும் முன் refresh செய்யவும் அல்லது வெளியேறவும்.",
+    "si": "ඔබ දැනටමත් පිවිස ඇත. ඉදිරියට යාමට පෙර නැවුම් කරන්න හෝ වරන්න."
+  },
+  "Your staff account is ready. You joined the invited business.": {
+    "en": "Your staff account is ready. You joined the invited business.",
+    "ta": "பணியாளர் கணக்கு தயார். அழைக்கப்பட்ட வணிகத்தில் இணைந்துவிட்டீர்கள்.",
+    "si": "ඔබේ සේවක ගිණුම සූදානම්. ආරාධිත ව්‍යාපාරයට එක් විය."
+  },
+  "Your workspace role does not allow this action.": {
+    "en": "Your workspace role does not allow this action.",
+    "ta": "உங்கள் பணியிடப் பதவிக்கு இந்தச் செயல் அனுமதிக்கப்படவில்லை.",
+    "si": "ඔබේ වැඩ අවකාශ භූමිකාවට මෙම ක්‍රියාව සඳහා අවසර නැත."
+  },
+  "Unauthenticated.": {
+    "en": "Unauthenticated.",
+    "ta": "உள்நுழைய வேண்டும்.",
+    "si": "පිවිසීම අවශ්‍යයි."
+  },
+  "Your email address is not verified.": {
+    "en": "Your email address is not verified.",
+    "ta": "உங்கள் மின்னஞ்சல் சரிபார்க்கப்படவில்லை.",
+    "si": "ඔබේ විද්‍යුත් තැපෑල තහවුරු කර නැත."
+  },
+  "Forbidden": {
+    "en": "Forbidden",
+    "ta": "அனுமதி இல்லை",
+    "si": "අවසර නැත"
+  },
+  "Not Found": {
+    "en": "Not Found",
+    "ta": "கிடைக்கவில்லை",
+    "si": "හමු නොවීය"
+  },
+  "The given data was invalid.": {
+    "en": "The given data was invalid.",
+    "ta": "கொடுக்கப்பட்ட தகவல்கள் செல்லுபடியாகவில்லை.",
+    "si": "ලබා දුන් දත්ත වලංගු නොවේ."
+  },
+  "Your session expired. Refresh this page and try again.": {
+    "en": "Your session expired. Refresh this page and try again.",
+    "ta": "உங்கள் அமர்வு காலாவதியானது. பக்கத்தை refresh செய்து மீண்டும் முயற்சிக்கவும்.",
+    "si": "ඔබේ සැසිය කල් ඉකුත් වී ඇත. පිටුව නැවුම් කර නැවත උත්සාහ කරන්න."
+  },
+  "Could not reach the API. Check your connection and try again.": {
+    "en": "Could not reach the API. Check your connection and try again.",
+    "ta": "API-ஐ அணுக முடியவில்லை. இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.",
+    "si": "API වෙත ළඟා විය නොහැක. සම්බන්ධතාව පරීක්ෂා කර නැවත උත්සාහ කරන්න."
+  },
+  "Cannot establish a secure session. Check the API connection.": {
+    "en": "Cannot establish a secure session. Check the API connection.",
+    "ta": "பாதுகாப்பான அமர்வை உருவாக்க முடியவில்லை. API இணைப்பைச் சரிபார்க்கவும்.",
+    "si": "ආරක්ෂිත සැසියක් පිහිටුවිය නොහැක. API සම්බන්ධතාව පරීක්ෂා කරන්න."
+  },
+  "The request could not be completed.": {
+    "en": "The request could not be completed.",
+    "ta": "கோரிக்கையை முடிக்க முடியவில்லை.",
+    "si": "ඉල්ලීම සම්පූර්ණ කළ නොහැකි විය."
+  },
+  "Required": {
+    "en": "Required",
+    "ta": "தேவை",
+    "si": "අවශ්‍යයි"
+  },
+  "Enter a non-negative number": {
+    "en": "Enter a non-negative number",
+    "ta": "பூஜ்யம் அல்லது நேர்மறை எண்ணை உள்ளிடவும்",
+    "si": "ඍණ නොවන අගයක් ඇතුළත් කරන්න"
+  },
+  "Choose a score from 1 to 5": {
+    "en": "Choose a score from 1 to 5",
+    "ta": "1 முதல் 5 வரை மதிப்பெண்ணைத் தேர்ந்தெடுக்கவும்",
+    "si": "1 සිට 5 දක්වා ලකුණු තෝරන්න"
+  },
+  "Measurement saved in this browser. Export a backup before clearing browser data.": {
+    "en": "Measurement saved in this browser. Export a backup before clearing browser data.",
+    "ta": "இந்த browser-ல் அளவீடு சேமிக்கப்பட்டது. Browser தகவலை அழிக்கும் முன் backup ஏற்றுமதி செய்யவும்.",
+    "si": "මෙම බ්‍රවුසරයේ මිනුම සුරකින ලදී. බ්‍රවුසර දත්ත ඉවත් කිරීමට පෙර උපස්ථයක් අපනයනය කරන්න."
+  },
+  "Could not save. Browser storage may be full or disabled.": {
+    "en": "Could not save. Browser storage may be full or disabled.",
+    "ta": "சேமிக்க முடியவில்லை. Browser storage நிரம்பியிருக்கலாம் அல்லது முடக்கப்பட்டிருக்கலாம்.",
+    "si": "සුරැකිය නොහැකි විය. බ්‍රවුසර ආචයනය පිරී හෝ අක්‍රිය වී තිබිය හැක."
+  },
+  "Could not update browser storage.": {
+    "en": "Could not update browser storage.",
+    "ta": "Browser storage-ஐ புதுப்பிக்க முடியவில்லை.",
+    "si": "බ්‍රවුසර ආචයනය යාවත්කාලීන කළ නොහැකි විය."
+  },
+  "Connected · Laravel API": {
+    "en": "Connected · Laravel API",
+    "ta": "இணைக்கப்பட்டது · Laravel API",
+    "si": "සම්බන්ධයි · Laravel API"
+  },
+  "Unavailable · start Laravel on port 8000": {
+    "en": "Unavailable · start Laravel on port 8000",
+    "ta": "கிடைக்கவில்லை · port 8000-ல் Laravel தொடங்கவும்",
+    "si": "ලබාගත නොහැක · port 8000 හි Laravel අරඹන්න"
+  },
+  "Please review the highlighted fields.": {
+    "en": "Please review the highlighted fields.",
+    "ta": "குறிப்பிடப்பட்ட புலங்களைச் சரிபார்க்கவும்.",
+    "si": "සලකුණු කළ ක්ෂේත්‍ර පරීක්ෂා කරන්න."
+  },
+  "This action is unauthorized.": {
+    "en": "This action is unauthorized.",
+    "ta": "இந்தச் செயலுக்கு அனுமதி இல்லை.",
+    "si": "මෙම ක්‍රියාවට අවසර නැත."
+  },
+  "Account created. Verification email delivery failed. Check mail configuration, then resend.": {
+    "en": "Account created. Verification email delivery failed. Check mail configuration, then resend.",
+    "ta": "கணக்கு உருவாக்கப்பட்டது. சரிபார்ப்பு மின்னஞ்சல் அனுப்பப்படவில்லை. மின்னஞ்சல் அமைப்பைச் சரிபார்த்து மீண்டும் அனுப்பவும்.",
+    "si": "ගිණුම සාදන ලදී. තහවුරු කිරීමේ ලිපිය යැවීම අසාර්ථකයි. තැපැල් සැකසුම් පරීක්ෂා කර නැවත යවන්න."
+  },
+  "Choose primary colour": {
+    "en": "Choose primary colour",
+    "ta": "முதன்மை நிறத்தைத் தேர்வு செய்",
+    "si": "ප්‍රධාන වර්ණය තෝරන්න"
+  },
+  "Choose accent colour": {
+    "en": "Choose accent colour",
+    "ta": "சிறப்பு நிறத்தைத் தேர்வு செய்",
+    "si": "උද්දීපන වර්ණය තෝරන්න"
+  },
+  "Primary hex colour": {
+    "en": "Primary hex colour",
+    "ta": "முதன்மை hex நிறம்",
+    "si": "ප්‍රධාන hex වර්ණය"
+  },
+  "Accent hex colour": {
+    "en": "Accent hex colour",
+    "ta": "சிறப்பு hex நிறம்",
+    "si": "උද්දීපන hex වර්ණය"
+  },
+  "Choose a PNG, JPG or WebP image up to 2 MB.": {
+    "en": "Choose a PNG, JPG or WebP image up to 2 MB.",
+    "ta": "அதிகபட்சம் 2 MB உள்ள PNG, JPG அல்லது WebP படத்தைத் தேர்வு செய்யவும்.",
+    "si": "උපරිම 2 MB PNG, JPG හෝ WebP රූපයක් තෝරන්න."
+  },
+  "Draft scope and acceptance criteria are included.": {
+    "en": "Draft scope and acceptance criteria are included.",
+    "ta": "வரைவு வரம்பு மற்றும் ஏற்பு நிபந்தனைகள் சேர்க்கப்பட்டுள்ளன.",
+    "si": "කෙටුම්පත් විෂය පථය සහ පිළිගැනීමේ නිර්ණායක ඇතුළත්ය."
+  },
+  "Project specification": {
+    "en": "Project specification",
+    "ta": "திட்ட விவரக்குறிப்பு",
+    "si": "ව්‍යාපෘති පිරිවිතර"
+  },
+  "React workspace and Laravel API setup package.": {
+    "en": "React workspace and Laravel API setup package.",
+    "ta": "React பணியிடம் மற்றும் Laravel API அமைப்புத் தொகுப்பு.",
+    "si": "React වැඩ අවකාශ සහ Laravel API සැකසුම් පැකේජය."
+  },
+  "Run the foundation": {
+    "en": "Run the foundation",
+    "ta": "அடித்தளத்தை இயக்கவும்",
+    "si": "පදනම ධාවනය කරන්න"
+  },
+  "Test real garment quality, latency and cost.": {
+    "en": "Test real garment quality, latency and cost.",
+    "ta": "உண்மையான ஆடைத் தரம், செயலாக்க நேரம் மற்றும் செலவைச் சோதிக்கவும்.",
+    "si": "සැබෑ ඇඳුම් තත්ත්වය, ප්‍රමාදය සහ පිරිවැය පරීක්ෂා කරන්න."
+  },
+  "Validate the AI": {
+    "en": "Validate the AI",
+    "ta": "AI-ஐச் சரிபார்",
+    "si": "AI ඇගයීම"
+  },
+  "Remove {0} from selection": {
+    "en": "Remove {0} from selection",
+    "ta": "தேர்வில் இருந்து {0} நீக்கு",
+    "si": "තේරීමෙන් {0} ඉවත් කරන්න"
+  },
+  "Delete trial {0}": {
+    "en": "Delete trial {0}",
+    "ta": "சோதனை {0} நீக்கு",
+    "si": "පරීක්ෂණය {0} මකන්න"
+  },
+  "Version": {
+    "en": "Version",
+    "ta": "பதிப்பு",
+    "si": "අනුවාදය"
+  },
+  "Product catalogue": {
+    "en": "Product catalogue",
+    "ta": "பொருட்பட்டியல்",
+    "si": "නිෂ්පාදන නාමාවලිය"
+  },
+  "YOUR PRODUCT LIBRARY": {
+    "en": "YOUR PRODUCT LIBRARY",
+    "ta": "உங்கள் பொருள் தொகுப்பு",
+    "si": "ඔබේ නිෂ්පාදන එකතුව"
+  },
+  "Catalogue sections": {
+    "en": "Catalogue sections",
+    "ta": "பொருட்பட்டியல் பகுதிகள்",
+    "si": "නාමාවලි කොටස්"
+  },
+  "Products": {
+    "en": "Products",
+    "ta": "பொருட்கள்",
+    "si": "නිෂ්පාදන"
+  },
+  "Categories": {
+    "en": "Categories",
+    "ta": "வகைகள்",
+    "si": "කාණ්ඩ"
+  },
+  "+ New product": {
+    "en": "+ New product",
+    "ta": "+ புதிய பொருள்",
+    "si": "+ නව නිෂ්පාදනයක්"
+  },
+  "+ New category": {
+    "en": "+ New category",
+    "ta": "+ புதிய வகை",
+    "si": "+ නව කාණ්ඩයක්"
+  },
+  "Manage products for this business. Images and branch stock are separate modules.": {
+    "en": "Manage products for this business. Images and branch stock are separate modules.",
+    "ta": "இந்த வணிகத்தின் பொருட்களை நிர்வகிக்கவும். படங்கள் மற்றும் கிளை இருப்பு தனித்தனி தொகுதிகள்.",
+    "si": "මෙම ව්‍යාපාරයේ නිෂ්පාදන කළමනාකරණය කරන්න. රූප සහ ශාඛා තොග වෙනම මොඩියුල වේ."
+  },
+  "This business catalogue shows active products and variants. Branch availability is added separately.": {
+    "en": "This business catalogue shows active products and variants. Branch availability is added separately.",
+    "ta": "இந்த வணிகப் பட்டியலில் செயலில் உள்ள பொருட்கள் மற்றும் வகைமாறுகள் காட்டப்படும். கிளை இருப்பு பின்னர் சேர்க்கப்படும்.",
+    "si": "මෙම ව්‍යාපාර නාමාවලිය සක්‍රිය නිෂ්පාදන සහ ප්‍රභේද පෙන්වයි. ශාඛා ලබාගත හැකි බව වෙනම එක් කෙරේ."
+  },
+  "Search catalogue": {
+    "en": "Search catalogue",
+    "ta": "பொருட்பட்டியலைத் தேடு",
+    "si": "නාමාවලිය සොයන්න"
+  },
+  "Name, brand, SKU or barcode…": {
+    "en": "Name, brand, SKU or barcode…",
+    "ta": "பெயர், பிராண்ட், SKU அல்லது barcode…",
+    "si": "නම, සන්නාමය, SKU හෝ බාර්කෝඩ්…"
+  },
+  "Category name or code…": {
+    "en": "Category name or code…",
+    "ta": "வகைப் பெயர் அல்லது குறியீடு…",
+    "si": "කාණ්ඩ නම හෝ කේතය…"
+  },
+  "All statuses": {
+    "en": "All statuses",
+    "ta": "அனைத்து நிலைகளும்",
+    "si": "සියලු තත්ත්ව"
+  },
+  "Filter category": {
+    "en": "Filter category",
+    "ta": "வகையை வடிகட்டு",
+    "si": "කාණ්ඩය පෙරන්න"
+  },
+  "Find a category…": {
+    "en": "Find a category…",
+    "ta": "வகையைத் தேடு…",
+    "si": "කාණ්ඩයක් සොයන්න…"
+  },
+  "All categories": {
+    "en": "All categories",
+    "ta": "அனைத்து வகைகளும்",
+    "si": "සියලු කාණ්ඩ"
+  },
+  "Choose a category": {
+    "en": "Choose a category",
+    "ta": "வகையைத் தேர்வு செய்",
+    "si": "කාණ්ඩයක් තෝරන්න"
+  },
+  "Selected category": {
+    "en": "Selected category",
+    "ta": "தேர்ந்தெடுத்த வகை",
+    "si": "තෝරා ඇති කාණ්ඩය"
+  },
+  "Reload categories": {
+    "en": "Reload categories",
+    "ta": "வகைகளை மீண்டும் ஏற்று",
+    "si": "කාණ්ඩ නැවත පූරණය"
+  },
+  "Loading catalogue…": {
+    "en": "Loading catalogue…",
+    "ta": "பொருட்பட்டியல் ஏற்றப்படுகிறது…",
+    "si": "නාමාවලිය පූරණය වෙමින්…"
+  },
+  "No active variants": {
+    "en": "No active variants",
+    "ta": "செயலில் உள்ள வகைமாறுகள் இல்லை",
+    "si": "සක්‍රිය ප්‍රභේද නොමැත"
+  },
+  "active variants": {
+    "en": "active variants",
+    "ta": "செயலில் உள்ள வகைமாறுகள்",
+    "si": "සක්‍රිය ප්‍රභේද"
+  },
+  "Category is inactive; staff cannot view this product.": {
+    "en": "Category is inactive; staff cannot view this product.",
+    "ta": "வகை செயலில் இல்லை; பணியாளர்கள் இந்த பொருளைப் பார்க்க முடியாது.",
+    "si": "කාණ්ඩය අක්‍රියයි; සේවකයන්ට මෙම නිෂ්පාදනය බැලිය නොහැක."
+  },
+  "Manage product": {
+    "en": "Manage product",
+    "ta": "பொருளை நிர்வகி",
+    "si": "නිෂ්පාදනය කළමනාකරණය"
+  },
+  "View product": {
+    "en": "View product",
+    "ta": "பொருளைப் பார்",
+    "si": "නිෂ්පාදනය බලන්න"
+  },
+  "No catalogue items match. Change your search or filters.": {
+    "en": "No catalogue items match. Change your search or filters.",
+    "ta": "பொருத்தமான பொருட்கள் இல்லை. தேடல் அல்லது வடிகட்டிகளை மாற்றவும்.",
+    "si": "ගැළපෙන අයිතම නොමැත. සෙවුම හෝ පෙරහන් වෙනස් කරන්න."
+  },
+  "Reload catalogue": {
+    "en": "Reload catalogue",
+    "ta": "பொருட்பட்டியலை மீண்டும் ஏற்று",
+    "si": "නාමාවලිය නැවත පූරණය"
+  },
+  "Create category": {
+    "en": "Create category",
+    "ta": "வகையை உருவாக்கு",
+    "si": "කාණ්ඩයක් සාදන්න"
+  },
+  "Edit category": {
+    "en": "Edit category",
+    "ta": "வகையைத் திருத்து",
+    "si": "කාණ්ඩය සංස්කරණය"
+  },
+  "Category name": {
+    "en": "Category name",
+    "ta": "வகைப் பெயர்",
+    "si": "කාණ්ඩ නම"
+  },
+  "Category code": {
+    "en": "Category code",
+    "ta": "வகைக் குறியீடு",
+    "si": "කාණ්ඩ කේතය"
+  },
+  "Description": {
+    "en": "Description",
+    "ta": "விளக்கம்",
+    "si": "විස්තරය"
+  },
+  "Deactivating a category hides its products from staff. Existing records are kept.": {
+    "en": "Deactivating a category hides its products from staff. Existing records are kept.",
+    "ta": "வகையை செயலில் இல்லாமல் மாற்றினால் அதன் பொருட்கள் பணியாளர்களுக்கு தெரியாது. பதிவுகள் பாதுகாக்கப்படும்.",
+    "si": "කාණ්ඩයක් අක්‍රිය කළ විට එහි නිෂ්පාදන සේවකයන්ගෙන් සඟවයි. පවතින වාර්තා තබාගනී."
+  },
+  "Save category": {
+    "en": "Save category",
+    "ta": "வகையைச் சேமி",
+    "si": "කාණ්ඩය සුරකින්න"
+  },
+  "Create product": {
+    "en": "Create product",
+    "ta": "பொருளை உருவாக்கு",
+    "si": "නිෂ්පාදනයක් සාදන්න"
+  },
+  "Edit product": {
+    "en": "Edit product",
+    "ta": "பொருளைத் திருத்து",
+    "si": "නිෂ්පාදනය සංස්කරණය"
+  },
+  "Product details": {
+    "en": "Product details",
+    "ta": "பொருள் விவரங்கள்",
+    "si": "නිෂ්පාදන විස්තර"
+  },
+  "Product name": {
+    "en": "Product name",
+    "ta": "பொருளின் பெயர்",
+    "si": "නිෂ්පාදන නම"
+  },
+  "Brand": {
+    "en": "Brand",
+    "ta": "பிராண்ட்",
+    "si": "සන්නාමය"
+  },
+  "Category": {
+    "en": "Category",
+    "ta": "வகை",
+    "si": "කාණ්ඩය"
+  },
+  "Garment type": {
+    "en": "Garment type",
+    "ta": "ஆடை வகை",
+    "si": "ඇඳුම් වර්ගය"
+  },
+  "Audience": {
+    "en": "Audience",
+    "ta": "பயனர் பிரிவு",
+    "si": "පාරිභෝගික කාණ්ඩය"
+  },
+  "First variant": {
+    "en": "First variant",
+    "ta": "முதல் வகைமாறு",
+    "si": "පළමු ප්‍රභේදය"
+  },
+  "Save product": {
+    "en": "Save product",
+    "ta": "பொருளைச் சேமி",
+    "si": "නිෂ්පාදනය සුරකින්න"
+  },
+  "Variants": {
+    "en": "Variants",
+    "ta": "வகைமாறுகள்",
+    "si": "ප්‍රභේද"
+  },
+  "Product variants": {
+    "en": "Product variants",
+    "ta": "பொருளின் வகைமாறுகள்",
+    "si": "නිෂ්පාදන ප්‍රභේද"
+  },
+  "+ Add variant": {
+    "en": "+ Add variant",
+    "ta": "+ வகைமாறு சேர்",
+    "si": "+ ප්‍රභේදයක් එක් කරන්න"
+  },
+  "Add variant": {
+    "en": "Add variant",
+    "ta": "வகைமாறு சேர்",
+    "si": "ප්‍රභේදයක් එක් කරන්න"
+  },
+  "Edit variant": {
+    "en": "Edit variant",
+    "ta": "வகைமாறைத் திருத்து",
+    "si": "ප්‍රභේදය සංස්කරණය"
+  },
+  "Save variant": {
+    "en": "Save variant",
+    "ta": "வகைமாறைச் சேமி",
+    "si": "ප්‍රභේදය සුරකින්න"
+  },
+  "SKU": {
+    "en": "SKU",
+    "ta": "SKU",
+    "si": "SKU"
+  },
+  "Barcode": {
+    "en": "Barcode",
+    "ta": "Barcode",
+    "si": "බාර්කෝඩ්"
+  },
+  "Size": {
+    "en": "Size",
+    "ta": "அளவு",
+    "si": "ප්‍රමාණය"
+  },
+  "Colour": {
+    "en": "Colour",
+    "ta": "நிறம்",
+    "si": "වර්ණය"
+  },
+  "Price": {
+    "en": "Price",
+    "ta": "விலை",
+    "si": "මිල"
+  },
+  "SKUs and barcodes are unique within this business, including inactive variants. Deactivate instead of deleting.": {
+    "en": "SKUs and barcodes are unique within this business, including inactive variants. Deactivate instead of deleting.",
+    "ta": "செயலில் இல்லாத வகைமாறுகள் உட்பட இந்த வணிகத்தில் SKU மற்றும் barcode தனித்துவமானவை. நீக்குவதற்கு பதில் செயலில் இல்லாமல் மாற்றவும்.",
+    "si": "අක්‍රිය ප්‍රභේද ඇතුළුව මෙම ව්‍යාපාරයේ SKU සහ බාර්කෝඩ් අනන්‍යයි. මකා දැමීම වෙනුවට අක්‍රිය කරන්න."
+  },
+  "Save or reload product details before editing variants.": {
+    "en": "Save or reload product details before editing variants.",
+    "ta": "வகைமாறுகளைத் திருத்தும் முன் பொருள் விவரங்களைச் சேமிக்கவும் அல்லது மீண்டும் ஏற்றவும்.",
+    "si": "ප්‍රභේද සංස්කරණයට පෙර නිෂ්පාදන විස්තර සුරකින්න හෝ නැවත පූරණය කරන්න."
+  },
+  "draft": {
+    "en": "draft",
+    "ta": "வரைவு",
+    "si": "කෙටුම්පත"
+  },
+  "archived": {
+    "en": "archived",
+    "ta": "காப்பகத்தில்",
+    "si": "සංරක්ෂිතයි"
+  },
+  "Category saved.": {
+    "en": "Category saved.",
+    "ta": "வகை சேமிக்கப்பட்டது.",
+    "si": "කාණ්ඩය සුරකින ලදී."
+  },
+  "Product saved.": {
+    "en": "Product saved.",
+    "ta": "பொருள் சேமிக்கப்பட்டது.",
+    "si": "නිෂ්පාදනය සුරකින ලදී."
+  },
+  "Variant saved.": {
+    "en": "Variant saved.",
+    "ta": "வகைமாறு சேமிக்கப்பட்டது.",
+    "si": "ප්‍රභේදය සුරකින ලදී."
+  },
+  "Bottoms": {
+    "en": "Bottoms",
+    "ta": "கீழாடைகள்",
+    "si": "යටි ඇඳුම්"
+  },
+  "Outerwear": {
+    "en": "Outerwear",
+    "ta": "மேலங்கிகள்",
+    "si": "පිටත ඇඳුම්"
+  },
+  "Accessories": {
+    "en": "Accessories",
+    "ta": "துணைப் பொருட்கள்",
+    "si": "උපාංග"
+  },
+  "Women": {
+    "en": "Women",
+    "ta": "பெண்கள்",
+    "si": "කාන්තාවන්"
+  },
+  "Men": {
+    "en": "Men",
+    "ta": "ஆண்கள்",
+    "si": "පිරිමි"
+  },
+  "Unisex": {
+    "en": "Unisex",
+    "ta": "அனைவருக்கும்",
+    "si": "සියලු දෙනාට"
+  },
+  "Kids": {
+    "en": "Kids",
+    "ta": "குழந்தைகள்",
+    "si": "ළමුන්"
+  },
+  "View the business catalogue": {
+    "en": "View the business catalogue",
+    "ta": "வணிகப் பொருட்பட்டியலைப் பார்",
+    "si": "ව්‍යාපාර නාමාවලිය බලන්න"
+  },
+  "Manage categories, products and variants": {
+    "en": "Manage categories, products and variants",
+    "ta": "வகைகள், பொருட்கள் மற்றும் வகைமாறுகளை நிர்வகி",
+    "si": "කාණ්ඩ, නිෂ්පාදන සහ ප්‍රභේද කළමනාකරණය"
+  },
+  "Catalogue changed. Reload before saving.": {
+    "en": "Catalogue changed. Reload before saving.",
+    "ta": "பொருட்பட்டியல் மாறியுள்ளது. சேமிக்க முன் மீண்டும் ஏற்றவும்.",
+    "si": "නාමාවලිය වෙනස් වී ඇත. සුරැකීමට පෙර නැවත පූරණය කරන්න."
+  },
+  "Active products require an active category.": {
+    "en": "Active products require an active category.",
+    "ta": "செயலில் உள்ள பொருளுக்கு செயலில் உள்ள வகை தேவை.",
+    "si": "සක්‍රිය නිෂ්පාදන සඳහා සක්‍රිය කාණ්ඩයක් අවශ්‍යයි."
+  },
+  "An active product needs at least one active variant.": {
+    "en": "An active product needs at least one active variant.",
+    "ta": "செயலில் உள்ள பொருளுக்கு குறைந்தது ஒரு செயலில் உள்ள வகைமாறு தேவை.",
+    "si": "සක්‍රිය නිෂ්පාදනයකට අවම එක් සක්‍රිය ප්‍රභේදයක් අවශ්‍යයි."
+  },
+  "SKU already exists in this business.": {
+    "en": "SKU already exists in this business.",
+    "ta": "இந்த வணிகத்தில் SKU ஏற்கனவே உள்ளது.",
+    "si": "මෙම ව්‍යාපාරයේ SKU දැනටමත් පවතී."
+  },
+  "Barcode already exists in this business.": {
+    "en": "Barcode already exists in this business.",
+    "ta": "இந்த வணிகத்தில் barcode ஏற்கனவே உள்ளது.",
+    "si": "මෙම ව්‍යාපාරයේ බාර්කෝඩ් දැනටමත් පවතී."
+  },
+  "Category code already exists in this business.": {
+    "en": "Category code already exists in this business.",
+    "ta": "இந்த வணிகத்தில் வகைக் குறியீடு ஏற்கனவே உள்ளது.",
+    "si": "මෙම ව්‍යාපාරයේ කාණ්ඩ කේතය දැනටමත් පවතී."
+  },
+  "A product supports at most 50 variants.": {
+    "en": "A product supports at most 50 variants.",
+    "ta": "ஒரு பொருளுக்கு அதிகபட்சம் 50 வகைமாறுகள் இருக்கலாம்.",
+    "si": "නිෂ්පාදනයකට උපරිම ප්‍රභේද 50 කි."
+  },
+  "Images & AI references": {
+    "en": "Images & AI references",
+    "ta": "படங்கள் மற்றும் AI மாதிரிகள்",
+    "si": "රූප සහ AI යොමු"
+  },
+  "Product images": {
+    "en": "Product images",
+    "ta": "பொருள் படங்கள்",
+    "si": "නිෂ්පාදන රූප"
+  },
+  "Upload garment-only photos. Use images you have permission to use.": {
+    "en": "Upload garment-only photos. Use images you have permission to use.",
+    "ta": "ஆடை மட்டும் உள்ள படங்களைப் பதிவேற்றவும். பயன்படுத்த அனுமதியுள்ள படங்களைப் பயன்படுத்தவும்.",
+    "si": "ඇඳුම් පමණක් ඇති ඡායාරූප උඩුගත කරන්න. භාවිතයට අවසර ඇති රූප භාවිත කරන්න."
+  },
+  "Open a photo to view its details.": {
+    "en": "Open a photo to view its details.",
+    "ta": "விவரங்களைப் பார்க்க படத்தைத் திறக்கவும்.",
+    "si": "විස්තර බැලීමට ඡායාරූපයක් විවෘත කරන්න."
+  },
+  "Gallery": {
+    "en": "Gallery",
+    "ta": "படத் தொகுப்பு",
+    "si": "රූප එකතුව"
+  },
+  "AI references": {
+    "en": "AI references",
+    "ta": "AI மாதிரிப் படங்கள்",
+    "si": "AI යොමු රූප"
+  },
+  "Front": {
+    "en": "Front",
+    "ta": "முன்பக்கம்",
+    "si": "ඉදිරිපස"
+  },
+  "Back": {
+    "en": "Back",
+    "ta": "பின்பக்கம்",
+    "si": "පසුපස"
+  },
+  "Side": {
+    "en": "Side",
+    "ta": "பக்கவாட்டு",
+    "si": "පැත්ත"
+  },
+  "Detail": {
+    "en": "Detail",
+    "ta": "நுண்விவரம்",
+    "si": "විස්තර"
+  },
+  "Pending review": {
+    "en": "Pending review",
+    "ta": "மதிப்பாய்வு நிலுவையில்",
+    "si": "සමාලෝචනය පොරොත්තුවෙන්"
+  },
+  "Reviewed": {
+    "en": "Reviewed",
+    "ta": "மதிப்பாய்வு செய்யப்பட்டது",
+    "si": "සමාලෝචනය කළා"
+  },
+  "Rejected": {
+    "en": "Rejected",
+    "ta": "நிராகரிக்கப்பட்டது",
+    "si": "ප්‍රතික්ෂේපිතයි"
+  },
+  "Reviewed references:": {
+    "en": "Reviewed references:",
+    "ta": "மதிப்பாய்வு செய்யப்பட்ட மாதிரிகள்:",
+    "si": "සමාලෝචිත යොමු:"
+  },
+  "Manual review does not run AI generation or verify provider compatibility.": {
+    "en": "Manual review does not run AI generation or verify provider compatibility.",
+    "ta": "கைமுறை மதிப்பாய்வு AI உருவாக்கத்தை இயக்கவோ சேவை வழங்குநரின் பொருத்தத்தை உறுதிசெய்யவோ செய்யாது.",
+    "si": "අතින් කරන සමාලෝචනයෙන් AI ජනනය හෝ සේවා සපයන්නාගේ ගැළපීම තහවුරු නොවේ."
+  },
+  "Garment image": {
+    "en": "Garment image",
+    "ta": "ஆடை படம்",
+    "si": "ඇඳුම් රූපය"
+  },
+  "Garment image viewer": {
+    "en": "Garment image viewer",
+    "ta": "ஆடை படப் பார்வையாளர்",
+    "si": "ඇඳුම් රූප නරඹනය"
+  },
+  "Open image": {
+    "en": "Open image",
+    "ta": "படத்தைத் திற",
+    "si": "රූපය විවෘත කරන්න"
+  },
+  "Image unavailable. Reload to check access.": {
+    "en": "Image unavailable. Reload to check access.",
+    "ta": "படம் கிடைக்கவில்லை. அணுகலைச் சரிபார்க்க மீண்டும் ஏற்றவும்.",
+    "si": "රූපය ලබාගත නොහැක. ප්‍රවේශය පරීක්ෂා කිරීමට නැවත පූරණය කරන්න."
+  },
+  "Cover": {
+    "en": "Cover",
+    "ta": "முதன்மைப் படம்",
+    "si": "ප්‍රධාන රූපය"
+  },
+  "All product variants": {
+    "en": "All product variants",
+    "ta": "பொருளின் அனைத்து வகைமாறுகளும்",
+    "si": "නිෂ්පාදනයේ සියලු ප්‍රභේද"
+  },
+  "Unavailable variant": {
+    "en": "Unavailable variant",
+    "ta": "கிடைக்காத வகைமாறு",
+    "si": "ලබාගත නොහැකි ප්‍රභේදය"
+  },
+  "Edit & review": {
+    "en": "Edit & review",
+    "ta": "திருத்தி மதிப்பாய்வு செய்",
+    "si": "සංස්කරණය සහ සමාලෝචනය"
+  },
+  "Edit image": {
+    "en": "Edit image",
+    "ta": "படத்தைத் திருத்து",
+    "si": "රූපය සංස්කරණය"
+  },
+  "Make cover": {
+    "en": "Make cover",
+    "ta": "முதன்மைப் படமாக அமை",
+    "si": "ප්‍රධාන රූපය ලෙස සකසන්න"
+  },
+  "Move image earlier": {
+    "en": "Move image earlier",
+    "ta": "படத்தை முன்னால் நகர்த்து",
+    "si": "රූපය ඉදිරියට ගෙනයන්න"
+  },
+  "Move image later": {
+    "en": "Move image later",
+    "ta": "படத்தை பின்னால் நகர்த்து",
+    "si": "රූපය පසුපසට ගෙනයන්න"
+  },
+  "Remove image": {
+    "en": "Remove image",
+    "ta": "படத்தை நீக்கு",
+    "si": "රූපය ඉවත් කරන්න"
+  },
+  "No product images yet.": {
+    "en": "No product images yet.",
+    "ta": "பொருள் படங்கள் இன்னும் இல்லை.",
+    "si": "තවම නිෂ්පාදන රූප නොමැත."
+  },
+  "No AI references yet.": {
+    "en": "No AI references yet.",
+    "ta": "AI மாதிரிப் படங்கள் இன்னும் இல்லை.",
+    "si": "තවම AI යොමු රූප නොමැත."
+  },
+  "Remove this image?": {
+    "en": "Remove this image?",
+    "ta": "இந்தப் படத்தை நீக்கவா?",
+    "si": "මෙම රූපය ඉවත් කරන්නද?"
+  },
+  "The photo will be removed from this product. Upload it again if you need it later.": {
+    "en": "The photo will be removed from this product. Upload it again if you need it later.",
+    "ta": "இந்தப் பொருளில் இருந்து படம் நீக்கப்படும். பின்னர் தேவைப்பட்டால் மீண்டும் பதிவேற்றவும்.",
+    "si": "මෙම නිෂ්පාදනයෙන් ඡායාරූපය ඉවත් කෙරේ. පසුව අවශ්‍ය නම් නැවත උඩුගත කරන්න."
+  },
+  "Review AI reference": {
+    "en": "Review AI reference",
+    "ta": "AI மாதிரிப் படத்தை மதிப்பாய்வு செய்",
+    "si": "AI යොමු රූපය සමාලෝචනය"
+  },
+  "Variant": {
+    "en": "Variant",
+    "ta": "வகைமாறு",
+    "si": "ප්‍රභේදය"
+  },
+  "Photo view": {
+    "en": "Photo view",
+    "ta": "படத்தின் கோணம்",
+    "si": "ඡායාරූප කෝණය"
+  },
+  "Image description": {
+    "en": "Image description",
+    "ta": "படத்தின் விளக்கம்",
+    "si": "රූප විස්තරය"
+  },
+  "Review status": {
+    "en": "Review status",
+    "ta": "மதிப்பாய்வு நிலை",
+    "si": "සමාලෝචන තත්ත්වය"
+  },
+  "Review the garment, lighting and background. Reviewed references need at least 512 pixels per side. Changing the variant or view resets review.": {
+    "en": "Review the garment, lighting and background. Reviewed references need at least 512 pixels per side. Changing the variant or view resets review.",
+    "ta": "ஆடை, ஒளி மற்றும் பின்னணியை மதிப்பாய்வு செய்யவும். மதிப்பாய்வு செய்யப்படும் படத்தின் ஒவ்வொரு பக்கமும் குறைந்தது 512 pixels இருக்க வேண்டும். வகைமாறு அல்லது கோணத்தை மாற்றினால் மதிப்பாய்வு மீட்டமைக்கப்படும்.",
+    "si": "ඇඳුම, ආලෝකය සහ පසුබිම සමාලෝචනය කරන්න. සමාලෝචිත රූපයක සෑම පැත්තක්ම අවම පික්සල 512 ක් විය යුතුය. ප්‍රභේදය හෝ කෝණය වෙනස් කළ විට සමාලෝචනය යළි සැකසේ."
+  },
+  "Save image details": {
+    "en": "Save image details",
+    "ta": "பட விவரங்களைச் சேமி",
+    "si": "රූප විස්තර සුරකින්න"
+  },
+  "Add gallery image": {
+    "en": "Add gallery image",
+    "ta": "படத் தொகுப்பில் சேர்",
+    "si": "රූප එකතුවට එක් කරන්න"
+  },
+  "Add AI reference": {
+    "en": "Add AI reference",
+    "ta": "AI மாதிரிப் படத்தைச் சேர்",
+    "si": "AI යොමු රූපයක් එක් කරන්න"
+  },
+  "JPG, PNG or WebP, up to 5 MB. Each side 256–4096 pixels, at most 8 megapixels. Gallery limit 12; AI reference limit 6.": {
+    "en": "JPG, PNG or WebP, up to 5 MB. Each side 256–4096 pixels, at most 8 megapixels. Gallery limit 12; AI reference limit 6.",
+    "ta": "JPG, PNG அல்லது WebP, அதிகபட்சம் 5 MB. ஒவ்வொரு பக்கமும் 256–4096 pixels, அதிகபட்சம் 8 megapixels. படத் தொகுப்பில் 12; AI மாதிரிகள் 6 வரை.",
+    "si": "JPG, PNG හෝ WebP, උපරිම 5 MB. සෑම පැත්තක්ම පික්සල 256–4096, උපරිම මෙගාපික්සල 8 කි. රූප එකතුවට 12 ක්; AI යොමු රූප 6 ක් දක්වා."
+  },
+  "Choose image": {
+    "en": "Choose image",
+    "ta": "படத்தைத் தேர்வு செய்",
+    "si": "රූපය තෝරන්න"
+  },
+  "Unsaved image preview": {
+    "en": "Unsaved image preview",
+    "ta": "சேமிக்கப்படாத பட முன்னோட்டம்",
+    "si": "සුරැකී නැති රූප පෙරදසුන"
+  },
+  "Preview only. Upload to save.": {
+    "en": "Preview only. Upload to save.",
+    "ta": "முன்னோட்டம் மட்டும். சேமிக்க பதிவேற்றவும்.",
+    "si": "පෙරදසුන පමණි. සුරැකීමට උඩුගත කරන්න."
+  },
+  "AI references start Pending review and are visible only to Owners/Admins.": {
+    "en": "AI references start Pending review and are visible only to Owners/Admins.",
+    "ta": "AI மாதிரிகள் மதிப்பாய்வு நிலுவையில் தொடங்கும்; உரிமையாளர்கள்/நிர்வாகிகளுக்கு மட்டும் தெரியும்.",
+    "si": "AI යොමු රූප පොරොත්තු සමාලෝචනයෙන් අරඹන අතර හිමිකරුවන්/පරිපාලකයන්ට පමණක් පෙනේ."
+  },
+  "Gallery photos are visible to staff who can view this product.": {
+    "en": "Gallery photos are visible to staff who can view this product.",
+    "ta": "இந்தப் பொருளைப் பார்க்க அனுமதியுள்ள பணியாளர்களுக்கு படத் தொகுப்பு தெரியும்.",
+    "si": "මෙම නිෂ්පාදනය බැලිය හැකි සේවකයන්ට රූප එකතුව පෙනේ."
+  },
+  "Uploading…": {
+    "en": "Uploading…",
+    "ta": "பதிவேற்றப்படுகிறது…",
+    "si": "උඩුගත කරමින්…"
+  },
+  "Upload image": {
+    "en": "Upload image",
+    "ta": "படத்தைப் பதிவேற்று",
+    "si": "රූපය උඩුගත කරන්න"
+  },
+  "Image saves share the product version. If a conflict occurs, reload the product and retry.": {
+    "en": "Image saves share the product version. If a conflict occurs, reload the product and retry.",
+    "ta": "படச் சேமிப்பு பொருளின் version-ஐப் பயன்படுத்தும். முரண்பாடு ஏற்பட்டால் பொருளை மீண்டும் ஏற்றி முயற்சிக்கவும்.",
+    "si": "රූප සුරැකීම නිෂ්පාදන අනුවාදය භාවිත කරයි. ගැටුමක් ඇති වුවහොත් නිෂ්පාදනය නැවත පූරණය කර උත්සාහ කරන්න."
+  },
+  "Image uploaded.": {
+    "en": "Image uploaded.",
+    "ta": "படம் பதிவேற்றப்பட்டது.",
+    "si": "රූපය උඩුගත කළා."
+  },
+  "Image details saved.": {
+    "en": "Image details saved.",
+    "ta": "பட விவரங்கள் சேமிக்கப்பட்டன.",
+    "si": "රූප විස්තර සුරකින ලදී."
+  },
+  "Cover image updated.": {
+    "en": "Cover image updated.",
+    "ta": "முதன்மைப் படம் புதுப்பிக்கப்பட்டது.",
+    "si": "ප්‍රධාන රූපය යාවත්කාලීනයි."
+  },
+  "Image order saved.": {
+    "en": "Image order saved.",
+    "ta": "பட வரிசை சேமிக்கப்பட்டது.",
+    "si": "රූප අනුපිළිවෙළ සුරකින ලදී."
+  },
+  "Image removed.": {
+    "en": "Image removed.",
+    "ta": "படம் நீக்கப்பட்டது.",
+    "si": "රූපය ඉවත් කළා."
+  },
+  "Choose an image first.": {
+    "en": "Choose an image first.",
+    "ta": "முதலில் படத்தைத் தேர்வு செய்யவும்.",
+    "si": "මුලින් රූපයක් තෝරන්න."
+  },
+  "Choose a JPG, PNG or WebP image.": {
+    "en": "Choose a JPG, PNG or WebP image.",
+    "ta": "JPG, PNG அல்லது WebP படத்தைத் தேர்வு செய்யவும்.",
+    "si": "JPG, PNG හෝ WebP රූපයක් තෝරන්න."
+  },
+  "Upload images up to 5 MB.": {
+    "en": "Upload images up to 5 MB.",
+    "ta": "அதிகபட்சம் 5 MB உள்ள படங்களைப் பதிவேற்றவும்.",
+    "si": "උපරිම 5 MB රූප උඩුගත කරන්න."
+  },
+  "Image processing is unavailable. Enable PHP GD and EXIF.": {
+    "en": "Image processing is unavailable. Enable PHP GD and EXIF.",
+    "ta": "படச் செயலாக்கம் கிடைக்கவில்லை. PHP GD மற்றும் EXIF-ஐ செயல்படுத்தவும்.",
+    "si": "රූප සැකසීම ලබාගත නොහැක. PHP GD සහ EXIF සක්‍රිය කරන්න."
+  },
+  "Images must be 256–4096 pixels per side and at most 8 megapixels.": {
+    "en": "Images must be 256–4096 pixels per side and at most 8 megapixels.",
+    "ta": "படத்தின் ஒவ்வொரு பக்கமும் 256–4096 pixels; அதிகபட்சம் 8 megapixels இருக்க வேண்டும்.",
+    "si": "රූපයක සෑම පැත්තක්ම පික්සල 256–4096 සහ උපරිම මෙගාපික්සල 8 ක් විය යුතුය."
+  },
+  "This image could not be decoded. Choose another file.": {
+    "en": "This image could not be decoded. Choose another file.",
+    "ta": "இந்தப் படத்தை வாசிக்க முடியவில்லை. வேறு கோப்பைத் தேர்வு செய்யவும்.",
+    "si": "මෙම රූපය කියවිය නොහැක. වෙනත් ගොනුවක් තෝරන්න."
+  },
+  "The normalized image is too large. Use a smaller image.": {
+    "en": "The normalized image is too large. Use a smaller image.",
+    "ta": "செயலாக்கப்பட்ட படம் மிகப் பெரியது. சிறிய படத்தைப் பயன்படுத்தவும்.",
+    "si": "සැකසූ රූපය විශාල වැඩියි. කුඩා රූපයක් භාවිත කරන්න."
+  },
+  "Choose an active variant from this product.": {
+    "en": "Choose an active variant from this product.",
+    "ta": "இந்தப் பொருளின் செயலில் உள்ள வகைமாறைத் தேர்வு செய்யவும்.",
+    "si": "මෙම නිෂ්පාදනයේ සක්‍රිය ප්‍රභේදයක් තෝරන්න."
+  },
+  "This product has reached its image limit.": {
+    "en": "This product has reached its image limit.",
+    "ta": "இந்தப் பொருள் படங்களின் வரம்பை எட்டியுள்ளது.",
+    "si": "මෙම නිෂ්පාදනයේ රූප සීමාවට ළඟා වී ඇත."
+  },
+  "The image could not be stored. Try again.": {
+    "en": "The image could not be stored. Try again.",
+    "ta": "படத்தைச் சேமிக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.",
+    "si": "රූපය සුරැකිය නොහැකි විය. නැවත උත්සාහ කරන්න."
+  },
+  "AI references cannot be catalogue covers.": {
+    "en": "AI references cannot be catalogue covers.",
+    "ta": "AI மாதிரிகளை பொருட்பட்டியலின் முதன்மைப் படமாக அமைக்க முடியாது.",
+    "si": "AI යොමු රූප නාමාවලියේ ප්‍රධාන රූප ලෙස සැකසිය නොහැක."
+  },
+  "Reviewed AI references need at least 512 pixels on each side.": {
+    "en": "Reviewed AI references need at least 512 pixels on each side.",
+    "ta": "மதிப்பாய்வு செய்யப்பட்ட AI மாதிரியின் ஒவ்வொரு பக்கமும் குறைந்தது 512 pixels இருக்க வேண்டும்.",
+    "si": "සමාලෝචිත AI යොමු රූපවල සෑම පැත්තක්ම අවම පික්සල 512 ක් විය යුතුය."
+  },
+  "The image order must include every current image of this purpose.": {
+    "en": "The image order must include every current image of this purpose.",
+    "ta": "பட வரிசையில் இந்த பயன்பாட்டின் தற்போதைய அனைத்துப் படங்களும் இருக்க வேண்டும்.",
+    "si": "රූප අනුපිළිවෙළට මෙම අරමුණේ පවතින සියලු රූප ඇතුළත් විය යුතුය."
+  },
+  "Save or reload product details before editing variants or images.": {
+    "en": "Save or reload product details before editing variants or images.",
+    "ta": "வகைமாறுகள் அல்லது படங்களைத் திருத்தும் முன் பொருள் விவரங்களைச் சேமிக்கவும் அல்லது மீண்டும் ஏற்றவும்.",
+    "si": "ප්‍රභේද හෝ රූප සංස්කරණයට පෙර නිෂ්පාදන විස්තර සුරකින්න හෝ නැවත පූරණය කරන්න."
+  },
+  "Reviewed at:": {
+    "en": "Reviewed at:",
+    "ta": "மதிப்பாய்வு நேரம்:",
+    "si": "සමාලෝචනය කළ වේලාව:"
+  },
+  "Import & export": {
+    "en": "Import & export",
+    "ta": "இறக்குமதி மற்றும் ஏற்றுமதி",
+    "si": "ආනයනය සහ අපනයනය"
+  },
+  "CATALOGUE TOOLS": {
+    "en": "CATALOGUE TOOLS",
+    "ta": "பட்டியல் கருவிகள்",
+    "si": "නාමාවලි මෙවලම්"
+  },
+  "Products & variants": {
+    "en": "Products & variants",
+    "ta": "பொருட்கள் மற்றும் வகைகள்",
+    "si": "නිෂ්පාදන සහ ප්‍රභේද"
+  },
+  "CSV type": {
+    "en": "CSV type",
+    "ta": "CSV வகை",
+    "si": "CSV වර්ගය"
+  },
+  "1. Prepare your CSV": {
+    "en": "1. Prepare your CSV",
+    "ta": "1. CSV கோப்பைத் தயாரிக்கவும்",
+    "si": "1. CSV ගොනුව සකසන්න"
+  },
+  "2. Preview changes": {
+    "en": "2. Preview changes",
+    "ta": "2. மாற்றங்களை முன்னோட்டமிடவும்",
+    "si": "2. වෙනස්කම් පෙරදසුන් කරන්න"
+  },
+  "3. Review & apply": {
+    "en": "3. Review & apply",
+    "ta": "3. சரிபார்த்து செயல்படுத்தவும்",
+    "si": "3. සමාලෝචනය කර යොදන්න"
+  },
+  "Download template": {
+    "en": "Download template",
+    "ta": "மாதிரியைப் பதிவிறக்கவும்",
+    "si": "ආකෘතිය බාගන්න"
+  },
+  "Export all": {
+    "en": "Export all",
+    "ta": "அனைத்தையும் ஏற்றுமதி செய்யவும்",
+    "si": "සියල්ල අපනයනය කරන්න"
+  },
+  "Export current filters": {
+    "en": "Export current filters",
+    "ta": "தற்போதைய வடிப்பான்களுடன் ஏற்றுமதி",
+    "si": "වත්මන් පෙරහන් අනුව අපනයනය"
+  },
+  "CSV file": {
+    "en": "CSV file",
+    "ta": "CSV கோப்பு",
+    "si": "CSV ගොනුව"
+  },
+  "Preview CSV": {
+    "en": "Preview CSV",
+    "ta": "CSV முன்னோட்டம்",
+    "si": "CSV පෙරදසුන"
+  },
+  "Apply import": {
+    "en": "Apply import",
+    "ta": "இறக்குமதியைச் செயல்படுத்தவும்",
+    "si": "ආනයනය යොදන්න"
+  },
+  "Working…": {
+    "en": "Working…",
+    "ta": "செயல்படுகிறது…",
+    "si": "සකසමින්…"
+  },
+  "Row errors": {
+    "en": "Row errors",
+    "ta": "வரிப் பிழைகள்",
+    "si": "පේළි දෝෂ"
+  },
+  "CSV row": {
+    "en": "CSV row",
+    "ta": "CSV வரி",
+    "si": "CSV පේළිය"
+  },
+  "CSV rows": {
+    "en": "CSV rows",
+    "ta": "CSV வரிகள்",
+    "si": "CSV පේළි"
+  },
+  "Column": {
+    "en": "Column",
+    "ta": "நெடுவரிசை",
+    "si": "තීරුව"
+  },
+  "Error": {
+    "en": "Error",
+    "ta": "பிழை",
+    "si": "දෝෂය"
+  },
+  "Identifier": {
+    "en": "Identifier",
+    "ta": "அடையாளம்",
+    "si": "හඳුනාගැනීම"
+  },
+  "Action": {
+    "en": "Action",
+    "ta": "செயல்",
+    "si": "ක්‍රියාව"
+  },
+  "Create": {
+    "en": "Create",
+    "ta": "உருவாக்கம்",
+    "si": "සාදන්න"
+  },
+  "Update": {
+    "en": "Update",
+    "ta": "புதுப்பிப்பு",
+    "si": "යාවත්කාලීන කරන්න"
+  },
+  "Unchanged": {
+    "en": "Unchanged",
+    "ta": "மாற்றமில்லை",
+    "si": "වෙනස් නොවූ"
+  },
+  "Ready to apply": {
+    "en": "Ready to apply",
+    "ta": "செயல்படுத்தத் தயார்",
+    "si": "යෙදීමට සූදානම්"
+  },
+  "Applied": {
+    "en": "Applied",
+    "ta": "செயல்படுத்தப்பட்டது",
+    "si": "යොදන ලදී"
+  },
+  "Expired": {
+    "en": "Expired",
+    "ta": "காலாவதியானது",
+    "si": "කල් ඉකුත් වී ඇත"
+  },
+  "Preview expires at": {
+    "en": "Preview expires at",
+    "ta": "முன்னோட்டம் காலாவதியாகும் நேரம்",
+    "si": "පෙරදසුන කල් ඉකුත් වන වේලාව"
+  },
+  "Your recent imports": {
+    "en": "Your recent imports",
+    "ta": "உங்கள் சமீபத்திய இறக்குமதிகள்",
+    "si": "ඔබගේ මෑත ආනයන"
+  },
+  "No imports yet.": {
+    "en": "No imports yet.",
+    "ta": "இன்னும் இறக்குமதிகள் இல்லை.",
+    "si": "තවම ආනයන නැත."
+  },
+  "View import": {
+    "en": "View import",
+    "ta": "இறக்குமதியைப் பார்க்கவும்",
+    "si": "ආනයනය බලන්න"
+  },
+  "New categories": {
+    "en": "New categories",
+    "ta": "புதிய பிரிவுகள்",
+    "si": "නව කාණ්ඩ"
+  },
+  "Updated categories": {
+    "en": "Updated categories",
+    "ta": "புதுப்பித்த பிரிவுகள்",
+    "si": "යාවත්කාලීන කාණ්ඩ"
+  },
+  "Unchanged categories": {
+    "en": "Unchanged categories",
+    "ta": "மாறாத பிரிவுகள்",
+    "si": "වෙනස් නොවූ කාණ්ඩ"
+  },
+  "New products": {
+    "en": "New products",
+    "ta": "புதிய பொருட்கள்",
+    "si": "නව නිෂ්පාදන"
+  },
+  "Updated products": {
+    "en": "Updated products",
+    "ta": "புதுப்பித்த பொருட்கள்",
+    "si": "යාවත්කාලීන නිෂ්පාදන"
+  },
+  "Unchanged products": {
+    "en": "Unchanged products",
+    "ta": "மாறாத பொருட்கள்",
+    "si": "වෙනස් නොවූ නිෂ්පාදන"
+  },
+  "New variants": {
+    "en": "New variants",
+    "ta": "புதிய வகைகள்",
+    "si": "නව ප්‍රභේද"
+  },
+  "Updated variants": {
+    "en": "Updated variants",
+    "ta": "புதுப்பித்த வகைகள்",
+    "si": "යාවත්කාලීන ප්‍රභේද"
+  },
+  "Unchanged variants": {
+    "en": "Unchanged variants",
+    "ta": "மாறாத வகைகள்",
+    "si": "වෙනස් නොවූ ප්‍රභේද"
+  },
+  "Choose a CSV file.": {
+    "en": "Choose a CSV file.",
+    "ta": "CSV கோப்பைத் தேர்ந்தெடுக்கவும்.",
+    "si": "CSV ගොනුවක් තෝරන්න."
+  },
+  "Choose a UTF-8 CSV file, not an Excel workbook.": {
+    "en": "Choose a UTF-8 CSV file, not an Excel workbook.",
+    "ta": "Excel பணிப்புத்தகத்திற்குப் பதிலாக UTF-8 CSV கோப்பைத் தேர்ந்தெடுக்கவும்.",
+    "si": "Excel වැඩපොතක් වෙනුවට UTF-8 CSV ගොනුවක් තෝරන්න."
+  },
+  "The CSV must be 1 MB or smaller.": {
+    "en": "The CSV must be 1 MB or smaller.",
+    "ta": "CSV கோப்பு 1 MB அல்லது அதற்கும் குறைவாக இருக்க வேண்டும்.",
+    "si": "CSV ගොනුව 1 MB හෝ ඊට අඩු විය යුතුය."
+  },
+  "The CSV file is empty.": {
+    "en": "The CSV file is empty.",
+    "ta": "CSV கோப்பு காலியாக உள்ளது.",
+    "si": "CSV ගොනුව හිස්ය."
+  },
+  "Preview ready. Review the summary before applying.": {
+    "en": "Preview ready. Review the summary before applying.",
+    "ta": "முன்னோட்டம் தயார். செயல்படுத்துமுன் சுருக்கத்தைச் சரிபார்க்கவும்.",
+    "si": "පෙරදසුන සූදානම්. යෙදීමට පෙර සාරාංශය සමාලෝචනය කරන්න."
+  },
+  "Fix the row errors in your CSV, then preview again.": {
+    "en": "Fix the row errors in your CSV, then preview again.",
+    "ta": "CSV வரிப் பிழைகளைச் சரிசெய்து மீண்டும் முன்னோட்டமிடவும்.",
+    "si": "CSV පේළි දෝෂ නිවැරදි කර නැවත පෙරදසුන් කරන්න."
+  },
+  "Import applied. Catalogue updated.": {
+    "en": "Import applied. Catalogue updated.",
+    "ta": "இறக்குமதி செயல்படுத்தப்பட்டது. பட்டியல் புதுப்பிக்கப்பட்டது.",
+    "si": "ආනයනය යොදන ලදී. නාමාවලිය යාවත්කාලීන විය."
+  },
+  "Import categories first, then products and variants. CSV imports never delete omitted records.": {
+    "en": "Import categories first, then products and variants. CSV imports never delete omitted records.",
+    "ta": "முதலில் பிரிவுகளையும் பின்னர் பொருட்கள் மற்றும் வகைகளையும் இறக்குமதி செய்யவும். CSV-ல் விடுபட்ட பதிவுகள் நீக்கப்படாது.",
+    "si": "පළමුව කාණ්ඩද පසුව නිෂ්පාදන සහ ප්‍රභේදද ආනයනය කරන්න. CSV හි නොමැති වාර්තා මකා නොදමයි."
+  },
+  "UTF-8 CSV only. Maximum 500 import rows and 1 MB. Export includes IDs and versions; keep them when updating records.": {
+    "en": "UTF-8 CSV only. Maximum 500 import rows and 1 MB. Export includes IDs and versions; keep them when updating records.",
+    "ta": "UTF-8 CSV மட்டும். அதிகபட்சம் 500 வரிகள் மற்றும் 1 MB. ஏற்றுமதியில் உள்ள ID மற்றும் பதிப்புகளைப் புதுப்பிக்கும்போது வைத்திருக்கவும்.",
+    "si": "UTF-8 CSV පමණි. උපරිම පේළි 500 ක් සහ 1 MB. යාවත්කාලීන කිරීමේදී අපනයනයේ ID සහ අනුවාද තබාගන්න."
+  },
+  "Templates contain demo rows. Replace them before importing. New products share a product_key across their variant rows.": {
+    "en": "Templates contain demo rows. Replace them before importing. New products share a product_key across their variant rows.",
+    "ta": "மாதிரியில் சோதனை வரிகள் உள்ளன. இறக்குமதிக்கு முன் மாற்றவும். புதிய பொருளின் அனைத்து வகை வரிகளிலும் ஒரே product_key இருக்க வேண்டும்.",
+    "si": "ආකෘතිවල ආදර්ශ පේළි ඇත. ආනයනයට පෙර ඒවා වෙනස් කරන්න. නව නිෂ්පාදනයක ප්‍රභේද පේළිවල එකම product_key යොදන්න."
+  },
+  "Protected cells may show an apostrophe in Excel. Keep csv_encoding unchanged and format identifier columns as Text.": {
+    "en": "Protected cells may show an apostrophe in Excel. Keep csv_encoding unchanged and format identifier columns as Text.",
+    "ta": "Excel-ல் பாதுகாக்கப்பட்ட கலங்களில் ஒற்றை மேற்கோள் தெரியலாம். csv_encoding-ஐ மாற்றாமல் அடையாள நெடுவரிசைகளை Text வடிவில் வைக்கவும்.",
+    "si": "Excel හි ආරක්ෂිත කොටුවල තනි උද්ධෘත ලකුණක් පෙනිය හැක. csv_encoding වෙනස් නොකර හඳුනාගැනීමේ තීරු Text ලෙස සකසන්න."
+  },
+  "No catalogue records were saved. Showing up to 200 errors.": {
+    "en": "No catalogue records were saved. Showing up to 200 errors.",
+    "ta": "பட்டியல் பதிவுகள் எதுவும் சேமிக்கப்படவில்லை. அதிகபட்சம் 200 பிழைகள் காட்டப்படுகின்றன.",
+    "si": "නාමාවලි වාර්තා කිසිවක් සුරැකී නැත. උපරිම දෝෂ 200 ක් පෙන්වයි."
+  },
+  "First 30 rows only. The summary covers the entire file.": {
+    "en": "First 30 rows only. The summary covers the entire file.",
+    "ta": "முதல் 30 வரிகள் மட்டும். சுருக்கம் முழுக் கோப்பிற்குமானது.",
+    "si": "පළමු පේළි 30 පමණි. සාරාංශය සම්පූර්ණ ගොනුවට අදාළය."
+  },
+  "Apply saves all valid rows together. If the catalogue changed, preview the CSV again.": {
+    "en": "Apply saves all valid rows together. If the catalogue changed, preview the CSV again.",
+    "ta": "அனைத்து செல்லுபடியான வரிகளும் ஒன்றாகச் சேமிக்கப்படும். பட்டியல் மாறியிருந்தால் மீண்டும் முன்னோட்டமிடவும்.",
+    "si": "සියලු වලංගු පේළි එකවර සුරැකේ. නාමාවලිය වෙනස් වී ඇත්නම් නැවත පෙරදසුන් කරන්න."
+  },
+  "Only your previews appear here. A preview lasts 15 minutes; the latest five remain available.": {
+    "en": "Only your previews appear here. A preview lasts 15 minutes; the latest five remain available.",
+    "ta": "உங்கள் முன்னோட்டங்கள் மட்டும் இங்கே தெரியும். முன்னோட்டம் 15 நிமிடங்கள் செல்லுபடியாகும்; சமீபத்திய ஐந்து கிடைக்கும்.",
+    "si": "ඔබගේ පෙරදසුන් පමණක් මෙහි පෙන්වයි. පෙරදසුනක් මිනිත්තු 15 ක් වලංගුය; මෑතම පහ ලබාගත හැක."
+  },
+  "Import preview expired. Preview the CSV again.": {
+    "en": "Import preview expired. Preview the CSV again.",
+    "ta": "இறக்குமதி முன்னோட்டம் காலாவதியானது. CSV-ஐ மீண்டும் முன்னோட்டமிடவும்.",
+    "si": "ආනයන පෙරදසුන කල් ඉකුත් වී ඇත. CSV නැවත පෙරදසුන් කරන්න."
+  },
+  "Catalogue changed after preview. Preview the CSV again.": {
+    "en": "Catalogue changed after preview. Preview the CSV again.",
+    "ta": "முன்னோட்டத்திற்குப் பிறகு பட்டியல் மாறியுள்ளது. CSV-ஐ மீண்டும் முன்னோட்டமிடவும்.",
+    "si": "පෙරදසුනෙන් පසු නාමාවලිය වෙනස් වී ඇත. CSV නැවත පෙරදසුන් කරන්න."
+  },
+  "Use a UTF-8 CSV file with comma-separated columns.": {
+    "en": "Use a UTF-8 CSV file with comma-separated columns.",
+    "ta": "காற்புள்ளியால் பிரிக்கப்பட்ட UTF-8 CSV கோப்பைப் பயன்படுத்தவும்.",
+    "si": "කොමාවෙන් වෙන් කළ තීරු සහිත UTF-8 CSV ගොනුවක් භාවිත කරන්න."
+  },
+  "Import at most 500 data rows at a time.": {
+    "en": "Import at most 500 data rows at a time.",
+    "ta": "ஒரு முறையில் அதிகபட்சம் 500 தரவு வரிகளை இறக்குமதி செய்யவும்.",
+    "si": "වරකට උපරිම දත්ත පේළි 500 ක් ආනයනය කරන්න."
+  },
+  "CSV quotes are malformed. Use the downloaded template.": {
+    "en": "CSV quotes are malformed. Use the downloaded template.",
+    "ta": "CSV மேற்கோள்கள் தவறாக உள்ளன. பதிவிறக்கிய மாதிரியைப் பயன்படுத்தவும்.",
+    "si": "CSV උද්ධෘත ලකුණු වැරදිය. බාගත් ආකෘතිය භාවිත කරන්න."
+  },
+  "A CSV cell is too long.": {
+    "en": "A CSV cell is too long.",
+    "ta": "ஒரு CSV கலத்தின் உரை மிக நீளமாக உள்ளது.",
+    "si": "CSV කොටුවක් ඉතා දිගුය."
+  },
+  "CSV headers do not match this import type. Download a fresh template.": {
+    "en": "CSV headers do not match this import type. Download a fresh template.",
+    "ta": "CSV தலைப்புகள் இந்த வகையுடன் பொருந்தவில்லை. புதிய மாதிரியைப் பதிவிறக்கவும்.",
+    "si": "CSV ශීර්ෂ මෙම වර්ගයට නොගැළපේ. නව ආකෘතියක් බාගන්න."
+  },
+  "A CSV row has the wrong number of columns.": {
+    "en": "A CSV row has the wrong number of columns.",
+    "ta": "ஒரு CSV வரியில் நெடுவரிசைகளின் எண்ணிக்கை தவறாக உள்ளது.",
+    "si": "CSV පේළියක තීරු ගණන වැරදිය."
+  },
+  "The CSV encoding marker is invalid. Keep the template marker.": {
+    "en": "The CSV encoding marker is invalid. Keep the template marker.",
+    "ta": "CSV குறியாக்கக் குறியீடு தவறாக உள்ளது. மாதிரியின் குறியீட்டை வைத்திருக்கவும்.",
+    "si": "CSV කේතන සලකුණ වැරදිය. ආකෘතියේ සලකුණ තබාගන්න."
+  },
+  "The CSV has no data rows.": {
+    "en": "The CSV has no data rows.",
+    "ta": "CSV-ல் தரவு வரிகள் இல்லை.",
+    "si": "CSV හි දත්ත පේළි නැත."
+  },
+  "Category is unavailable or its version changed.": {
+    "en": "Category is unavailable or its version changed.",
+    "ta": "பிரிவு கிடைக்கவில்லை அல்லது அதன் பதிப்பு மாறியுள்ளது.",
+    "si": "කාණ්ඩය ලබාගත නොහැක හෝ එහි අනුවාදය වෙනස් වී ඇත."
+  },
+  "Product is unavailable or its version changed.": {
+    "en": "Product is unavailable or its version changed.",
+    "ta": "பொருள் கிடைக்கவில்லை அல்லது அதன் பதிப்பு மாறியுள்ளது.",
+    "si": "නිෂ්පාදනය ලබාගත නොහැක හෝ එහි අනුවාදය වෙනස් වී ඇත."
+  },
+  "New records must have a blank ID and version.": {
+    "en": "New records must have a blank ID and version.",
+    "ta": "புதிய பதிவுகளின் ID மற்றும் பதிப்பு காலியாக இருக்க வேண்டும்.",
+    "si": "නව වාර්තාවල ID සහ අනුවාදය හිස් විය යුතුය."
+  },
+  "This record appears more than once in the CSV.": {
+    "en": "This record appears more than once in the CSV.",
+    "ta": "இந்தப் பதிவு CSV-ல் ஒன்றுக்கு மேற்பட்ட முறை உள்ளது.",
+    "si": "මෙම වාර්තාව CSV හි එක් වරකට වඩා ඇත."
+  },
+  "New products need a product key and blank ID and version.": {
+    "en": "New products need a product key and blank ID and version.",
+    "ta": "புதிய பொருட்களுக்கு product_key தேவை; ID மற்றும் பதிப்பு காலியாக இருக்க வேண்டும்.",
+    "si": "නව නිෂ්පාදනවලට product_key අවශ්‍යය; ID සහ අනුවාදය හිස් විය යුතුය."
+  },
+  "Existing products must have a blank product key.": {
+    "en": "Existing products must have a blank product key.",
+    "ta": "ஏற்கனவே உள்ள பொருட்களின் product_key காலியாக இருக்க வேண்டும்.",
+    "si": "පවතින නිෂ්පාදනවල product_key හිස් විය යුතුය."
+  },
+  "Category code is unavailable. Import categories first.": {
+    "en": "Category code is unavailable. Import categories first.",
+    "ta": "பிரிவுக் குறியீடு கிடைக்கவில்லை. முதலில் பிரிவுகளை இறக்குமதி செய்யவும்.",
+    "si": "කාණ්ඩ කේතය නොමැත. පළමුව කාණ්ඩ ආනයනය කරන්න."
+  },
+  "Rows for one product must have identical product details and version.": {
+    "en": "Rows for one product must have identical product details and version.",
+    "ta": "ஒரே பொருளின் வரிகளில் பொருள் விவரங்களும் பதிப்பும் ஒன்றாக இருக்க வேண்டும்.",
+    "si": "එකම නිෂ්පාදනයේ පේළිවල විස්තර සහ අනුවාදය සමාන විය යුතුය."
+  },
+  "A new product needs at least one variant.": {
+    "en": "A new product needs at least one variant.",
+    "ta": "புதிய பொருளுக்கு குறைந்தது ஒரு வகை தேவை.",
+    "si": "නව නිෂ්පාදනයකට අවම වශයෙන් එක් ප්‍රභේදයක් අවශ්‍යය."
+  },
+  "Variant is unavailable for this product.": {
+    "en": "Variant is unavailable for this product.",
+    "ta": "இந்தப் பொருளுக்கு அந்த வகை கிடைக்கவில்லை.",
+    "si": "මෙම නිෂ්පාදනයට එම ප්‍රභේදය නොමැත."
+  },
+  "Export is limited to 5000 rows. Use narrower filters.": {
+    "en": "Export is limited to 5000 rows. Use narrower filters.",
+    "ta": "ஏற்றுமதி அதிகபட்சம் 5000 வரிகள். குறுகிய வடிப்பான்களைப் பயன்படுத்தவும்.",
+    "si": "අපනයනය පේළි 5000 කට සීමා වේ. වඩා සීමිත පෙරහන් යොදන්න."
+  },
+  "Close the catalogue editor to use import and export.": {
+    "en": "Close the catalogue editor to use import and export.",
+    "ta": "இறக்குமதி மற்றும் ஏற்றுமதிக்கு பட்டியல் திருத்தியை மூடவும்.",
+    "si": "ආනයනය සහ අපනයනය සඳහා නාමාවලි සංස්කාරකය වසන්න."
+  },
+  "Needs a new preview": {
+    "en": "Needs a new preview",
+    "ta": "புதிய முன்னோட்டம் தேவை",
+    "si": "නව පෙරදසුනක් අවශ්‍යයි"
+  },
+  "BRANCH STOCK": {
+    "en": "BRANCH STOCK",
+    "ta": "கிளை இருப்பு",
+    "si": "ශාඛා තොග"
+  },
+  "View stock in accessible branches": {
+    "en": "View stock in accessible branches",
+    "ta": "அணுகக்கூடிய கிளைகளின் இருப்பைப் பார்க்கவும்",
+    "si": "ප්‍රවේශය ඇති ශාඛාවල තොග බලන්න"
+  },
+  "Adjust stock and view history in all branches": {
+    "en": "Adjust stock and view history in all branches",
+    "ta": "அனைத்துக் கிளைகளிலும் இருப்பை மாற்றி வரலாற்றைப் பார்க்கவும்",
+    "si": "සියලු ශාඛාවල තොග සකසා ඉතිහාසය බලන්න"
+  },
+  "Adjust stock and view history in assigned branches": {
+    "en": "Adjust stock and view history in assigned branches",
+    "ta": "ஒதுக்கப்பட்ட கிளைகளில் இருப்பை மாற்றி வரலாற்றைப் பார்க்கவும்",
+    "si": "පවරා ඇති ශාඛාවල තොග සකසා ඉතිහාසය බලන්න"
+  },
+  "Choose a branch": {
+    "en": "Choose a branch",
+    "ta": "கிளையைத் தேர்ந்தெடுக்கவும்",
+    "si": "ශාඛාවක් තෝරන්න"
+  },
+  "Stock is separate for each branch. Only accessible branches are shown.": {
+    "en": "Stock is separate for each branch. Only accessible branches are shown.",
+    "ta": "ஒவ்வொரு கிளைக்கும் தனித்தனி இருப்பு உள்ளது. அணுக அனுமதிக்கப்பட்ட கிளைகள் மட்டும் காட்டப்படும்.",
+    "si": "එක් එක් ශාඛාවට වෙනම තොග ඇත. ප්‍රවේශය ඇති ශාඛා පමණක් පෙන්වයි."
+  },
+  "View stock →": {
+    "en": "View stock →",
+    "ta": "இருப்பைப் பார்க்கவும் →",
+    "si": "තොග බලන්න →"
+  },
+  "No accessible branches. Ask your owner for an assignment.": {
+    "en": "No accessible branches. Ask your owner for an assignment.",
+    "ta": "அணுகக்கூடிய கிளைகள் இல்லை. உரிமையாளரிடம் கிளையை ஒதுக்குமாறு கேளுங்கள்.",
+    "si": "ප්‍රවේශය ඇති ශාඛා නැත. ශාඛාවක් පැවරීමට හිමිකරුගෙන් ඉල්ලන්න."
+  },
+  "Switch branch": {
+    "en": "Switch branch",
+    "ta": "கிளையை மாற்றவும்",
+    "si": "ශාඛාව මාරු කරන්න"
+  },
+  "Untracked means no count has been recorded. Availability requires active branch, product, category, variant and positive recorded stock.": {
+    "en": "Untracked means no count has been recorded. Availability requires active branch, product, category, variant and positive recorded stock.",
+    "ta": "பதிவில்லாதது என்பது இருப்பு இன்னும் எண்ணிப் பதிவு செய்யப்படவில்லை என்பதாகும். கிடைப்பதற்கு கிளை, பொருள், பிரிவு, வகை செயலில் இருப்பதுடன் பதிவான இருப்பு பூஜ்ஜியத்தைவிட அதிகமாக இருக்க வேண்டும்.",
+    "si": "ගණනය නොකළ යනු තොග ගණනක් වාර්තා වී නැති බවයි. ලබාගත හැකි වීමට ශාඛාව, නිෂ්පාදනය, කාණ්ඩය, ප්‍රභේදය සක්‍රියව සහ වාර්තා කළ තොගය බින්දුවට වඩා වැඩිව තිබිය යුතුය."
+  },
+  "Stock levels": {
+    "en": "Stock levels",
+    "ta": "இருப்பு அளவுகள்",
+    "si": "තොග මට්ටම්"
+  },
+  "Stock history": {
+    "en": "Stock history",
+    "ta": "இருப்பு வரலாறு",
+    "si": "තොග ඉතිහාසය"
+  },
+  "Search stock": {
+    "en": "Search stock",
+    "ta": "இருப்பைத் தேடவும்",
+    "si": "තොග සොයන්න"
+  },
+  "Stock status": {
+    "en": "Stock status",
+    "ta": "இருப்பு நிலை",
+    "si": "තොග තත්ත්වය"
+  },
+  "In stock": {
+    "en": "In stock",
+    "ta": "இருப்பு உள்ளது",
+    "si": "තොග ඇත"
+  },
+  "Low stock": {
+    "en": "Low stock",
+    "ta": "குறைந்த இருப்பு",
+    "si": "අඩු තොග"
+  },
+  "Out of stock": {
+    "en": "Out of stock",
+    "ta": "இருப்பு இல்லை",
+    "si": "තොග අවසන්"
+  },
+  "Untracked": {
+    "en": "Untracked",
+    "ta": "பதிவில்லாதது",
+    "si": "ගණනය නොකළ"
+  },
+  "Unavailable": {
+    "en": "Unavailable",
+    "ta": "கிடைக்கவில்லை",
+    "si": "ලබාගත නොහැක"
+  },
+  "Low stock alerts": {
+    "en": "Low stock alerts",
+    "ta": "குறைந்த இருப்பு எச்சரிக்கைகள்",
+    "si": "අඩු තොග දැනුම්දීම්"
+  },
+  "Loading stock…": {
+    "en": "Loading stock…",
+    "ta": "இருப்பு ஏற்றப்படுகிறது…",
+    "si": "තොග පූරණය වෙමින්…"
+  },
+  "matching variants": {
+    "en": "matching variants",
+    "ta": "பொருந்தும் வகைகள்",
+    "si": "ගැළපෙන ප්‍රභේද"
+  },
+  "Low stock alerts include zero counts. Untracked and inactive items are excluded.": {
+    "en": "Low stock alerts include zero counts. Untracked and inactive items are excluded.",
+    "ta": "குறைந்த இருப்பு எச்சரிக்கைகளில் பூஜ்ஜிய இருப்பும் அடங்கும். பதிவில்லாத மற்றும் செயலற்ற பொருட்கள் சேர்க்கப்படாது.",
+    "si": "අඩු තොග දැනුම්දීම්වලට බින්දු ගණන්ද ඇතුළත්ය. ගණනය නොකළ සහ අක්‍රිය අයිතම ඇතුළත් නොවේ."
+  },
+  "This branch is inactive. Counts are read-only and unavailable for customers.": {
+    "en": "This branch is inactive. Counts are read-only and unavailable for customers.",
+    "ta": "இந்தக் கிளை செயலற்றது. இருப்பைப் பார்க்க மட்டுமே முடியும்; வாடிக்கையாளர்களுக்குக் கிடைக்காது.",
+    "si": "මෙම ශාඛාව අක්‍රියයි. ගණන් බැලීමට පමණක් හැකි අතර පාරිභෝගිකයන්ට ලබාගත නොහැක."
+  },
+  "Product": {
+    "en": "Product",
+    "ta": "பொருள்",
+    "si": "නිෂ්පාදනය"
+  },
+  "Size / colour": {
+    "en": "Size / colour",
+    "ta": "அளவு / நிறம்",
+    "si": "ප්‍රමාණය / වර්ණය"
+  },
+  "On hand": {
+    "en": "On hand",
+    "ta": "கையிருப்பு",
+    "si": "දැනට ඇති තොග"
+  },
+  "Low-stock threshold": {
+    "en": "Low-stock threshold",
+    "ta": "குறைந்த இருப்பு வரம்பு",
+    "si": "අඩු තොග සීමාව"
+  },
+  "Adjust stock": {
+    "en": "Adjust stock",
+    "ta": "இருப்பை மாற்றவும்",
+    "si": "තොග සකසන්න"
+  },
+  "Set initial stock": {
+    "en": "Set initial stock",
+    "ta": "ஆரம்ப இருப்பைப் பதிவு செய்யவும்",
+    "si": "ආරම්භක තොගය සටහන් කරන්න"
+  },
+  "No variants match these stock filters.": {
+    "en": "No variants match these stock filters.",
+    "ta": "இந்த இருப்பு வடிப்பான்களுக்கு எந்த வகையும் பொருந்தவில்லை.",
+    "si": "මෙම තොග පෙරහන්වලට ගැළපෙන ප්‍රභේද නැත."
+  },
+  "Operation": {
+    "en": "Operation",
+    "ta": "செயல்பாடு",
+    "si": "ක්‍රියාව"
+  },
+  "Set counted quantity": {
+    "en": "Set counted quantity",
+    "ta": "எண்ணிய இருப்பைப் பதிவு செய்யவும்",
+    "si": "ගණන් කළ ප්‍රමාණය සටහන් කරන්න"
+  },
+  "Add stock": {
+    "en": "Add stock",
+    "ta": "இருப்பைச் சேர்க்கவும்",
+    "si": "තොග එකතු කරන්න"
+  },
+  "Remove stock": {
+    "en": "Remove stock",
+    "ta": "இருப்பைக் குறைக்கவும்",
+    "si": "තොග අඩු කරන්න"
+  },
+  "Change low-stock threshold": {
+    "en": "Change low-stock threshold",
+    "ta": "குறைந்த இருப்பு வரம்பை மாற்றவும்",
+    "si": "අඩු තොග සීමාව වෙනස් කරන්න"
+  },
+  "Counted quantity": {
+    "en": "Counted quantity",
+    "ta": "எண்ணிய அளவு",
+    "si": "ගණන් කළ ප්‍රමාණය"
+  },
+  "Adjustment units": {
+    "en": "Adjustment units",
+    "ta": "மாற்ற வேண்டிய எண்ணிக்கை",
+    "si": "වෙනස් කළ යුතු ඒකක"
+  },
+  "Reason for change": {
+    "en": "Reason for change",
+    "ta": "மாற்றத்திற்கான காரணம்",
+    "si": "වෙනස් කිරීමට හේතුව"
+  },
+  "Review stock change": {
+    "en": "Review stock change",
+    "ta": "இருப்பு மாற்றத்தைச் சரிபார்க்கவும்",
+    "si": "තොග වෙනස සමාලෝචනය කරන්න"
+  },
+  "Each saved request records the reason and account. Retry the same form after a connection error to avoid duplicate adjustments.": {
+    "en": "Each saved request records the reason and account. Retry the same form after a connection error to avoid duplicate adjustments.",
+    "ta": "ஒவ்வொரு சேமிப்பிலும் காரணமும் கணக்கும் பதிவு செய்யப்படும். இணைப்புப் பிழைக்குப் பிறகு அதே படிவத்தை மீண்டும் சமர்ப்பித்தால் மாற்றம் இருமுறை நடக்காது.",
+    "si": "සෑම සුරැකීමකම හේතුව සහ ගිණුම වාර්තා වේ. සම්බන්ධතා දෝෂයකින් පසු එකම පෝරමය නැවත යවා ද්විත්ව වෙනස්කම් වළක්වන්න."
+  },
+  "Save stock change": {
+    "en": "Save stock change",
+    "ta": "இருப்பு மாற்றத்தைச் சேமிக்கவும்",
+    "si": "තොග වෙනස සුරකින්න"
+  },
+  "Reload item and reset form": {
+    "en": "Reload item and reset form",
+    "ta": "பொருளை மீண்டும் ஏற்றி படிவத்தை மீட்டமைக்கவும்",
+    "si": "අයිතමය නැවත පූරණය කර පෝරමය යළි සකසන්න"
+  },
+  "Loading stock history…": {
+    "en": "Loading stock history…",
+    "ta": "இருப்பு வரலாறு ஏற்றப்படுகிறது…",
+    "si": "තොග ඉතිහාසය පූරණය වෙමින්…"
+  },
+  "No stock changes yet.": {
+    "en": "No stock changes yet.",
+    "ta": "இன்னும் இருப்பு மாற்றங்கள் இல்லை.",
+    "si": "තවම තොග වෙනස්කම් නැත."
+  },
+  "Stock updated.": {
+    "en": "Stock updated.",
+    "ta": "இருப்பு புதுப்பிக்கப்பட்டது.",
+    "si": "තොග යාවත්කාලීන විය."
+  },
+  "Stock request already applied. Latest counts loaded.": {
+    "en": "Stock request already applied. Latest counts loaded.",
+    "ta": "இந்த இருப்பு மாற்றம் ஏற்கனவே செய்யப்பட்டது. சமீபத்திய இருப்பு ஏற்றப்பட்டது.",
+    "si": "මෙම තොග ඉල්ලීම දැනටමත් යොදා ඇත. නවතම ගණන් පූරණය විය."
+  },
+  "Use whole units from 0 to 1000000.": {
+    "en": "Use whole units from 0 to 1000000.",
+    "ta": "0 முதல் 1000000 வரை முழு எண்களைப் பயன்படுத்தவும்.",
+    "si": "0 සිට 1000000 දක්වා පූර්ණ ඒකක භාවිත කරන්න."
+  },
+  "The resulting stock must be between 0 and 1000000.": {
+    "en": "The resulting stock must be between 0 and 1000000.",
+    "ta": "மாற்றத்திற்குப் பிந்தைய இருப்பு 0 முதல் 1000000 வரை இருக்க வேண்டும்.",
+    "si": "වෙනස්කමෙන් පසු තොගය 0 සහ 1000000 අතර විය යුතුය."
+  },
+  "Set the initial stock count before making adjustments.": {
+    "en": "Set the initial stock count before making adjustments.",
+    "ta": "மாற்றங்களுக்கு முன் ஆரம்ப இருப்பைப் பதிவு செய்யவும்.",
+    "si": "වෙනස්කම් කිරීමට පෙර ආරම්භක තොගය සටහන් කරන්න."
+  },
+  "Stock adjustments must be at least one unit.": {
+    "en": "Stock adjustments must be at least one unit.",
+    "ta": "இருப்பு மாற்றம் குறைந்தது ஒரு அலகாக இருக்க வேண்டும்.",
+    "si": "තොග වෙනස අවම වශයෙන් එක් ඒකකයක් විය යුතුය."
+  },
+  "Activate this branch before adjusting stock.": {
+    "en": "Activate this branch before adjusting stock.",
+    "ta": "இருப்பை மாற்றும் முன் இந்தக் கிளையைச் செயல்படுத்தவும்.",
+    "si": "තොග සකස් කිරීමට පෙර මෙම ශාඛාව සක්‍රිය කරන්න."
+  },
+  "This stock request was already used with different values.": {
+    "en": "This stock request was already used with different values.",
+    "ta": "இந்த இருப்புக் கோரிக்கை ஏற்கனவே வேறு மதிப்புகளுடன் பயன்படுத்தப்பட்டது.",
+    "si": "මෙම තොග ඉල්ලීම දැනටමත් වෙනත් අගයන් සමඟ භාවිත කර ඇත."
+  },
+  "Stock changed. Reload the item before saving.": {
+    "en": "Stock changed. Reload the item before saving.",
+    "ta": "இருப்பு மாறியுள்ளது. சேமிக்கும் முன் பொருளை மீண்டும் ஏற்றவும்.",
+    "si": "තොගය වෙනස් වී ඇත. සුරැකීමට පෙර අයිතමය නැවත පූරණය කරන්න."
+  },
+  "Stock cannot become negative.": {
+    "en": "Stock cannot become negative.",
+    "ta": "இருப்பு எதிர்மறையாக இருக்க முடியாது.",
+    "si": "තොගය ඍණ විය නොහැක."
+  },
+  "Stock cannot exceed 1000000 units.": {
+    "en": "Stock cannot exceed 1000000 units.",
+    "ta": "இருப்பு 1000000 அலகுகளை மீற முடியாது.",
+    "si": "තොගය ඒකක 1000000 ඉක්මවිය නොහැක."
+  },
+  "WORKSPACE ACCESS PLAN": {
+    "en": "WORKSPACE ACCESS PLAN",
+    "ta": "பணியிட அணுகல் திட்டம்",
+    "si": "වැඩ අවකාශ ප්‍රවේශ සැලැස්ම"
+  },
+  "Plans & usage": {
+    "en": "Plans & usage",
+    "ta": "திட்டங்கள் மற்றும் பயன்பாடு",
+    "si": "සැලසුම් සහ භාවිතය"
+  },
+  "Current plan": {
+    "en": "Current plan",
+    "ta": "தற்போதைய திட்டம்",
+    "si": "වත්මන් සැලැස්ම"
+  },
+  "Refresh usage": {
+    "en": "Refresh usage",
+    "ta": "பயன்பாட்டைப் புதுப்பிக்கவும்",
+    "si": "භාවිතය යාවත්කාලීන කරන්න"
+  },
+  "Loading plan…": {
+    "en": "Loading plan…",
+    "ta": "திட்டம் ஏற்றப்படுகிறது…",
+    "si": "සැලැස්ම පූරණය වෙමින්…"
+  },
+  "Plan version": {
+    "en": "Plan version",
+    "ta": "திட்டப் பதிப்பு",
+    "si": "සැලසුම් අනුවාදය"
+  },
+  "Development access": {
+    "en": "Development access",
+    "ta": "உருவாக்க அணுகல்",
+    "si": "සංවර්ධන ප්‍රවේශය"
+  },
+  "Starter": {
+    "en": "Starter",
+    "ta": "ஆரம்பம்",
+    "si": "ආරම්භක"
+  },
+  "Growth": {
+    "en": "Growth",
+    "ta": "வளர்ச்சி",
+    "si": "වර්ධන"
+  },
+  "Scale": {
+    "en": "Scale",
+    "ta": "விரிவாக்கம்",
+    "si": "ව්‍යාප්ත"
+  },
+  "Trial": {
+    "en": "Trial",
+    "ta": "சோதனைக் காலம்",
+    "si": "අත්හදා බැලීම"
+  },
+  "Paused": {
+    "en": "Paused",
+    "ta": "இடைநிறுத்தப்பட்டது",
+    "si": "තාවකාලිකව නවතා ඇත"
+  },
+  "Cancelled": {
+    "en": "Cancelled",
+    "ta": "ரத்து செய்யப்பட்டது",
+    "si": "අවලංගුයි"
+  },
+  "Scheduled": {
+    "en": "Scheduled",
+    "ta": "திட்டமிடப்பட்டது",
+    "si": "නියමිතයි"
+  },
+  "Setup required": {
+    "en": "Setup required",
+    "ta": "அமைப்பு தேவை",
+    "si": "සැකසීම අවශ්‍යයි"
+  },
+  "Resource usage": {
+    "en": "Resource usage",
+    "ta": "வளப் பயன்பாடு",
+    "si": "සම්පත් භාවිතය"
+  },
+  "Stored branches": {
+    "en": "Stored branches",
+    "ta": "சேமித்த கிளைகள்",
+    "si": "ගබඩා කළ ශාඛා"
+  },
+  "Stored products": {
+    "en": "Stored products",
+    "ta": "சேமித்த பொருட்கள்",
+    "si": "ගබඩා කළ නිෂ්පාදන"
+  },
+  "Staff seats": {
+    "en": "Staff seats",
+    "ta": "பணியாளர் இடங்கள்",
+    "si": "කාර්ය මණ්ඩල ආසන"
+  },
+  "Over limit": {
+    "en": "Over limit",
+    "ta": "வரம்பை மீறியுள்ளது",
+    "si": "සීමාව ඉක්මවා ඇත"
+  },
+  "At limit": {
+    "en": "At limit",
+    "ta": "வரம்பை அடைந்தது",
+    "si": "සීමාවට ළඟා වී ඇත"
+  },
+  "Available capacity": {
+    "en": "Available capacity",
+    "ta": "மீதமுள்ள கொள்ளளவு",
+    "si": "ඉතිරි ධාරිතාව"
+  },
+  "remaining": {
+    "en": "remaining",
+    "ta": "மீதம்",
+    "si": "ඉතිරි"
+  },
+  "Feature access": {
+    "en": "Feature access",
+    "ta": "வசதிகளுக்கான அணுகல்",
+    "si": "විශේෂාංග ප්‍රවේශය"
+  },
+  "CSV import": {
+    "en": "CSV import",
+    "ta": "CSV இறக்குமதி",
+    "si": "CSV ආනයනය"
+  },
+  "CSV export": {
+    "en": "CSV export",
+    "ta": "CSV ஏற்றுமதி",
+    "si": "CSV අපනයනය"
+  },
+  "Inventory changes": {
+    "en": "Inventory changes",
+    "ta": "இருப்பு மாற்றங்கள்",
+    "si": "තොග වෙනස්කම්"
+  },
+  "AI reference uploads": {
+    "en": "AI reference uploads",
+    "ta": "AI ஆதாரப் படப் பதிவேற்றங்கள்",
+    "si": "AI යොමු රූප උඩුගත කිරීම්"
+  },
+  "Enabled": {
+    "en": "Enabled",
+    "ta": "இயக்கப்பட்டுள்ளது",
+    "si": "සක්‍රියයි"
+  },
+  "Included": {
+    "en": "Included",
+    "ta": "சேர்க்கப்பட்டுள்ளது",
+    "si": "ඇතුළත්ය"
+  },
+  "Not included": {
+    "en": "Not included",
+    "ta": "சேர்க்கப்படவில்லை",
+    "si": "ඇතුළත් නැත"
+  },
+  "Plan inactive": {
+    "en": "Plan inactive",
+    "ta": "திட்டம் செயலற்றது",
+    "si": "සැලැස්ම අක්‍රියයි"
+  },
+  "Plan options": {
+    "en": "Plan options",
+    "ta": "திட்டத் தேர்வுகள்",
+    "si": "සැලසුම් විකල්ප"
+  },
+  "Plan change history": {
+    "en": "Plan change history",
+    "ta": "திட்ட மாற்ற வரலாறு",
+    "si": "සැලසුම් වෙනස්කම් ඉතිහාසය"
+  },
+  "Load history": {
+    "en": "Load history",
+    "ta": "வரலாற்றை ஏற்றவும்",
+    "si": "ඉතිහාසය පූරණය කරන්න"
+  },
+  "Loading history…": {
+    "en": "Loading history…",
+    "ta": "வரலாறு ஏற்றப்படுகிறது…",
+    "si": "ඉතිහාසය පූරණය වෙමින්…"
+  },
+  "No plan changes yet.": {
+    "en": "No plan changes yet.",
+    "ta": "இன்னும் திட்ட மாற்றங்கள் இல்லை.",
+    "si": "තවම සැලසුම් වෙනස්කම් නැත."
+  },
+  "Period ends": {
+    "en": "Period ends",
+    "ta": "காலம் முடியும் நேரம்",
+    "si": "කාල සීමාව අවසන් වන්නේ"
+  },
+  "No expiry in development": {
+    "en": "No expiry in development",
+    "ta": "உருவாக்க நிலையில் காலாவதி இல்லை",
+    "si": "සංවර්ධන ප්‍රවේශයට කල් ඉකුත්වීමක් නැත"
+  },
+  "Period not configured": {
+    "en": "Period not configured",
+    "ta": "காலம் அமைக்கப்படவில்லை",
+    "si": "කාල සීමාව සකසා නැත"
+  },
+  "Development access is for building and testing. It is not a paid subscription and is disabled outside local/testing environments.": {
+    "en": "Development access is for building and testing. It is not a paid subscription and is disabled outside local/testing environments.",
+    "ta": "உருவாக்க அணுகல் உருவாக்கம் மற்றும் சோதனைக்கானது. இது கட்டணச் சந்தா அல்ல; local/testing சூழல்களுக்கு வெளியே செயல்படாது.",
+    "si": "සංවර්ධන ප්‍රවේශය ගොඩනැගීම සහ පරීක්ෂාව සඳහාය. එය ගෙවූ දායකත්වයක් නොවන අතර local/testing පරිසරවලින් පිටත අක්‍රියයි."
+  },
+  "Your plan is inactive. Existing records remain available; contact your administrator.": {
+    "en": "Your plan is inactive. Existing records remain available; contact your administrator.",
+    "ta": "உங்கள் திட்டம் செயலற்றது. ஏற்கனவே உள்ள பதிவுகள் கிடைக்கும்; நிர்வாகியைத் தொடர்புகொள்ளவும்.",
+    "si": "ඔබගේ සැලැස්ම අක්‍රියයි. පවතින වාර්තා ලබාගත හැක; පරිපාලකයා අමතන්න."
+  },
+  "Stored branches and products include inactive, draft and archived records. Deactivation does not free those limits.": {
+    "en": "Stored branches and products include inactive, draft and archived records. Deactivation does not free those limits.",
+    "ta": "செயலற்ற, வரைவு மற்றும் காப்பகப் பதிவுகளும் சேமித்த கிளைகள்/பொருட்களின் எண்ணிக்கையில் அடங்கும். செயலிழக்கச் செய்வதால் இந்த வரம்புகள் விடுபடாது.",
+    "si": "ගබඩා කළ ශාඛා සහ නිෂ්පාදනවලට අක්‍රිය, කෙටුම්පත් සහ සංරක්ෂිත වාර්තාද ඇතුළත්ය. අක්‍රිය කිරීමෙන් එම සීමා නිදහස් නොවේ."
+  },
+  "Staff seats include the owner, active members and valid pending invitation emails. Expired or revoked invitations free reservations; accepting an invitation does not count its email twice.": {
+    "en": "Staff seats include the owner, active members and valid pending invitation emails. Expired or revoked invitations free reservations; accepting an invitation does not count its email twice.",
+    "ta": "பணியாளர் இடங்களில் உரிமையாளர், செயலில் உள்ள உறுப்பினர்கள் மற்றும் செல்லுபடியான நிலுவை அழைப்பு மின்னஞ்சல்கள் அடங்கும். காலாவதியான/ரத்து செய்த அழைப்புகள் இடங்களை விடுவிக்கும்; அழைப்பை ஏற்கும்போது அதே மின்னஞ்சல் இருமுறை எண்ணப்படாது.",
+    "si": "කාර්ය මණ්ඩල ආසනවලට හිමිකරු, සක්‍රිය සාමාජිකයන් සහ වලංගු පොරොත්තු ආරාධනා ඊමේල් ඇතුළත්ය. කල් ඉකුත් වූ හෝ අවලංගු ආරාධනා වෙන්කිරීම් නිදහස් කරයි; ආරාධනාව පිළිගැනීමේදී එම ඊමේල් දෙවරක් ගණන් නොගනී."
+  },
+  "Limits and feature access are enforced by the API. Existing data is retained when a plan changes. AI reference access does not activate try-on generation or provide credits.": {
+    "en": "Limits and feature access are enforced by the API. Existing data is retained when a plan changes. AI reference access does not activate try-on generation or provide credits.",
+    "ta": "வரம்புகளும் வசதி அணுகலும் API மூலம் அமல்படுத்தப்படும். திட்டம் மாறும்போதும் பழைய தரவு இருக்கும். AI ஆதாரப் பட அணுகல் try-on உருவாக்கத்தை இயக்காது அல்லது credits வழங்காது.",
+    "si": "සීමා සහ විශේෂාංග ප්‍රවේශය API මගින් ක්‍රියාත්මක කරයි. සැලැස්ම වෙනස් වූ විට පවතින දත්ත රඳවාගනී. AI යොමු ප්‍රවේශයෙන් try-on ජනනය සක්‍රිය කිරීමක් හෝ credits ලබාදීමක් සිදු නොවේ."
+  },
+  "Plan changes are handled by your platform administrator. No payment or automatic upgrade is available in this module.": {
+    "en": "Plan changes are handled by your platform administrator. No payment or automatic upgrade is available in this module.",
+    "ta": "திட்ட மாற்றங்களைத் தள நிர்வாகி மேற்கொள்வார். இந்த module-ல் கட்டணம் செலுத்துதல் அல்லது தானியங்கி upgrade இல்லை.",
+    "si": "සැලසුම් වෙනස්කම් වේදිකා පරිපාලකයා විසින් සිදු කරයි. මෙම මොඩියුලයේ ගෙවීම් හෝ ස්වයංක්‍රීය උත්ශ්‍රේණි කිරීමක් නැත."
+  },
+  "This feature requires a different plan. Review Plans & usage.": {
+    "en": "This feature requires a different plan. Review Plans & usage.",
+    "ta": "இந்த வசதிக்கு வேறு திட்டம் தேவை. திட்டங்கள் மற்றும் பயன்பாட்டைப் பார்க்கவும்.",
+    "si": "මෙම විශේෂාංගයට වෙනත් සැලැස්මක් අවශ්‍යයි. සැලසුම් සහ භාවිතය බලන්න."
+  },
+  "Plan configuration is unavailable. Contact your administrator.": {
+    "en": "Plan configuration is unavailable. Contact your administrator.",
+    "ta": "திட்ட அமைப்பு கிடைக்கவில்லை. நிர்வாகியைத் தொடர்புகொள்ளவும்.",
+    "si": "සැලසුම් සැකසීම ලබාගත නොහැක. පරිපාලකයා අමතන්න."
+  },
+  "This plan has reached its branch limit.": {
+    "en": "This plan has reached its branch limit.",
+    "ta": "இந்தத் திட்டத்தின் கிளை வரம்பை அடைந்துவிட்டீர்கள்.",
+    "si": "මෙම සැලැස්මේ ශාඛා සීමාවට ළඟා වී ඇත."
+  },
+  "This plan has reached its product limit.": {
+    "en": "This plan has reached its product limit.",
+    "ta": "இந்தத் திட்டத்தின் பொருள் வரம்பை அடைந்துவிட்டீர்கள்.",
+    "si": "මෙම සැලැස්මේ නිෂ්පාදන සීමාවට ළඟා වී ඇත."
+  },
+  "This plan has reached its staff seat limit.": {
+    "en": "This plan has reached its staff seat limit.",
+    "ta": "இந்தத் திட்டத்தின் பணியாளர் இட வரம்பை அடைந்துவிட்டீர்கள்.",
+    "si": "මෙම සැලැස්මේ කාර්ය මණ්ඩල ආසන සීමාවට ළඟා වී ඇත."
+  },
+  "Inventory changes require an eligible plan. Existing counts remain readable.": {
+    "en": "Inventory changes require an eligible plan. Existing counts remain readable.",
+    "ta": "இருப்பு மாற்றங்களுக்கு தகுதியான திட்டம் தேவை. பழைய இருப்பைத் தொடர்ந்து பார்க்கலாம்.",
+    "si": "තොග වෙනස්කම් සඳහා සුදුසු සැලැස්මක් අවශ්‍යයි. පවතින ගණන් දිගටම බැලිය හැක."
+  },
+  "BUSINESS USAGE CREDITS": {
+    "en": "BUSINESS USAGE CREDITS",
+    "ta": "வணிகப் பயன்பாட்டு கிரெடிட்கள்",
+    "si": "ව්‍යාපාර භාවිත ක්‍රෙඩිට්"
+  },
+  "Credit wallet": {
+    "en": "Credit wallet",
+    "ta": "கிரெடிட் கணக்கு",
+    "si": "ක්‍රෙඩිට් පසුම්බිය"
+  },
+  "Credit balance": {
+    "en": "Credit balance",
+    "ta": "கிரெடிட் இருப்பு",
+    "si": "ක්‍රෙඩිට් ශේෂය"
+  },
+  "Refresh wallet": {
+    "en": "Refresh wallet",
+    "ta": "கணக்கைப் புதுப்பிக்கவும்",
+    "si": "පසුම්බිය යාවත්කාලීන කරන්න"
+  },
+  "Loading credit wallet…": {
+    "en": "Loading credit wallet…",
+    "ta": "கிரெடிட் கணக்கு ஏற்றப்படுகிறது…",
+    "si": "ක්‍රෙඩිට් පසුම්බිය පූරණය වෙමින්…"
+  },
+  "Available credits": {
+    "en": "Available credits",
+    "ta": "பயன்படுத்தக்கூடிய கிரெடிட்கள்",
+    "si": "භාවිත කළ හැකි ක්‍රෙඩිට්"
+  },
+  "Held credits": {
+    "en": "Held credits",
+    "ta": "ஒதுக்கப்பட்ட கிரெடிட்கள்",
+    "si": "රඳවා ඇති ක්‍රෙඩිට්"
+  },
+  "Wallet total": {
+    "en": "Wallet total",
+    "ta": "கணக்கு மொத்தம்",
+    "si": "පසුම්බියේ එකතුව"
+  },
+  "Wallet version": {
+    "en": "Wallet version",
+    "ta": "கணக்குப் பதிப்பு",
+    "si": "පසුම්බි අනුවාදය"
+  },
+  "undispatched holds": {
+    "en": "undispatched holds",
+    "ta": "தொடங்காத ஒதுக்கீடுகள்",
+    "si": "ආරම්භ නොකළ රඳවාගැනීම්"
+  },
+  "processing holds": {
+    "en": "processing holds",
+    "ta": "செயலாக்க ஒதுக்கீடுகள்",
+    "si": "සැකසෙන රඳවාගැනීම්"
+  },
+  "Credit ledger": {
+    "en": "Credit ledger",
+    "ta": "கிரெடிட் பரிவர்த்தனைப் பதிவு",
+    "si": "ක්‍රෙඩිට් ගනුදෙනු ලේඛනය"
+  },
+  "Reservations": {
+    "en": "Reservations",
+    "ta": "ஒதுக்கீடுகள்",
+    "si": "වෙන්කිරීම්"
+  },
+  "Credit wallet sections": {
+    "en": "Credit wallet sections",
+    "ta": "கிரெடிட் கணக்குப் பிரிவுகள்",
+    "si": "ක්‍රෙඩිට් පසුම්බි කොටස්"
+  },
+  "Transaction type": {
+    "en": "Transaction type",
+    "ta": "பரிவர்த்தனை வகை",
+    "si": "ගනුදෙනු වර්ගය"
+  },
+  "Reservation status": {
+    "en": "Reservation status",
+    "ta": "ஒதுக்கீட்டு நிலை",
+    "si": "වෙන්කිරීමේ තත්ත්වය"
+  },
+  "All": {
+    "en": "All",
+    "ta": "அனைத்தும்",
+    "si": "සියල්ල"
+  },
+  "Transaction": {
+    "en": "Transaction",
+    "ta": "பரிவர்த்தனை",
+    "si": "ගනුදෙනුව"
+  },
+  "Credits": {
+    "en": "Credits",
+    "ta": "கிரெடிட்கள்",
+    "si": "ක්‍රෙඩිට්"
+  },
+  "credits": {
+    "en": "credits",
+    "ta": "கிரெடிட்கள்",
+    "si": "ක්‍රෙඩිට්"
+  },
+  "Available change": {
+    "en": "Available change",
+    "ta": "பயன்பாட்டு இருப்பு மாற்றம்",
+    "si": "භාවිත කළ හැකි ශේෂයේ වෙනස"
+  },
+  "Held change": {
+    "en": "Held change",
+    "ta": "ஒதுக்கீட்டு மாற்றம்",
+    "si": "රඳවාගත් ශේෂයේ වෙනස"
+  },
+  "Balances after": {
+    "en": "Balances after",
+    "ta": "பிந்தைய இருப்புகள்",
+    "si": "පසු ශේෂයන්"
+  },
+  "Details": {
+    "en": "Details",
+    "ta": "விவரங்கள்",
+    "si": "විස්තර"
+  },
+  "Available": {
+    "en": "Available",
+    "ta": "பயன்படுத்தக்கூடியது",
+    "si": "භාවිත කළ හැකි"
+  },
+  "Held": {
+    "en": "Held",
+    "ta": "ஒதுக்கப்பட்டது",
+    "si": "රඳවා ඇත"
+  },
+  "Credit addition": {
+    "en": "Credit addition",
+    "ta": "கிரெடிட் சேர்ப்பு",
+    "si": "ක්‍රෙඩිට් එකතු කිරීම"
+  },
+  "Credit removal": {
+    "en": "Credit removal",
+    "ta": "கிரெடிட் குறைப்பு",
+    "si": "ක්‍රෙඩිට් අඩු කිරීම"
+  },
+  "Reserve credits": {
+    "en": "Reserve credits",
+    "ta": "கிரெடிட் ஒதுக்கீடு",
+    "si": "ක්‍රෙඩිට් වෙන් කිරීම"
+  },
+  "Processing started": {
+    "en": "Processing started",
+    "ta": "செயலாக்கம் தொடங்கியது",
+    "si": "සැකසීම ආරම්භ විය"
+  },
+  "Charge credits": {
+    "en": "Charge credits",
+    "ta": "கிரெடிட் செலவிடுதல்",
+    "si": "ක්‍රෙඩිට් අය කිරීම"
+  },
+  "Release credits": {
+    "en": "Release credits",
+    "ta": "கிரெடிட் ஒதுக்கீடு விடுவிப்பு",
+    "si": "ක්‍රෙඩිට් නිදහස් කිරීම"
+  },
+  "Expired hold released": {
+    "en": "Expired hold released",
+    "ta": "காலாவதியான ஒதுக்கீடு விடுவிக்கப்பட்டது",
+    "si": "කල් ඉකුත් රඳවාගැනීම නිදහස් විය"
+  },
+  "Refund credits": {
+    "en": "Refund credits",
+    "ta": "கிரெடிட் திருப்பளிப்பு",
+    "si": "ක්‍රෙඩිට් ආපසු දීම"
+  },
+  "Processing": {
+    "en": "Processing",
+    "ta": "செயலாக்கம்",
+    "si": "සැකසෙමින්"
+  },
+  "Charged": {
+    "en": "Charged",
+    "ta": "செலவிடப்பட்டது",
+    "si": "අය කර ඇත"
+  },
+  "Released": {
+    "en": "Released",
+    "ta": "விடுவிக்கப்பட்டது",
+    "si": "නිදහස් කර ඇත"
+  },
+  "Refunded": {
+    "en": "Refunded",
+    "ta": "திருப்பளிக்கப்பட்டது",
+    "si": "ආපසු දී ඇත"
+  },
+  "Awaiting expiry release": {
+    "en": "Awaiting expiry release",
+    "ta": "காலாவதி விடுவிப்புக்குக் காத்திருக்கிறது",
+    "si": "කල් ඉකුත් නිදහස් කිරීම බලාපොරොත්තුවෙන්"
+  },
+  "Unknown state": {
+    "en": "Unknown state",
+    "ta": "தெரியாத நிலை",
+    "si": "නොදන්නා තත්ත්වය"
+  },
+  "View reservation": {
+    "en": "View reservation",
+    "ta": "ஒதுக்கீட்டைப் பார்க்கவும்",
+    "si": "වෙන්කිරීම බලන්න"
+  },
+  "No credit transactions yet.": {
+    "en": "No credit transactions yet.",
+    "ta": "இன்னும் கிரெடிட் பரிவர்த்தனைகள் இல்லை.",
+    "si": "තවම ක්‍රෙඩිට් ගනුදෙනු නැත."
+  },
+  "No credit reservations yet.": {
+    "en": "No credit reservations yet.",
+    "ta": "இன்னும் கிரெடிட் ஒதுக்கீடுகள் இல்லை.",
+    "si": "තවම ක්‍රෙඩිට් වෙන්කිරීම් නැත."
+  },
+  "Loading reservation…": {
+    "en": "Loading reservation…",
+    "ta": "ஒதுக்கீடு ஏற்றப்படுகிறது…",
+    "si": "වෙන්කිරීම පූරණය වෙමින්…"
+  },
+  "Selected reservation": {
+    "en": "Selected reservation",
+    "ta": "தேர்ந்தெடுத்த ஒதுக்கீடு",
+    "si": "තෝරාගත් වෙන්කිරීම"
+  },
+  "Reservation details": {
+    "en": "Reservation details",
+    "ta": "ஒதுக்கீட்டு விவரங்கள்",
+    "si": "වෙන්කිරීමේ විස්තර"
+  },
+  "Close details": {
+    "en": "Close details",
+    "ta": "விவரங்களை மூடவும்",
+    "si": "විස්තර වසන්න"
+  },
+  "Purpose": {
+    "en": "Purpose",
+    "ta": "நோக்கம்",
+    "si": "අරමුණ"
+  },
+  "Local test": {
+    "en": "Local test",
+    "ta": "உள்ளூர் சோதனை",
+    "si": "දේශීය පරීක්ෂාව"
+  },
+  "Try-on": {
+    "en": "Try-on",
+    "ta": "அணிந்து பார்க்கும் முயற்சி",
+    "si": "ඇඳුම් අත්හදා බැලීම"
+  },
+  "Hold deadline": {
+    "en": "Hold deadline",
+    "ta": "ஒதுக்கீட்டு காலக்கெடு",
+    "si": "රඳවාගැනීමේ කාල සීමාව"
+  },
+  "Settled at": {
+    "en": "Settled at",
+    "ta": "முடிவுசெய்த நேரம்",
+    "si": "පියවූ වේලාව"
+  },
+  "Refunded at": {
+    "en": "Refunded at",
+    "ta": "திருப்பளித்த நேரம்",
+    "si": "ආපසු දුන් වේලාව"
+  },
+  "Credit balance is unavailable. Reload the wallet.": {
+    "en": "Credit balance is unavailable. Reload the wallet.",
+    "ta": "கிரெடிட் இருப்பு கிடைக்கவில்லை. கணக்கை மீண்டும் ஏற்றவும்.",
+    "si": "ක්‍රෙඩිට් ශේෂය ලබාගත නොහැක. පසුම්බිය නැවත පූරණය කරන්න."
+  },
+  "Held credits are already removed from Available. Charging consumes the hold; releasing returns it.": {
+    "en": "Held credits are already removed from Available. Charging consumes the hold; releasing returns it.",
+    "ta": "ஒதுக்கப்பட்ட கிரெடிட்கள் பயன்படுத்தக்கூடிய இருப்பிலிருந்து ஏற்கனவே குறைக்கப்பட்டுள்ளன. செலவிடும்போது ஒதுக்கீடு பயன்படுத்தப்படும்; விடுவித்தால் மீண்டும் கிடைக்கும்.",
+    "si": "රඳවා ඇති ක්‍රෙඩිට් භාවිත කළ හැකි ශේෂයෙන් දැනටමත් අඩු කර ඇත. අය කිරීමෙන් රඳවාගැනීම වැය වේ; නිදහස් කිරීමෙන් එය ආපසු ලැබේ."
+  },
+  "expired undispatched holds await cleanup. Processing holds are not automatically released.": {
+    "en": "expired undispatched holds await cleanup. Processing holds are not automatically released.",
+    "ta": "காலாவதியான தொடங்காத ஒதுக்கீடுகள் cleanup-க்குக் காத்திருக்கின்றன. செயலாக்க ஒதுக்கீடுகள் தானாக விடுவிக்கப்படாது.",
+    "si": "කල් ඉකුත් වූ ආරම්භ නොකළ රඳවාගැනීම් පිරිසිදු කිරීම බලාපොරොත්තුවෙන් ඇත. සැකසෙන රඳවාගැනීම් ස්වයංක්‍රීයව නිදහස් නොවේ."
+  },
+  "No available credits. A platform administrator can add credits through a recorded adjustment.": {
+    "en": "No available credits. A platform administrator can add credits through a recorded adjustment.",
+    "ta": "பயன்படுத்தக்கூடிய கிரெடிட்கள் இல்லை. தள நிர்வாகி பதிவுடன் கிரெடிட்களைச் சேர்க்கலாம்.",
+    "si": "භාවිත කළ හැකි ක්‍රෙඩිට් නැත. වේදිකා පරිපාලකයෙකුට වාර්තාගත වෙනස්කමකින් ක්‍රෙඩිට් එකතු කළ හැක."
+  },
+  "Your plan does not allow new processing. Existing credit history and settlement recovery remain available.": {
+    "en": "Your plan does not allow new processing. Existing credit history and settlement recovery remain available.",
+    "ta": "உங்கள் திட்டம் புதிய செயலாக்கத்தை அனுமதிக்கவில்லை. பழைய கிரெடிட் வரலாறும் முடிவுசெய்தல் வசதியும் தொடர்ந்து கிடைக்கும்.",
+    "si": "ඔබගේ සැලැස්ම නව සැකසීම් සඳහා අවසර නොදෙයි. පවතින ක්‍රෙඩිට් ඉතිහාසය සහ පියවීම් ප්‍රතිසාධනය ලබාගත හැක."
+  },
+  "Credits are internal usage units, not money. This module does not record a payment or run AI generation. Plan access and credit balance are separate.": {
+    "en": "Credits are internal usage units, not money. This module does not record a payment or run AI generation. Plan access and credit balance are separate.",
+    "ta": "கிரெடிட்கள் உள்பயன்பாட்டு அலகுகள்; பணம் அல்ல. இந்த module கட்டணம் பதிவு செய்யாது அல்லது AI உருவாக்கத்தை இயக்காது. திட்ட அணுகலும் கிரெடிட் இருப்பும் தனித்தனியானவை.",
+    "si": "ක්‍රෙඩිට් යනු අභ්‍යන්තර භාවිත ඒකක මිස මුදල් නොවේ. මෙම මොඩියුලය ගෙවීම් වාර්තා කිරීමක් හෝ AI ජනනයක් නොකරයි. සැලසුම් ප්‍රවේශය සහ ක්‍රෙඩිට් ශේෂය වෙන වෙනම වේ."
+  },
+  "Reservations and charges are managed by the trusted processing service. Shop accounts cannot grant credits or alter this ledger.": {
+    "en": "Reservations and charges are managed by the trusted processing service. Shop accounts cannot grant credits or alter this ledger.",
+    "ta": "ஒதுக்கீடுகளும் செலவிடுதலும் நம்பகமான செயலாக்கச் சேவையால் நிர்வகிக்கப்படும். கடைக் கணக்குகள் கிரெடிட் சேர்க்கவோ இந்தப் பதிவை மாற்றவோ முடியாது.",
+    "si": "වෙන්කිරීම් සහ අය කිරීම් විශ්වාසදායක සැකසුම් සේවාව මගින් පාලනය වේ. වෙළෙඳසැල් ගිණුම්වලට ක්‍රෙඩිට් ලබාදීමට හෝ මෙම ලේඛනය වෙනස් කිරීමට නොහැක."
+  },
+  "Credit wallet is inconsistent. Contact your administrator.": {
+    "en": "Credit wallet is inconsistent. Contact your administrator.",
+    "ta": "கிரெடிட் கணக்கில் முரண்பாடு உள்ளது. நிர்வாகியைத் தொடர்புகொள்ளவும்.",
+    "si": "ක්‍රෙඩිට් පසුම්බිය නොගැළපේ. පරිපාලකයා අමතන්න."
+  },
+  "Credit balance would exceed its allowed range.": {
+    "en": "Credit balance would exceed its allowed range.",
+    "ta": "கிரெடிட் இருப்பு அனுமதிக்கப்பட்ட வரம்பை மீறும்.",
+    "si": "ක්‍රෙඩිට් ශේෂය අවසර ඇති සීමාව ඉක්මවනු ඇත."
+  },
+  "This credit request ID was already used with different values.": {
+    "en": "This credit request ID was already used with different values.",
+    "ta": "இந்த கிரெடிட் கோரிக்கை ID வேறு மதிப்புகளுடன் ஏற்கனவே பயன்படுத்தப்பட்டது.",
+    "si": "මෙම ක්‍රෙඩිට් ඉල්ලීම් ID දැනටමත් වෙනත් අගයන් සමඟ භාවිත කර ඇත."
+  },
+  "This credit reference is already recorded. Reuse the original request ID for an exact retry.": {
+    "en": "This credit reference is already recorded. Reuse the original request ID for an exact retry.",
+    "ta": "இந்த கிரெடிட் குறிப்பு ஏற்கனவே பதிவாகியுள்ளது. அதே கோரிக்கையை மீண்டும் முயற்சிக்க அசல் request ID-ஐ பயன்படுத்தவும்.",
+    "si": "මෙම ක්‍රෙඩිට් යොමුව දැනටමත් වාර්තා වී ඇත. එම ඉල්ලීම නැවත උත්සාහ කිරීමට මුල් request ID භාවිත කරන්න."
+  },
+  "Credit wallet changed. Read the current version before adjusting.": {
+    "en": "Credit wallet changed. Read the current version before adjusting.",
+    "ta": "கிரெடிட் கணக்கு மாறியுள்ளது. மாற்றுமுன் தற்போதைய பதிப்பைப் பார்க்கவும்.",
+    "si": "ක්‍රෙඩිට් පසුම්බිය වෙනස් වී ඇත. සකස් කිරීමට පෙර වත්මන් අනුවාදය බලන්න."
+  },
+  "Only available credits can be revoked.": {
+    "en": "Only available credits can be revoked.",
+    "ta": "பயன்படுத்தக்கூடிய கிரெடிட்களை மட்டுமே குறைக்கலாம்.",
+    "si": "භාවිත කළ හැකි ක්‍රෙඩිට් පමණක් අඩු කළ හැක."
+  },
+  "This processing key was already reserved with different values.": {
+    "en": "This processing key was already reserved with different values.",
+    "ta": "இந்த செயலாக்கக் குறியீடு வேறு மதிப்புகளுடன் ஏற்கனவே ஒதுக்கப்பட்டுள்ளது.",
+    "si": "මෙම සැකසුම් යතුර දැනටමත් වෙනත් අගයන් සමඟ වෙන් කර ඇත."
+  },
+  "Insufficient available credits.": {
+    "en": "Insufficient available credits.",
+    "ta": "பயன்படுத்தக்கூடிய கிரெடிட்கள் போதவில்லை.",
+    "si": "භාවිත කළ හැකි ක්‍රෙඩිට් ප්‍රමාණවත් නැත."
+  },
+  "This credit reservation cannot make that transition.": {
+    "en": "This credit reservation cannot make that transition.",
+    "ta": "இந்த கிரெடிட் ஒதுக்கீட்டிற்கு அந்த நிலை மாற்றம் அனுமதிக்கப்படவில்லை.",
+    "si": "මෙම ක්‍රෙඩිට් වෙන්කිරීමට එම තත්ත්ව වෙනස කළ නොහැක."
+  },
+  "This undispatched credit reservation has expired.": {
+    "en": "This undispatched credit reservation has expired.",
+    "ta": "தொடங்காத இந்த கிரெடிட் ஒதுக்கீடு காலாவதியானது.",
+    "si": "මෙම ආරම්භ නොකළ ක්‍රෙඩිට් වෙන්කිරීම කල් ඉකුත් වී ඇත."
+  },
+  "This credit reservation has not expired.": {
+    "en": "This credit reservation has not expired.",
+    "ta": "இந்த கிரெடிட் ஒதுக்கீடு இன்னும் காலாவதியாகவில்லை.",
+    "si": "මෙම ක්‍රෙඩිට් වෙන්කිරීම තවම කල් ඉකුත් වී නැත."
+  },
+  "Private photos & consent": {
+    "en": "Private photos & consent",
+    "ta": "தனிப்பட்ட புகைப்படங்கள் & ஒப்புதல்",
+    "si": "පෞද්ගලික ඡායාරූප සහ කැමැත්ත"
+  },
+  "PRIVATE CUSTOMER PHOTOS": {
+    "en": "PRIVATE CUSTOMER PHOTOS",
+    "ta": "தனிப்பட்ட வாடிக்கையாளர் புகைப்படங்கள்",
+    "si": "පෞද්ගලික පාරිභෝගික ඡායාරූප"
+  },
+  "Customer consent": {
+    "en": "Customer consent",
+    "ta": "வாடிக்கையாளர் ஒப்புதல்",
+    "si": "පාරිභෝගික කැමැත්ත"
+  },
+  "Staff attestation: show or read this notice to the customer before recording consent.": {
+    "en": "Staff attestation: show or read this notice to the customer before recording consent.",
+    "ta": "ஊழியர் உறுதிப்படுத்தல்: ஒப்புதலைப் பதிவு செய்யுமுன் இந்த அறிவிப்பை வாடிக்கையாளருக்குக் காட்டவும் அல்லது வாசிக்கவும்.",
+    "si": "සේවක තහවුරු කිරීම: කැමැත්ත සටහන් කිරීමට පෙර මෙම දැන්වීම පාරිභෝගිකයාට පෙන්වන්න හෝ කියවන්න."
+  },
+  "The customer confirms they are 18 or older.": {
+    "en": "The customer confirms they are 18 or older.",
+    "ta": "வாடிக்கையாளர் தமக்கு 18 வயது அல்லது அதற்கு மேல் என்பதை உறுதிப்படுத்துகிறார்.",
+    "si": "තම වයස අවුරුදු 18 හෝ ඊට වැඩි බව පාරිභෝගිකයා තහවුරු කරයි."
+  },
+  "The customer has read or heard this notice and agrees.": {
+    "en": "The customer has read or heard this notice and agrees.",
+    "ta": "வாடிக்கையாளர் இந்த அறிவிப்பைப் படித்து அல்லது கேட்டு ஒப்புக்கொள்கிறார்.",
+    "si": "පාරිභෝගිකයා මෙම දැන්වීම කියවා හෝ අසා එයට එකඟ වෙයි."
+  },
+  "I am recording the customer’s actual response, with the customer present.": {
+    "en": "I am recording the customer’s actual response, with the customer present.",
+    "ta": "வாடிக்கையாளர் முன்னிலையில் அவரது உண்மையான பதிலைப் பதிவு செய்கிறேன்.",
+    "si": "පාරිභෝගිකයා ඉදිරියේ ඔහුගේ සැබෑ ප්‍රතිචාරය මම සටහන් කරමි."
+  },
+  "Notice version": {
+    "en": "Notice version",
+    "ta": "அறிவிப்பு பதிப்பு",
+    "si": "දැන්වීම් අනුවාදය"
+  },
+  "Photo session": {
+    "en": "Photo session",
+    "ta": "புகைப்பட அமர்வு",
+    "si": "ඡායාරූප සැසිය"
+  },
+  "Photo recorded": {
+    "en": "Photo recorded",
+    "ta": "புகைப்படம் பதிவானது",
+    "si": "ඡායාරූපය සටහන් විය"
+  },
+  "Awaiting photo": {
+    "en": "Awaiting photo",
+    "ta": "புகைப்படத்திற்காகக் காத்திருக்கிறது",
+    "si": "ඡායාරූපය බලාපොරොත්තුවෙන්"
+  },
+  "Access blocked. Physical deletion is pending retry.": {
+    "en": "Access blocked. Physical deletion is pending retry.",
+    "ta": "அணுகல் தடுக்கப்பட்டது. கோப்பை நீக்க மீண்டும் முயற்சிக்க வேண்டும்.",
+    "si": "ප්‍රවේශය අවහිරයි. ගොනුව මැකීම නැවත උත්සාහ කිරීමට නියමිතය."
+  },
+  "Open photo record": {
+    "en": "Open photo record",
+    "ta": "புகைப்படப் பதிவைத் திறக்கவும்",
+    "si": "ඡායාරූප වාර්තාව විවෘත කරන්න"
+  },
+  "Consent withdrawn": {
+    "en": "Consent withdrawn",
+    "ta": "ஒப்புதல் திரும்பப் பெறப்பட்டது",
+    "si": "කැමැත්ත ඉවත් කරන ලදී"
+  },
+  "Photo deleted": {
+    "en": "Photo deleted",
+    "ta": "புகைப்படம் நீக்கப்பட்டது",
+    "si": "ඡායාරූපය මකා දමන ලදී"
+  },
+  "Photo expired": {
+    "en": "Photo expired",
+    "ta": "புகைப்படம் காலாவதியானது",
+    "si": "ඡායාරූපය කල් ඉකුත් විය"
+  },
+  "Photos expire after 24 hours. Staff see their own records; owners and admins manage all records in accessible branches.": {
+    "en": "Photos expire after 24 hours. Staff see their own records; owners and admins manage all records in accessible branches.",
+    "ta": "புகைப்படங்கள் 24 மணிநேரத்தில் காலாவதியாகும். ஊழியர்கள் தங்கள் பதிவுகளை மட்டும் பார்க்கலாம்; உரிமையாளர் மற்றும் நிர்வாகிகள் அணுகக்கூடிய கிளைகளின் அனைத்துப் பதிவுகளையும் நிர்வகிக்கலாம்.",
+    "si": "ඡායාරූප පැය 24කට පසු කල් ඉකුත් වේ. සේවකයන්ට තම වාර්තා පමණක් පෙනේ; හිමිකරුවන් සහ පරිපාලකයන් ප්‍රවේශ විය හැකි ශාඛාවල සියලු වාර්තා කළමනාකරණය කරයි."
+  },
+  "This module stores private photos only. AI processing and customer download links are not enabled here.": {
+    "en": "This module stores private photos only. AI processing and customer download links are not enabled here.",
+    "ta": "இந்தப் பகுதியில் தனிப்பட்ட புகைப்படங்கள் மட்டும் சேமிக்கப்படும். AI செயலாக்கமும் வாடிக்கையாளர் பதிவிறக்க இணைப்புகளும் இங்கு இயக்கப்படவில்லை.",
+    "si": "මෙම කොටස පෞද්ගලික ඡායාරූප පමණක් ගබඩා කරයි. AI සැකසීම සහ පාරිභෝගික බාගත කිරීමේ සබැඳි මෙහි සක්‍රීය නැත."
+  },
+  "Records": {
+    "en": "Records",
+    "ta": "பதிவுகள்",
+    "si": "වාර්තා"
+  },
+  "All records": {
+    "en": "All records",
+    "ta": "அனைத்துப் பதிவுகள்",
+    "si": "සියලු වාර්තා"
+  },
+  "+ Record consent": {
+    "en": "+ Record consent",
+    "ta": "+ ஒப்புதலைப் பதிவு செய்யவும்",
+    "si": "+ කැමැත්ත සටහන් කරන්න"
+  },
+  "Record consent before uploading": {
+    "en": "Record consent before uploading",
+    "ta": "பதிவேற்றுமுன் ஒப்புதலைப் பதிவு செய்யவும்",
+    "si": "උඩුගත කිරීමට පෙර කැමැත්ත සටහන් කරන්න"
+  },
+  "Customer notice language": {
+    "en": "Customer notice language",
+    "ta": "வாடிக்கையாளர் அறிவிப்பு மொழி",
+    "si": "පාරිභෝගික දැන්වීමේ භාෂාව"
+  },
+  "Loading consent notice…": {
+    "en": "Loading consent notice…",
+    "ta": "ஒப்புதல் அறிவிப்பு ஏற்றப்படுகிறது…",
+    "si": "කැමැත්ත දැන්වීම පූරණය වෙමින්…"
+  },
+  "Record consent": {
+    "en": "Record consent",
+    "ta": "ஒப்புதலைப் பதிவு செய்யவும்",
+    "si": "කැමැත්ත සටහන් කරන්න"
+  },
+  "Loading photo records…": {
+    "en": "Loading photo records…",
+    "ta": "புகைப்படப் பதிவுகள் ஏற்றப்படுகின்றன…",
+    "si": "ඡායාරූප වාර්තා පූරණය වෙමින්…"
+  },
+  "Loading private photos…": {
+    "en": "Loading private photos…",
+    "ta": "தனிப்பட்ட புகைப்படங்கள் ஏற்றப்படுகின்றன…",
+    "si": "පෞද්ගලික ඡායාරූප පූරණය වෙමින්…"
+  },
+  "No photo records match these filters.": {
+    "en": "No photo records match these filters.",
+    "ta": "இந்த வடிகட்டிகளுக்குப் பொருந்தும் புகைப்படப் பதிவுகள் இல்லை.",
+    "si": "මෙම පෙරහන්වලට ගැළපෙන ඡායාරූප වාර්තා නොමැත."
+  },
+  "Close record": {
+    "en": "Close record",
+    "ta": "பதிவை மூடவும்",
+    "si": "වාර්තාව වසන්න"
+  },
+  "Recorded consent notice": {
+    "en": "Recorded consent notice",
+    "ta": "பதிவு செய்யப்பட்ட ஒப்புதல் அறிவிப்பு",
+    "si": "සටහන් කළ කැමැත්ත දැන්වීම"
+  },
+  "Recorded at": {
+    "en": "Recorded at",
+    "ta": "பதிவு செய்த நேரம்",
+    "si": "සටහන් කළ වේලාව"
+  },
+  "Consent method: staff attestation, not a customer digital signature.": {
+    "en": "Consent method: staff attestation, not a customer digital signature.",
+    "ta": "ஒப்புதல் முறை: ஊழியரின் உறுதிப்படுத்தல்; வாடிக்கையாளரின் டிஜிட்டல் கையொப்பம் அல்ல.",
+    "si": "කැමැත්ත ක්‍රමය: සේවක තහවුරු කිරීමකි; පාරිභෝගික ඩිජිටල් අත්සනක් නොවේ."
+  },
+  "Hide photo": {
+    "en": "Hide photo",
+    "ta": "புகைப்படத்தை மறைக்கவும்",
+    "si": "ඡායාරූපය සඟවන්න"
+  },
+  "View private photo": {
+    "en": "View private photo",
+    "ta": "தனிப்பட்ட புகைப்படத்தைப் பார்க்கவும்",
+    "si": "පෞද්ගලික ඡායාරූපය බලන්න"
+  },
+  "Private customer photo": {
+    "en": "Private customer photo",
+    "ta": "தனிப்பட்ட வாடிக்கையாளர் புகைப்படம்",
+    "si": "පෞද්ගලික පාරිභෝගික ඡායාරූපය"
+  },
+  "Customer photo": {
+    "en": "Customer photo",
+    "ta": "வாடிக்கையாளர் புகைப்படம்",
+    "si": "පාරිභෝගික ඡායාරූපය"
+  },
+  "JPG, PNG or WebP, up to 5 MB. Minimum 256 pixels per side; maximum 4096 pixels and 8 megapixels.": {
+    "en": "JPG, PNG or WebP, up to 5 MB. Minimum 256 pixels per side; maximum 4096 pixels and 8 megapixels.",
+    "ta": "JPG, PNG அல்லது WebP; அதிகபட்சம் 5 MB. ஒவ்வொரு பக்கமும் குறைந்தது 256 pixels; அதிகபட்சம் 4096 pixels மற்றும் 8 megapixels.",
+    "si": "JPG, PNG හෝ WebP; උපරිම 5 MB. පැත්තකට අවම පික්සල් 256; උපරිම පික්සල් 4096 සහ මෙගාපික්සල් 8."
+  },
+  "Selected photo preview": {
+    "en": "Selected photo preview",
+    "ta": "தேர்ந்தெடுத்த புகைப்பட முன்னோட்டம்",
+    "si": "තෝරාගත් ඡායාරූප පෙරදසුන"
+  },
+  "Upload private photo": {
+    "en": "Upload private photo",
+    "ta": "தனிப்பட்ட புகைப்படத்தைப் பதிவேற்றவும்",
+    "si": "පෞද්ගලික ඡායාරූපය උඩුගත කරන්න"
+  },
+  "Withdraw consent & delete": {
+    "en": "Withdraw consent & delete",
+    "ta": "ஒப்புதலைத் திரும்பப் பெற்று நீக்கவும்",
+    "si": "කැමැත්ත ඉවත් කර මකන්න"
+  },
+  "Delete photo": {
+    "en": "Delete photo",
+    "ta": "புகைப்படத்தை நீக்கவும்",
+    "si": "ඡායාරූපය මකන්න"
+  },
+  "Confirm photo removal": {
+    "en": "Confirm photo removal",
+    "ta": "புகைப்பட நீக்கத்தை உறுதிப்படுத்தவும்",
+    "si": "ඡායාරූපය මැකීම තහවුරු කරන්න"
+  },
+  "This blocks photo access immediately and requests permanent deletion. A new photo requires new consent.": {
+    "en": "This blocks photo access immediately and requests permanent deletion. A new photo requires new consent.",
+    "ta": "இது உடனே புகைப்பட அணுகலைத் தடுத்து நிரந்தர நீக்கத்தைக் கோரும். புதிய புகைப்படத்திற்குப் புதிய ஒப்புதல் தேவை.",
+    "si": "මෙය වහාම ඡායාරූප ප්‍රවේශය අවහිර කර ස්ථිර මැකීම ඉල්ලයි. නව ඡායාරූපයකට නව කැමැත්තක් අවශ්‍යය."
+  },
+  "Confirm removal": {
+    "en": "Confirm removal",
+    "ta": "நீக்கத்தை உறுதிப்படுத்தவும்",
+    "si": "මැකීම තහවුරු කරන්න"
+  },
+  "Stored photo bytes removed.": {
+    "en": "Stored photo bytes removed.",
+    "ta": "சேமித்த புகைப்படக் கோப்பு நீக்கப்பட்டது.",
+    "si": "ගබඩා කළ ඡායාරූප ගොනුව මකා දමන ලදී."
+  },
+  "Consent recorded. You may now upload one photo.": {
+    "en": "Consent recorded. You may now upload one photo.",
+    "ta": "ஒப்புதல் பதிவானது. இப்போது ஒரு புகைப்படத்தைப் பதிவேற்றலாம்.",
+    "si": "කැමැත්ත සටහන් විය. දැන් එක් ඡායාරූපයක් උඩුගත කළ හැක."
+  },
+  "Private photo saved.": {
+    "en": "Private photo saved.",
+    "ta": "தனிப்பட்ட புகைப்படம் சேமிக்கப்பட்டது.",
+    "si": "පෞද්ගලික ඡායාරූපය සුරකින ලදී."
+  },
+  "Photo access blocked. Cleanup status is shown below.": {
+    "en": "Photo access blocked. Cleanup status is shown below.",
+    "ta": "புகைப்பட அணுகல் தடுக்கப்பட்டது. நீக்க நிலை கீழே காட்டப்பட்டுள்ளது.",
+    "si": "ඡායාරූප ප්‍රවේශය අවහිරයි. මැකීමේ තත්ත්වය පහත දැක්වේ."
+  },
+  "Choose a photo.": {
+    "en": "Choose a photo.",
+    "ta": "ஒரு புகைப்படத்தைத் தேர்ந்தெடுக்கவும்.",
+    "si": "ඡායාරූපයක් තෝරන්න."
+  },
+  "Choose a JPG, PNG or WebP photo.": {
+    "en": "Choose a JPG, PNG or WebP photo.",
+    "ta": "JPG, PNG அல்லது WebP புகைப்படத்தைத் தேர்ந்தெடுக்கவும்.",
+    "si": "JPG, PNG හෝ WebP ඡායාරූපයක් තෝරන්න."
+  },
+  "Photo must be between 1 byte and 5 MB.": {
+    "en": "Photo must be between 1 byte and 5 MB.",
+    "ta": "புகைப்படம் 1 byte முதல் 5 MB வரை இருக்க வேண்டும்.",
+    "si": "ඡායාරූපය බයිට් 1 සහ 5 MB අතර විය යුතුය."
+  },
+  "Photo unavailable. Reload the record.": {
+    "en": "Photo unavailable. Reload the record.",
+    "ta": "புகைப்படம் கிடைக்கவில்லை. பதிவை மீண்டும் ஏற்றவும்.",
+    "si": "ඡායාරූපය ලබාගත නොහැක. වාර්තාව නැවත පූරණය කරන්න."
+  },
+  "Private photo consent is unavailable.": {
+    "en": "Private photo consent is unavailable.",
+    "ta": "தனிப்பட்ட புகைப்பட ஒப்புதல் தற்போது கிடைக்கவில்லை.",
+    "si": "පෞද්ගලික ඡායාරූප කැමැත්ත දැනට ලබාගත නොහැක."
+  },
+  "Private photos require an active branch.": {
+    "en": "Private photos require an active branch.",
+    "ta": "தனிப்பட்ட புகைப்படங்களுக்கு செயலில் உள்ள கிளை தேவை.",
+    "si": "පෞද්ගලික ඡායාරූප සඳහා සක්‍රීය ශාඛාවක් අවශ්‍යය."
+  },
+  "Private photo record changed. Reload before continuing.": {
+    "en": "Private photo record changed. Reload before continuing.",
+    "ta": "தனிப்பட்ட புகைப்படப் பதிவு மாறியுள்ளது. தொடருமுன் மீண்டும் ஏற்றவும்.",
+    "si": "පෞද්ගලික ඡායාරූප වාර්තාව වෙනස් විය. ඉදිරියට යාමට පෙර නැවත පූරණය කරන්න."
+  },
+  "This private photo request ID was used with different values.": {
+    "en": "This private photo request ID was used with different values.",
+    "ta": "இந்த புகைப்படக் கோரிக்கை ID வேறு மதிப்புகளுடன் பயன்படுத்தப்பட்டது.",
+    "si": "මෙම ඡායාරූප ඉල්ලීම් ID වෙනත් අගයන් සමඟ භාවිත කර ඇත."
+  },
+  "Consent notice changed. Review it again.": {
+    "en": "Consent notice changed. Review it again.",
+    "ta": "ஒப்புதல் அறிவிப்பு மாறியுள்ளது. மீண்டும் பரிசீலிக்கவும்.",
+    "si": "කැමැත්ත දැන්වීම වෙනස් විය. නැවත සමාලෝචනය කරන්න."
+  },
+  "This business has reached its active private photo limit.": {
+    "en": "This business has reached its active private photo limit.",
+    "ta": "இந்த வணிகம் செயலில் உள்ள தனிப்பட்ட புகைப்பட வரம்பை அடைந்துள்ளது.",
+    "si": "මෙම ව්‍යාපාරය සක්‍රීය පෞද්ගලික ඡායාරූප සීමාවට ළඟා වී ඇත."
+  },
+  "Private photo consent is no longer active.": {
+    "en": "Private photo consent is no longer active.",
+    "ta": "தனிப்பட்ட புகைப்பட ஒப்புதல் இனி செயலில் இல்லை.",
+    "si": "පෞද්ගලික ඡායාරූප කැමැත්ත තවදුරටත් සක්‍රීය නැත."
+  },
+  "This consent already has a photo. Delete it and record new consent for another photo.": {
+    "en": "This consent already has a photo. Delete it and record new consent for another photo.",
+    "ta": "இந்த ஒப்புதலில் ஏற்கனவே புகைப்படம் உள்ளது. மற்றொரு புகைப்படத்திற்கு இதை நீக்கிப் புதிய ஒப்புதலைப் பதிவு செய்யவும்.",
+    "si": "මෙම කැමැත්තට දැනටමත් ඡායාරූපයක් ඇත. වෙනත් ඡායාරූපයක් සඳහා එය මකා නව කැමැත්තක් සටහන් කරන්න."
+  },
+  "Record consent and manage own private photos in accessible branches": {
+    "en": "Record consent and manage own private photos in accessible branches",
+    "ta": "அணுகக்கூடிய கிளைகளில் ஒப்புதலைப் பதிவு செய்து சொந்த புகைப்படப் பதிவுகளை நிர்வகித்தல்",
+    "si": "ප්‍රවේශ විය හැකි ශාඛාවල කැමැත්ත සටහන් කර තම පෞද්ගලික ඡායාරූප කළමනාකරණය කිරීම"
+  },
+  "Manage private photos from all recorders in accessible branches": {
+    "en": "Manage private photos from all recorders in accessible branches",
+    "ta": "அணுகக்கூடிய கிளைகளில் அனைத்து ஊழியர்களின் புகைப்படப் பதிவுகளையும் நிர்வகித்தல்",
+    "si": "ප්‍රවේශ විය හැකි ශාඛාවල සියලු සේවකයන්ගේ පෞද්ගලික ඡායාරූප කළමනාකරණය කිරීම"
+  }
+}

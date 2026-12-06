@@ -1,0 +1,13 @@
+<?php
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\{DB,Schema};
+return new class extends Migration {
+ public function up(): void {
+  Schema::create('credit_wallets',function(Blueprint $t){$t->uuid('business_id')->primary();$t->foreign('business_id')->references('id')->on('businesses')->restrictOnDelete();$t->unsignedBigInteger('available')->default(0);$t->unsignedBigInteger('reserved')->default(0);$t->unsignedInteger('version')->default(0);$t->timestamps();});
+  Schema::create('credit_reservations',function(Blueprint $t){$t->uuid('id')->primary();$t->uuid('business_id');$t->foreign('business_id')->references('business_id')->on('credit_wallets')->restrictOnDelete();$t->uuid('operation_key');$t->string('purpose',24);$t->unsignedInteger('credits');$t->string('status',16);$t->timestamp('expires_at');$t->timestamp('started_at')->nullable();$t->timestamp('settled_at')->nullable();$t->timestamp('refunded_at')->nullable();$t->timestamps();$t->unique(['business_id','id'],'credit_reservation_scope');$t->unique(['business_id','operation_key'],'credit_operation_once');$t->index(['status','expires_at'],'credit_expiry_scan');});
+  Schema::create('credit_ledger',function(Blueprint $t){$t->uuid('id')->primary();$t->uuid('business_id');$t->foreign('business_id')->references('business_id')->on('credit_wallets')->restrictOnDelete();$t->uuid('reservation_id')->nullable();$t->foreign(['business_id','reservation_id'],'credit_ledger_reservation_scope')->references(['business_id','id'])->on('credit_reservations')->restrictOnDelete();$t->string('kind',16);$t->unsignedInteger('credits');$t->bigInteger('available_delta');$t->bigInteger('reserved_delta');$t->unsignedBigInteger('available_after');$t->unsignedBigInteger('reserved_after');$t->unsignedInteger('wallet_version');$t->uuid('request_id')->nullable();$t->char('request_hash',64)->nullable();$t->string('reference',120)->nullable();$t->string('operator',100);$t->string('reason',500);$t->timestamp('created_at');$t->unique(['business_id','wallet_version'],'credit_ledger_sequence');$t->unique(['business_id','request_id'],'credit_adjustment_once');$t->unique(['business_id','reference'],'credit_reference_once');$t->unique(['business_id','reservation_id','kind'],'credit_reservation_action_once');});
+  DB::table('businesses')->orderBy('id')->chunk(100,function($rows){foreach($rows as $row)DB::table('credit_wallets')->insert(['business_id'=>$row->id,'available'=>0,'reserved'=>0,'version'=>0,'created_at'=>now(),'updated_at'=>now()]);});
+ }
+ public function down(): void {Schema::dropIfExists('credit_ledger');Schema::dropIfExists('credit_reservations');Schema::dropIfExists('credit_wallets');}
+};

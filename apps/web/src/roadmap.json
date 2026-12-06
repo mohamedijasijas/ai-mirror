@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "name": "Requirements & scope",
+    "phase": "Foundation",
+    "status": "Draft ready"
+  },
+  {
+    "id": 2,
+    "name": "AI try-on validation",
+    "phase": "Foundation",
+    "status": "In progress"
+  },
+  {
+    "id": 3,
+    "name": "Project setup",
+    "phase": "Foundation",
+    "status": "In progress"
+  },
+  {
+    "id": 4,
+    "name": "UI design system",
+    "phase": "Foundation",
+    "status": "In progress"
+  },
+  {
+    "id": 5,
+    "name": "Authentication & account",
+    "phase": "Foundation",
+    "status": "Implemented"
+  },
+  {
+    "id": 6,
+    "name": "Business workspaces & tenant isolation",
+    "phase": "Foundation",
+    "status": "Implemented"
+  },
+  {
+    "id": 7,
+    "name": "Roles & permissions",
+    "phase": "Foundation",
+    "status": "Implemented"
+  },
+  {
+    "id": 8,
+    "name": "Shop onboarding & branding",
+    "phase": "Foundation",
+    "status": "Implemented"
+  },
+  {
+    "id": 9,
+    "name": "Branches management",
+    "phase": "Foundation",
+    "status": "Implemented"
+  },
+  {
+    "id": 10,
+    "name": "Staff management",
+    "phase": "Foundation",
+    "status": "Implemented"
+  },
+  {
+    "id": 11,
+    "name": "Tamil / Sinhala / English",
+    "phase": "Foundation",
+    "status": "Implemented"
+  },
+  {
+    "id": 12,
+    "name": "Categories & product catalogue",
+    "phase": "Catalogue & AI",
+    "status": "Implemented"
+  },
+  {
+    "id": 13,
+    "name": "Product images & AI references",
+    "phase": "Catalogue & AI",
+    "status": "Implemented"
+  },
+  {
+    "id": 14,
+    "name": "Bulk import & export",
+    "phase": "Catalogue & AI",
+    "status": "Implemented"
+  },
+  {
+    "id": 15,
+    "name": "Branch inventory",
+    "phase": "Catalogue & AI",
+    "status": "Implemented"
+  },
+  {
+    "id": 16,
+    "name": "Plans & entitlements",
+    "phase": "Catalogue & AI",
+    "status": "Implemented"
+  },
+  {
+    "id": 17,
+    "name": "Credit wallet & ledger",
+    "phase": "Catalogue & AI",
+    "status": "Implemented"
+  },
+  {
+    "id": 18,
+    "name": "Private media & consent",
+    "phase": "Catalogue & AI",
+    "status": "Implemented"
+  },
+  {
+    "id": 19,
+    "name": "AI processing engine",
+    "phase": "Catalogue & AI",
+    "status": "Planned"
+  },
+  {
+    "id": 20,
+    "name": "Customer sessions",
+    "phase": "Catalogue & AI",
+    "status": "Planned"
+  },
+  {
+    "id": 21,
+    "name": "Camera & photo upload",
+    "phase": "Catalogue & AI",
+    "status": "Planned"
+  },
+  {
+    "id": 22,
+    "name": "Product selection & barcode scan",
+    "phase": "Catalogue & AI",
+    "status": "Planned"
+  },
+  {
+    "id": 23,
+    "name": "Try-on generation UI",
+    "phase": "Catalogue & AI",
+    "status": "Planned"
+  },
+  {
+    "id": 24,
+    "name": "Comparison & favourites",
+    "phase": "Customer experience",
+    "status": "Planned"
+  },
+  {
+    "id": 25,
+    "name": "Recommendations",
+    "phase": "Customer experience",
+    "status": "Planned"
+  },
+  {
+    "id": 26,
+    "name": "QR results & downloads",
+    "phase": "Customer experience",
+    "status": "Planned"
+  },
+  {
+    "id": 27,
+    "name": "Customer sharing & deletion",
+    "phase": "Customer experience",
+    "status": "Planned"
+  },
+  {
+    "id": 28,
+    "name": "Staff workspace",
+    "phase": "Customer experience",
+    "status": "Planned"
+  },
+  {
+    "id": 29,
+    "name": "Device management",
+    "phase": "Customer experience",
+    "status": "Planned"
+  },
+  {
+    "id": 30,
+    "name": "Mirror kiosk interface",
+    "phase": "Customer experience",
+    "status": "Planned"
+  },
+  {
+    "id": 31,
+    "name": "Customer mobile experience",
+    "phase": "Customer experience",
+    "status": "Planned"
+  },
+  {
+    "id": 32,
+    "name": "Reservations & stock holds",
+    "phase": "Customer experience",
+    "status": "Planned"
+  },
+  {
+    "id": 33,
+    "name": "Manual purchase confirmation",
+    "phase": "Customer experience",
+    "status": "Planned"
+  },
+  {
+    "id": 34,
+    "name": "Payments & subscriptions",
+    "phase": "Commercial & launch",
+    "status": "Planned"
+  },
+  {
+    "id": 35,
+    "name": "Credit packs & invoices",
+    "phase": "Commercial & launch",
+    "status": "Planned"
+  },
+  {
+    "id": 36,
+    "name": "Notifications",
+    "phase": "Commercial & launch",
+    "status": "Planned"
+  },
+  {
+    "id": 37,
+    "name": "Shop analytics",
+    "phase": "Commercial & launch",
+    "status": "Planned"
+  },
+  {
+    "id": 38,
+    "name": "Super Admin dashboard",
+    "phase": "Commercial & launch",
+    "status": "Planned"
+  },
+  {
+    "id": 39,
+    "name": "Support & service requests",
+    "phase": "Commercial & launch",
+    "status": "Planned"
+  },
+  {
+    "id": 40,
+    "name": "Platform website",
+    "phase": "Commercial & launch",
+    "status": "Planned"
+  },
+  {
+    "id": 41,
+    "name": "Security & operations",
+    "phase": "Commercial & launch",
+    "status": "Planned"
+  },
+  {
+    "id": 42,
+    "name": "End-to-end validation",
+    "phase": "Commercial & launch",
+    "status": "Planned"
+  },
+  {
+    "id": 43,
+    "name": "Pilot shop deployment",
+    "phase": "Commercial & launch",
+    "status": "Planned"
+  },
+  {
+    "id": 44,
+    "name": "Production launch",
+    "phase": "Commercial & launch",
+    "status": "Planned"
+  },
+  {
+    "id": 45,
+    "name": "Launch follow-up & improvements",
+    "phase": "Commercial & launch",
+    "status": "Planned"
+  }
+]

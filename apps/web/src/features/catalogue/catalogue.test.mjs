@@ -1,0 +1,8 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {emptyProduct,emptyVariant,variantPayload,priceRange,garmentTypes,garmentNames,audiences,audienceNames} from './catalogue.mjs';
+import {catalog} from '../../i18n/core.mjs';
+test('new product stays draft and independent forms do not share values',()=>{const a=emptyProduct(),b=emptyProduct();a.name='Changed';assert.equal(b.name,'');assert.equal(b.status,'draft');const v=emptyVariant();v.price='3';assert.equal(emptyVariant().price,'');});
+test('variant payload preserves barcode zeros and decimal strings, and excludes injected fields',()=>{const data=variantPayload({...emptyVariant(),sku:' dress-m ',barcode:'00123',price:'2500.50',business_id:'forged',id:'forged',size:'M'},7);assert.deepEqual(data,{sku:'DRESS-M',barcode:'00123',price:'2500.50',size:'M',colour:null,status:'active',version:7});});
+test('blank barcode is null so several variants can omit it',()=>{assert.equal(variantPayload({...emptyVariant(),barcode:' '},1).barcode,null);});
+test('price range handles unavailable, zero, equal and different values',()=>{assert.equal(priceRange({price_min:null},'LKR'),null);const zero=priceRange({price_min:'0.00',price_max:'0.00'},'LKR');assert.ok(zero.includes('0.00'));assert.ok(!zero.includes(' – '));assert.ok(priceRange({price_min:'100.00',price_max:'200.00'},'LKR').includes(' – '));});
+test('garment and audience labels are translated without changing stored machine codes',()=>{for(const value of garmentTypes)for(const locale of ['en','ta','si'])assert.ok(catalog[garmentNames[value]][locale]);for(const value of audiences)for(const locale of ['en','ta','si'])assert.ok(catalog[audienceNames[value]][locale]);assert.ok(garmentTypes.includes('saree'));});

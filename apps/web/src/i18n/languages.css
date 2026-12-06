@@ -1,0 +1,34 @@
+@font-face{font-family:"Noto Sans Tamil";src:url('./fonts/notosanstamil.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap;}
+@font-face{font-family:"Noto Sans Sinhala";src:url('./fonts/notosanssinhala.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap;}
+/* Bundled SIL OFL fonts: no external font service is needed at runtime. */
+html:lang(ta){--locale-font:"Noto Sans Tamil","Nirmala UI","Latha",sans-serif;}
+html:lang(si){--locale-font:"Noto Sans Sinhala","Nirmala UI","Iskoola Pota",sans-serif;}
+html:lang(ta) body,html:lang(si) body{font-family:var(--locale-font);line-height:1.75;}
+html:lang(ta) :is(button,input,select,textarea),html:lang(si) :is(button,input,select,textarea){font-family:var(--locale-font);font-size:14px;line-height:1.7;}
+html:lang(ta) :is(.eyebrow,.kicker,.nav-label,.account-kicker,.account-step),html:lang(si) :is(.eyebrow,.kicker,.nav-label,.account-kicker,.account-step){letter-spacing:0;font-size:12px;line-height:1.8;}
+html:lang(ta) :is(h1,h2,h3,h4),html:lang(si) :is(h1,h2,h3,h4){font-family:var(--locale-font);line-height:1.55;letter-spacing:0;}
+html:lang(ta) :is(.hero h2,.account-story h1,.invite-welcome h1),html:lang(si) :is(.hero h2,.account-story h1,.invite-welcome h1){font-size:clamp(28px,3.2vw,44px);}
+html:lang(ta) .heading h1,html:lang(si) .heading h1{font-size:clamp(23px,2.2vw,32px);}
+html:lang(ta) aside,html:lang(si) aside{width:260px;flex-shrink:0;}
+html:lang(ta) :is(.business-actions,.staff-actions,.header-right),html:lang(si) :is(.business-actions,.staff-actions,.header-right){flex-wrap:wrap;}
+html:lang(ta) :is(button,label,th),html:lang(si) :is(button,label,th){overflow-wrap:anywhere;}
+html:lang(ta) :is(.account-description,.muted,.footnote),html:lang(si) :is(.account-description,.muted,.footnote){line-height:1.85;}
+.locale-control{display:flex;align-items:center;gap:8px;padding:8px 12px;background:#fff;border:1px solid #d6dfcf;border-radius:10px;color:#173e31;font:14px/1.6 system-ui,sans-serif;max-width:100%;}
+.locale-control label{white-space:nowrap;}
+.locale-control select{min-height:40px;min-width:100px;border:1px solid #becdb5;border-radius:6px;background:#fff;color:#173e31;padding:6px 9px;font-family:"Nirmala UI",system-ui,sans-serif;font-size:14px;}
+.locale-control select:focus-visible{outline:3px solid #7a9f85;outline-offset:2px;}
+.locale-announcement{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
+.account-page>.locale-control,.invite-entry>.locale-control{position:absolute;right:24px;top:20px;z-index:2;}
+.account-main,.invite-main{padding-top:100px;}
+header .locale-control{padding:2px 8px;background:transparent;}
+.staff-heading,.access-heading,.branding-heading,.branches-heading{flex-wrap:wrap;gap:12px;}
+@media(max-width:900px){header{height:auto;min-height:80px;flex-wrap:wrap;gap:12px;padding-block:14px;}header .header-right{flex-wrap:wrap;}.account-page>.locale-control,.invite-entry>.locale-control{right:14px;top:14px;}.account-main,.invite-main{padding-top:105px;}}
+
+header{height:auto;min-height:82px;flex-wrap:wrap;gap:12px;padding-block:12px;}
+html:lang(ta) .main,html:lang(si) .main{margin-left:260px;}
+.access-dialog-heading{flex-wrap:wrap;gap:12px;}
+@media(max-width:1150px) and (min-width:761px){html:lang(ta) aside,html:lang(si) aside{width:220px;}html:lang(ta) .main,html:lang(si) .main{margin-left:220px;}}
+@media(max-width:760px){html:lang(ta) aside,html:lang(si) aside{width:auto;}html:lang(ta) .main,html:lang(si) .main{margin-left:0;}html:lang(ta) nav,html:lang(si) nav{grid-template-columns:repeat(2,minmax(0,1fr));}header>.locale-control{order:2;}header .breadcrumb{flex:1;}.locale-control select{min-height:44px;}}
+
+.locale-control{font-family:var(--locale-font,system-ui),sans-serif;}
+.locale-control select{font-family:"Noto Sans Tamil","Noto Sans Sinhala","Nirmala UI",system-ui,sans-serif;}

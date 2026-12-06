@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {defaultHours,branchForm,branchPayload} from './branch-hours.mjs';
+test('new branch schedules have independent weekdays and a closed Sunday',()=>{const a=defaultHours(),b=defaultHours();a.mon.opens='10:00';assert.equal(a.tue.opens,'09:00');assert.equal(b.mon.opens,'09:00');assert.equal(a.sun.closed,true);});
+test('editing a form does not mutate saved server hours',()=>{const source={opening_hours:defaultHours()};const form=branchForm(source);form.opening_hours.mon.opens='12:00';assert.equal(source.opening_hours.mon.opens,'09:00');});
+test('manager payload excludes owner-only fields and normalizes closed days',()=>{const form=branchForm({name:'Branch',code:'ONE'});form.opening_hours.mon.closed=true;const body=branchPayload(form,false,4);assert.equal(body.name,undefined);assert.equal(body.code,undefined);assert.equal(body.status,undefined);assert.equal(body.version,4);assert.deepEqual(body.opening_hours.mon,{closed:true,opens:null,closes:null});assert.equal(form.name,'Branch');});

@@ -1,0 +1,10 @@
+{
+  "name": "ai-mirror-workspace",
+  "private": true,
+  "scripts": {
+    "setup:api": "node scripts/setup-api.mjs",
+    "dev": "npm --prefix apps/web run dev",
+    "build": "npm --prefix apps/web run build",
+    "test": "npm --prefix apps/web test"
+  }
+}

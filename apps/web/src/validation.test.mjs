@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {validateTrial,summarize,readTrials} from './validation.mjs';
+const valid={id:'one',provider:'Provider',model:'version',category:'Top',sample:'T-01',seconds:'12.5',cost:'0.03',identity:'4',garment:'3',accepted:true};
+test('rejects empty, negative and non-finite cost/latency',()=>{ for(const value of ['', '-1','Infinity','abc']) assert.ok(validateTrial({...valid,cost:value}).cost); });
+test('quality scores must be integers between one and five',()=>{for(const value of ['0','6','3.5','']) assert.ok(validateTrial({...valid,garment:value}).garment);});
+test('valid measurements are accepted including zero cost',()=>assert.deepEqual(validateTrial({...valid,cost:'0'}),{}));
+test('empty sample has no invented averages',()=>assert.equal(summarize([]).averageCost,null));
+test('aggregate uses measured trials and explicit acceptance',()=>{ const s=summarize([valid,{...valid,seconds:7.5,cost:0.01,accepted:false}]);assert.equal(s.averageSeconds,10);assert.equal(s.averageCost,0.02);assert.equal(s.passRate,50); });
+test('damaged or incompatible browser storage is ignored',()=>{assert.deepEqual(readTrials({getItem:()=>'{'}),[]);assert.deepEqual(readTrials({getItem:()=>JSON.stringify([valid,{id:'bad'}])}),[valid]);});
